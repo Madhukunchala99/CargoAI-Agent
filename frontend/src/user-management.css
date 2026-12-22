@@ -4,18 +4,18 @@
    ========================================== */
 
 .um-page {
-    --um-primary: #0f766e;
-    --um-dark: #0f172a;
-    --um-muted: #64748b;
-    --um-border: #e2e8f0;
-    --um-surface: #ffffff;
+    --um-primary: var(--accent, #087f80);
+    --um-dark: var(--ink, #17333f);
+    --um-muted: var(--muted, #526d79);
+    --um-border: var(--line, #cddce2);
+    --um-surface: var(--surface, #ffffff);
 
     width: 100%;
     min-width: 0;
     padding: 28px;
     box-sizing: border-box;
     color: var(--um-dark);
-    background: #f8fafc;
+    background: var(--app-bg, #f6fafb);
     border-radius: 16px;
 }
 
@@ -124,7 +124,7 @@
 .um-toolbar select,
 .um-modal select,
 .um-modal textarea {
-    background: #ffffff;
+    background: var(--um-surface);
     color: var(--um-dark);
     border: 1px solid var(--um-border);
     border-radius: 9px;
@@ -156,7 +156,7 @@
 .um-table-wrap {
     width: 100%;
     overflow-x: auto;
-    background: #ffffff;
+    background: var(--um-surface);
     border: 1px solid var(--um-border);
     border-radius: 14px;
 }
@@ -170,27 +170,27 @@
 }
 
 .um-table thead {
-    background: #f1f5f9;
+    background: var(--hover, #eaf5f4);
 }
 
 .um-table th {
     padding: 16px;
     font-weight: 650;
     font-size: 12px;
-    color: #475569;
+    color: var(--um-muted);
     white-space: nowrap;
 }
 
 .um-table td {
     padding: 18px 16px;
     border-top: 1px solid var(--um-border);
-    color: #334155;
+    color: var(--um-dark);
     vertical-align: middle;
     overflow-wrap: anywhere;
 }
 
 .um-table tbody tr:hover {
-    background: #f8fafc;
+    background: var(--app-bg, #f6fafb);
 }
 
 .um-table td strong {
@@ -248,7 +248,7 @@
     align-items: center;
     justify-content: center;
     padding: 10px 15px;
-    background: var(--um-primary);
+    background: #087f80;
     color: #ffffff;
     border: 1px solid transparent;
     border-radius: 8px;
@@ -271,13 +271,13 @@
 }
 
 .um-button.um-secondary {
-    background: #ffffff;
-    color: #334155;
+    background: var(--um-surface);
+    color: var(--um-dark);
     border-color: var(--um-border);
 }
 
 .um-button.um-secondary:hover:not(:disabled) {
-    background: #f1f5f9;
+    background: var(--hover, #eaf5f4);
 }
 
 /* STATUS MESSAGES */
@@ -340,7 +340,7 @@
     display: flex;
     flex-direction: column;
     gap: 14px;
-    background: #ffffff;
+    background: var(--um-surface);
     border-radius: 18px;
     padding: 28px;
     box-shadow: 0 24px 70px rgba(15, 23, 42, 0.25);
@@ -361,7 +361,7 @@
 }
 
 .um-modal label {
-    color: #334155;
+    color: var(--um-dark);
     font-size: 13px;
     font-weight: 650;
 }

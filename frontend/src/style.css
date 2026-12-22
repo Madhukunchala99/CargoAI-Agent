@@ -1,3 +1,4 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@600;700;800&display=swap");
 @import "tailwindcss";
 :root{font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#203548;background:#f5f7fa;font-synthesis:none;font-size:14px}
 *{box-sizing:border-box}
@@ -156,8 +157,8 @@ tr:last-child td{border-bottom:0}
 .selected-report>.small-btn{margin-top:14px}
 .overlay{display:none}
 .risk-pill{font-weight:650;white-space:nowrap;font-size:11px}
-:root{--app-bg:#f2f5f8;--surface:#fff;--ink:#182b3c;--muted:#64778a;--line:#dde5ed;--accent:#087e80;--sidebar:#112c3b;--side-ink:#dce7ed;--shadow:0 6px 24px #1640520a;color:var(--ink);background:var(--app-bg)}
-:root[data-theme=dark]{--app-bg:#101d28;--surface:#172a37;--ink:#e5eef3;--muted:#a1b4c4;--line:#304554;--accent:#37c4b5;--sidebar:#0c1c27;--side-ink:#e4eff6;--shadow:none;color-scheme:dark}
+
+
 body{margin:0;background:var(--app-bg);color:var(--ink)}
 .shell{background:var(--app-bg)}
 .sidebar{width:284px;background:var(--sidebar);padding:22px 16px 12px;transition:width .18s;gap:0;color:var(--side-ink)}
@@ -266,7 +267,7 @@ tr:hover td{background:color-mix(in srgb,var(--accent) 5%,var(--surface))}
 .market-item:hover{background:var(--app-bg)}
 .recharts-default-tooltip{color:#203548}
 .um-page{background:var(--app-bg)!important;--um-surface:var(--surface)!important;--um-dark:var(--ink)!important;--um-muted:var(--muted)!important;--um-border:var(--line)!important;padding:0!important}
-.um-modal{color:#172f42}
+.um-modal{color:var(--ink)}
 .collapsed .sidebar{width:74px;padding:16px 9px}
 .collapsed .brand-text,.collapsed .new-chat span,.collapsed nav button span,.collapsed .history,.collapsed .sidebar-foot,.collapsed .account-text,.collapsed .account-button>svg,.collapsed .brand-icon{display:none}
 .collapsed .brand{justify-content:center}
@@ -275,52 +276,52 @@ tr:hover td{background:color-mix(in srgb,var(--accent) 5%,var(--surface))}
 .collapsed .account-button{justify-content:center;padding:6px}
 .collapsed .account-area{margin-top:auto}
 .welcome{margin:0 auto 35px;max-width:850px}
-:root{--app-bg:#f8fafc;--surface:#ffffff;--ink:#172033;--muted:#64748b;--line:#e2e8f0;--accent:#2563eb;--sidebar:#0f172a;--side-ink:#e2e8f0;--shadow:0 4px 18px #0f172a08}
-:root[data-theme=dark]{--app-bg:#0b1220;--surface:#172033;--ink:#e2e8f0;--muted:#a8b6ca;--line:#334155;--accent:#60a5fa;--sidebar:#0f172a;--side-ink:#e2e8f0;--shadow:none}
+
+
 .sidebar{width:300px;padding:14px 12px 10px;min-height:0}
 .sidebar>.brand,.sidebar>.new-chat,.sidebar>nav,.sidebar-foot,.account-area{flex-shrink:0}
 .brand{margin-bottom:14px;gap:8px}
-.brand-icon{background:#2563eb;padding:8px}
+.brand-icon{background:#087f80;padding:8px}
 .brand strong{font-size:21px}
 .brand small{font-size:10px;color:#a8b6ca}
-.new-chat{background:#2563eb;color:#fff;margin-bottom:12px;padding:10px 12px}
-.new-chat:hover{background:#1d4ed8}
+.new-chat{background:#087f80;color:#fff;margin-bottom:12px;padding:10px 12px}
+.new-chat:hover{background:#086b6c}
 .sidebar nav{gap:2px}
 .sidebar nav button{padding:8px 11px;min-height:36px;color:#cbd5e1}
-.sidebar nav button.active,.sidebar nav button:hover{background:#233654;color:#eff6ff;padding-left:11px}
-.history{margin-top:12px;flex:1 1 0;min-height:0;overflow:auto;scrollbar-width:thin;scrollbar-color:#475569 transparent}
+.sidebar nav button.active,.sidebar nav button:hover{background:#164352;color:#eaf8f5;padding-left:11px}
+.history{margin-top:12px;flex:1 1 0;min-height:0;overflow:auto;scrollbar-width:thin;scrollbar-color:#49717b transparent}
 .history-heading{padding:0 6px;color:#cbd5e1}
 .history-heading .icon-button{width:auto;padding:5px}
-.history-search{margin:5px 0;padding:6px 8px;border-color:#334155}
+.history-search{margin:5px 0;padding:6px 8px;border-color:#355967}
 .archive-label:empty{display:none}
 .thread-row{margin:1px 0}
 .thread-row .thread-title{padding:8px 6px;min-height:34px;font-size:12px}
 .thread-row .thread-more{width:28px;padding:5px}
-.thread-row.selected,.thread-row:hover{background:#233654}
+.thread-row.selected,.thread-row:hover{background:#164352}
 .thread-row .thread-title span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .thread-row:nth-last-child(-n/**/+3) .thread-menu{top:auto;bottom:100%}
-.sidebar-foot{padding:7px 3px 2px;margin-top:5px;border-color:#334155}
+.sidebar-foot{padding:7px 3px 2px;margin-top:5px;border-color:#355967}
 .account-area{margin-top:5px}
-.account-button{padding:7px;border-color:#334155}
-.avatar{background:#dbeafe;color:#1d4ed8;width:32px;height:32px}
+.account-button{padding:7px;border-color:#355967}
+.avatar{background:#def5ef;color:#086b6c;width:32px;height:32px}
 .main>header{min-height:60px;height:60px}
-.welcome-mark,.suggestion-icon,.bot-mark{background:#dbeafe;color:#1d4ed8}
-.send,.small-btn.primary{background:#2563eb;border-color:#2563eb;color:#fff}
-.send:hover{background:#1d4ed8}
+.welcome-mark,.suggestion-icon,.bot-mark{background:#def5ef;color:#086b6c}
+.send,.small-btn.primary{background:#087f80;border-color:#087f80;color:#fff}
+.send:hover{background:#086b6c}
 .suggestions button:hover,.kpi.clickable:hover{border-color:var(--accent)}
 .kpi svg,.table-action,.markdown a,.message-actions button:hover{color:var(--accent)}
-.user-msg{background:#e0edff;border-color:#bfdbfe;color:#1e3a8a}
-.trace>summary{background:#eff6ff;color:#1d4ed8}
-.trace-line{border-color:#93c5fd;color:var(--ink)}
+.user-msg{background:#def5ef;border-color:#b8e6db;color:#17333f}
+.trace>summary{background:#eaf8f5;color:#086b6c}
+.trace-line{border-color:#91dfcd;color:var(--ink)}
 .trace-line svg{color:var(--accent)}
 .composer:focus-within{border-color:var(--accent)}
 .markdown h2,.message-actions{border-color:var(--line)}
 .markdown th,.markdown code{background:var(--app-bg)}
 td b,.legend,.review-form label{color:var(--ink)}
 .review-form textarea,.review-form input{background:var(--surface);color:var(--ink);border-color:var(--line)}
-:root[data-theme=dark] .user-msg{background:#20395f;color:#dbeafe;border-color:#365581}
-:root[data-theme=dark] .trace>summary{background:#20395f;color:#bfdbfe}
-:root[data-theme=dark] .gemini-tag{background:#172033;border-color:#334155;color:#a7f3d0}
+:root[data-theme=dark] .user-msg{background:#164352;color:#def5ef;border-color:#35636e}
+:root[data-theme=dark] .trace>summary{background:#164352;color:#b8e6db}
+:root[data-theme=dark] .gemini-tag{background:#172033;border-color:#355967;color:#a7f3d0}
 /* Final responsive layout */
 .shell{width:100%;height:100dvh;min-width:0;overflow:hidden}
 .sidebar{width:clamp(230px,21vw,280px);height:100%;min-height:0;padding:12px;overflow:visible;position:relative;z-index:10}
@@ -350,7 +351,7 @@ td b,.legend,.review-form label{color:var(--ink)}
 .chat-scroll{flex:1 1 0;min-height:0;overflow:auto}
 .chat-content{width:100%;max-width:960px;min-height:100%;margin:0 auto;padding:20px 24px;display:flex;flex-direction:column}
 .chat .welcome{width:100%;max-width:740px;margin:auto;padding:12px 0;text-align:center}
-.welcome-mark{display:grid;place-items:center;width:56px;height:56px;margin:0 auto 14px;border-radius:15px;background:#e0eaff;color:#2563eb;border:0;box-shadow:none}
+.welcome-mark{display:grid;place-items:center;width:56px;height:56px;margin:0 auto 14px;border-radius:15px;background:#def5ef;color:#087f80;border:0;box-shadow:none}
 .eyebrow{display:block;color:var(--accent);font-size:10px;font-weight:700;letter-spacing:1.5px;margin:0 0 8px}
 .welcome h2{font-size:clamp(24px,3vw,34px);font-weight:750;letter-spacing:-.9px;line-height:1.25;color:var(--ink)}
 .welcome>p{font-size:13px;line-height:1.6;max-width:570px;margin:10px auto 20px;color:var(--muted)}
@@ -369,8 +370,6 @@ td b,.legend,.review-form label{color:var(--ink)}
 @media(max-height:650px){.sidebar>nav{max-height:32vh}.sidebar .brand{margin-bottom:8px}.sidebar .new-chat{margin-bottom:6px}.welcome-mark{width:44px;height:44px;margin-bottom:8px}.welcome>p{margin-bottom:12px}.suggestions button{min-height:64px;padding:9px}.chat-content{padding-block:10px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 /* Professional typography - Cargo AI */
-
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
 
 :root {
   font-family: 'Inter', -apple-system,
@@ -536,7 +535,7 @@ td {
   overflow-y: auto;
   overflow-x: hidden;
   scrollbar-width: thin;
-  scrollbar-color: #475569 transparent;
+  scrollbar-color: #49717b transparent;
   padding-right: 4px;
 }
 
@@ -547,12 +546,12 @@ td {
 /* Interactive navigation highlighting */
 
 .sidebar nav button:hover {
-  background: #263b59;
+  background: #164352;
   color: #ffffff;
 }
 
 .sidebar nav button.active {
-  background: #1e40af;
+  background: #087f80;
   color: #ffffff;
 }
 
@@ -563,7 +562,7 @@ td {
   min-height: 0;
   overflow-y: auto;
   scrollbar-width: thin;
-  scrollbar-color: #475569 transparent;
+  scrollbar-color: #49717b transparent;
 }
 
 /* Keep account section at the bottom */
@@ -582,739 +581,1436 @@ td {
 
 .sidebar nav::-webkit-scrollbar-thumb,
 .sidebar .history::-webkit-scrollbar-thumb {
-  background: #475569;
+  background: #49717b;
   border-radius: 8px;
 }
 
 .sidebar nav::-webkit-scrollbar-thumb:hover,
 .sidebar .history::-webkit-scrollbar-thumb:hover {
-  background: #94a3b8;
-}
-/* Independent sidebar navigation scrolling */
-
-.sidebar {
-  min-height: 0;
-  height: 100dvh;
-}
-
-.sidebar > nav {
-  display: flex;
-  flex-direction: column;
-  flex: 0 1 auto;
-  min-height: 0;
-  max-height: 35vh;
-  overflow-y: auto;
-  overflow-x: hidden;
-  scrollbar-width: thin;
-  scrollbar-color: #475569 transparent;
-  padding-right: 4px;
-}
-
-.sidebar nav button {
-  flex-shrink: 0;
-}
-
-/* Interactive navigation highlighting */
-
-.sidebar nav button:hover {
-  background: #263b59;
-  color: #ffffff;
-}
-
-.sidebar nav button.active {
-  background: #1e40af;
-  color: #ffffff;
-}
-
-/* Independent conversation scrolling */
-
-.sidebar .history {
-  flex: 1 1 0;
-  min-height: 0;
-  overflow-y: auto;
-  scrollbar-width: thin;
-  scrollbar-color: #475569 transparent;
-}
-
-/* Keep account section at the bottom */
-
-.sidebar-foot,
-.account-area {
-  flex-shrink: 0;
-}
-
-/* Slim scrollbars */
-
-.sidebar nav::-webkit-scrollbar,
-.sidebar .history::-webkit-scrollbar {
-  width: 5px;
-}
-
-.sidebar nav::-webkit-scrollbar-thumb,
-.sidebar .history::-webkit-scrollbar-thumb {
-  background: #475569;
-  border-radius: 8px;
-}
-
-.sidebar nav::-webkit-scrollbar-thumb:hover,
-.sidebar .history::-webkit-scrollbar-thumb:hover {
-  background: #94a3b8;
-}
-/* CARGO AI — Enterprise Color Theme */
-
-:root {
-  --app-bg: #f4f7fb;
-  --surface: #ffffff;
-  --ink: #172b4d;
-  --muted: #64748b;
-  --line: #e2e8f0;
-  --accent: #2563eb;
-  --sidebar: #101d32;
-  --side-ink: #e2e8f0;
-  --shadow: 0 3px 12px #172b4d08;
-}
-
-/* Sidebar colors */
-
-.sidebar {
-  background: linear-gradient(
-    180deg, #101d32, #14243c
-  );
-}
-
-.brand-icon {
-  background: #2563eb;
-  color: #ffffff;
-}
-
-.new-chat {
-  background: #2563eb;
-  color: #ffffff;
-}
-
-.new-chat:hover {
-  background: #1d4ed8;
-}
-
-.sidebar nav button {
-  color: #b8c7dc;
-}
-
-.sidebar nav button:hover {
-  background: #1e304d;
-  color: #ffffff;
-}
-
-.sidebar nav button.active {
-  background: #203d68;
-  color: #bfdbfe;
-  box-shadow: inset 3px 0 #60a5fa;
-}
-
-.sidebar nav button.active svg {
-  color: #93c5fd;
-}
-
-.thread-row:hover,
-.thread-row.selected {
-  background: #20344f;
-}
-
-.history-heading {
-  color: #a5b6cc;
-}
-
-.account-button {
-  background: #192b45;
-  border-color: #30445f;
-}
-
-.avatar {
-  background: #dbeafe;
-  color: #1d4ed8;
-}
-
-/* Navigation scrollbar colors only */
-
-.sidebar nav,
-.sidebar .history {
-  scrollbar-color: #526987 #14243c !important;
-}
-
-.sidebar nav::-webkit-scrollbar-thumb,
-.sidebar .history::-webkit-scrollbar-thumb {
-  background: #526987;
-}
-
-.sidebar nav::-webkit-scrollbar-thumb:hover,
-.sidebar .history::-webkit-scrollbar-thumb:hover {
-  background: #93c5fd;
-}
-
-/* Agent screen */
-
-.chat .welcome-mark {
-  background: #e8f0ff;
-  color: #2563eb;
-  border-color: #dbeafe;
-  box-shadow: none;
-}
-
-.chat .welcome h2 {
-  background: none;
-  color: var(--ink);
-  -webkit-text-fill-color: currentColor;
-}
-
-.chat .eyebrow {
-  color: #0f766e;
-  background: transparent;
-  border-color: transparent;
-}
-
-.chat .suggestions button {
-  background: var(--surface);
-  border-color: var(--line);
-}
-
-.chat .suggestions button:hover {
-  border-color: #93b4f5;
-  background: #f8faff;
-  box-shadow: inset 0 0 0 1px #dbeafe;
-}
-
-/* Individual suggestion icon colors */
-
-.suggestions button:nth-child(1) .suggestion-icon {
-  background: #eff6ff;
-  color: #2563eb;
-}
-
-.suggestions button:nth-child(2) .suggestion-icon {
-  background: #f5f3ff;
-  color: #7c3aed;
-}
-
-.suggestions button:nth-child(3) .suggestion-icon {
-  background: #f0fdfa;
-  color: #0d9488;
-}
-
-.suggestions button:nth-child(4) .suggestion-icon {
-  background: #fffbeb;
-  color: #b45309;
-}
-
-/* Dashboard colors */
-
-.kpi, .panel {
-  background: var(--surface);
-  border-color: var(--line);
-  box-shadow: var(--shadow);
-}
-
-.kpi strong,
-.page-heading h2,
-.panel h3 {
-  color: var(--ink);
-}
-
-.kpi svg {
-  color: #2563eb;
-}
-
-.kpi.clickable:hover {
-  border-color: #93b4f5;
-  transform: none;
-}
-
-/* Chat and primary buttons */
-
-.user-msg {
-  background: #eaf1ff;
-  border-color: #dbeafe;
-  color: #1e3a5f;
-}
-
-.send,
-.small-btn.primary {
-  background: #2563eb;
-  border-color: #2563eb;
-  color: #ffffff;
-}
-
-.send:hover,
-.small-btn.primary:hover {
-  background: #1d4ed8;
-}
-
-/* Dark mode */
-
-:root[data-theme="dark"] {
-  --app-bg: #0b1424;
-  --surface: #142238;
-  --ink: #e2e8f0;
-  --muted: #a5b6cc;
-  --line: #2b3d57;
-  --accent: #60a5fa;
-  --shadow: none;
-}
-
-:root[data-theme="dark"] .chat .welcome-mark {
-  background: #203d68;
-  color: #93c5fd;
-  border-color: #304b73;
-}
-
-:root[data-theme="dark"] .chat .eyebrow {
-  color: #5eead4;
-}
-
-:root[data-theme="dark"] .chat .suggestions button:hover {
-  background: #1c304e;
-  border-color: #60a5fa;
-  box-shadow: none;
-}
-
-:root[data-theme="dark"] .user-msg {
-  background: #20395f;
-  border-color: #365581;
-  color: #dbeafe;
-}
-/* CARGO AI — Refined Agent Workspace */
-
-.chat {
-  background: radial-gradient(
-    ellipse at 50% 30%,
-    #eaf0fb 0%,
-    var(--app-bg) 65%
-  );
-}
-
-/* Agent identity */
-
-.chat .welcome-mark {
-  background: #172b4d;
-  color: #ffffff;
-  border: 1px solid #30486b;
-  box-shadow: 0 5px 16px #172b4d18;
-  border-radius: 18px;
-}
-
-.chat .eyebrow {
-  color: #0f766e;
-  font-weight: 700;
-  letter-spacing: 1.8px;
-}
-
-/* Strong, readable heading */
-
-.chat .welcome h2 {
-  background: none;
-  -webkit-text-fill-color: currentColor;
-  color: #172b4d;
-  font-weight: 750;
-  letter-spacing: -1.3px;
-}
-
-.chat .welcome > p {
-  color: #64748b;
-  font-weight: 400;
-}
-
-/* Premium suggestion cards */
-
-.chat .suggestions button {
-  background: var(--surface);
-  border: 1px solid #dce5f0;
-  border-radius: 14px;
-  box-shadow: 0 3px 12px #172b4d06;
-  transform: none !important;
-  transition: background .2s,
-              border-color .2s,
-              box-shadow .2s;
-}
-
-.chat .suggestions button b {
-  color: var(--ink);
-  font-weight: 650;
-}
-
-.chat .suggestions button small {
-  color: var(--muted);
-  line-height: 1.55;
-}
-
-.chat .suggestions button:hover {
-  background: #f8faff;
-  border-color: #93b4f5;
-  box-shadow: 0 4px 16px #2563eb0d;
-}
-
-.chat .suggestions button:hover b {
-  color: #2563eb;
-}
-
-.chat .suggestions button:hover > svg {
-  color: #2563eb;
-}
-
-/* Refined composer */
-
-.chat .composer {
-  background: var(--surface);
-  border-color: #d3deed;
-  box-shadow: 0 5px 20px #172b4d0a;
-}
-
-.chat .composer:focus-within {
-  border-color: #60a5fa;
-  box-shadow: 0 0 0 3px #2563eb0d;
-}
-
-/* Dark mode */
-
-:root[data-theme="dark"] .chat {
-  background: radial-gradient(
-    ellipse at 50% 30%,
-    #192b45 0%,
-    var(--app-bg) 65%
-  );
-}
-
-:root[data-theme="dark"] .chat .welcome h2 {
-  color: #e2e8f0;
-}
-
-:root[data-theme="dark"] .chat .welcome > p {
-  color: #a5b6cc;
-}
-
-:root[data-theme="dark"] .chat .eyebrow {
-  color: #5eead4;
-}
-
-:root[data-theme="dark"] .chat .suggestions button,
-:root[data-theme="dark"] .chat .composer {
-  border-color: var(--line);
-}
-
-:root[data-theme="dark"] .chat .suggestions button:hover {
-  background: #20344f;
-  border-color: #60a5fa;
-}
-
-:root[data-theme="dark"] .chat .suggestions button:hover b {
-  color: #93c5fd;
-}
-.sidebar nav button:first-of-type {
-  background: linear-gradient(
-    110deg, #1d4ed8, #0e7490
-  ) !important;
-  color: #ffffff !important;
-  box-shadow: inset 0 0 0 1px #38bdf855 !important;
-}
-
-.sidebar nav button:first-of-type svg {
-  color: #cffafe !important;
-}
-
-.sidebar nav button:first-of-type:hover {
-  background: linear-gradient(
-    110deg, #2563eb, #0891b2
-  ) !important;
-  box-shadow: inset 0 0 0 1px #67e8f9 !important;
-}
-
-.sidebar nav button:first-of-type.active {
-  background: linear-gradient(
-    110deg, #2563eb, #0e7490
-  ) !important;
-  box-shadow: inset 3px 0 #67e8f9 !important;
-}
-/* Minimal premium AI Agent highlight */
-
-.sidebar nav button:first-of-type,
-.sidebar nav button:first-of-type.active {
-  background: transparent !important;
-  box-shadow: none !important;
-  border-color: transparent !important;
-  color: #7dd3fc !important;
-  font-weight: 650 !important;
-}
-
-/* Highlight only the icon */
-
-.sidebar nav button:first-of-type svg {
-  color: #67e8f9 !important;
-  filter: drop-shadow(0 0 4px #38bdf840);
-  transition: transform 0.2s ease,
-              filter 0.2s ease;
-}
-
-/* Smooth hover interaction */
-
-.sidebar nav button:first-of-type:hover {
-  background: transparent !important;
-  box-shadow: none !important;
-  color: #e0f2fe !important;
-  filter: none;
-}
-
-.sidebar nav button:first-of-type:hover svg {
-  transform: scale(1.15);
-  filter: drop-shadow(0 0 6px #38bdf880);
-}
-
-/* Selected agent text */
-
-.sidebar nav button:first-of-type.active {
-  color: #bae6fd !important;
-}
-/* Subtle AI Agent highlight */
-
-.sidebar nav button:first-of-type,
-.sidebar nav button:first-of-type.active {
-  background: linear-gradient(
-    90deg,
-    rgba(56, 189, 248, 0.16),
-    transparent
-  ) !important;
-
-  color: #bae6fd !important;
-  box-shadow: inset 3px 0 #38bdf8 !important;
-  font-weight: 650 !important;
-}
-
-.sidebar nav button:first-of-type svg {
-  color: #67e8f9 !important;
-  filter: drop-shadow(0 0 5px #38bdf850);
-}
-
-/* Interactive hover */
-
-.sidebar nav button:first-of-type:hover {
-  background: linear-gradient(
-    90deg,
-    rgba(56, 189, 248, 0.26),
-    transparent
-  ) !important;
-
-  color: #ffffff !important;
-  box-shadow: inset 3px 0 #7dd3fc !important;
-}
-
-/* Selected state */
-
-.sidebar nav button:first-of-type.active {
-  background: linear-gradient(
-    90deg,
-    rgba(37, 99, 235, 0.28),
-    transparent
-  ) !important;
-}
-/* Premium header background */
-
-.main > header {
-  background: linear-gradient(
-    110deg,
-    #dbeafe 0%,
-    #e0f2fe 50%,
-    #ccfbf1 100%
-  ) !important;
-
-  border-bottom: 1px solid #bfdbfe !important;
-}
-
-.main > header h1 {
-  color: #1e40af !important;
-  font-weight: 750;
-}
-
-/* Remove previous accent line */
-
-.main > header::after {
-  display: none !important;
-}
-
-/* Dark mode */
-
-[data-theme="dark"] .main > header {
-  background: linear-gradient(
-    110deg,
-    #172554,
-    #172b4d,
-    #134e4a
-  ) !important;
-
-  border-bottom-color: #334155 !important;
-}
-
-[data-theme="dark"] .main > header h1 {
-  color: #bfdbfe !important;
-}
-/* Premium enterprise header */
-
-.main > header {
-  background: linear-gradient(
-    110deg,
-    #172b4d,
-    #1e40af,
-    #155e75
-  ) !important;
-
-  color: #ffffff !important;
-  border-bottom: 1px solid #60a5fa !important;
-  box-shadow: 0 3px 12px #172b4d20;
-}
-
-.main > header h1 {
-  color: #ffffff !important;
-  background: none !important;
-  -webkit-text-fill-color: #ffffff !important;
-  font-weight: 750 !important;
-  text-shadow: 0 1px 5px #00000020;
-}
-
-.main > header .snapshot,
-.main > header .header-meta {
-  color: #e0f2fe !important;
-  font-weight: 500;
-}
-
-.main > header .status,
-.main > header .gemini-tag {
-  background: #ffffff18 !important;
-  color: #ffffff !important;
-  border: 1px solid #ffffff30 !important;
-  font-weight: 600;
-}
-
-.main > header svg {
-  color: #dbeafe !important;
-}
-
-.main > header::after {
-  display: none !important;
-}
-
-[data-theme="dark"] .main > header {
-  background: linear-gradient(
-    110deg,
-    #101d32,
-    #1e3a8a,
-    #164e63
-  ) !important;
-}
-/* Premium slate-violet header */
-
-.main > header,
-[data-theme="dark"] .main > header {
-  background: linear-gradient(
-    110deg,
-    #353b59 0%,
-    #51486c 55%,
-    #46536d 100%
-  ) !important;
-
-  border-bottom: 1px solid #ffffff20 !important;
-  color: #ffffff !important;
-}
-
-/* Modern heading typography */
-
-.main > header h1,
-[data-theme="dark"] .main > header h1 {
-  color: #ffffff !important;
-  -webkit-text-fill-color: #ffffff !important;
-  font-size: 19px !important;
-  font-weight: 650 !important;
-  letter-spacing: 0.3px;
-  text-shadow: none !important;
-}
-
-/* Subtitle beneath heading */
-
-.main > header h1::after {
-  content: "INTELLIGENT OPERATIONS";
-  display: block;
-  font-size: 9px;
-  font-weight: 500;
-  letter-spacing: 1.7px;
-  color: #d8d5e8;
-  -webkit-text-fill-color: #d8d5e8;
-  margin-top: 3px;
-}
-
-/* Header status information */
-
-.main > header .header-meta,
-.main > header .snapshot,
-.main > header svg {
-  color: #e2e8f0 !important;
-}
-
-.main > header .status {
-  background: #ffffff12 !important;
-  border: 1px solid #ffffff25 !important;
-  color: #ffffff !important;
-  border-radius: 20px;
-  font-size: 11px;
-  letter-spacing: 0.6px;
-}
-
-.main > header .gemini-tag,
-[data-theme="dark"] .main > header .gemini-tag {
-  background: #34d39918 !important;
-  border: 1px solid #34d39930 !important;
-  color: #a7f3d0 !important;
-  border-radius: 20px;
-  padding: 7px 12px;
-  font-weight: 500 !important;
+  background: #91dfcd;
+}
+
+/* Cargo AI ocean design tokens — shared with authentication palette. */
+:root {--app-bg:#f6fafb;--surface:#fff;--ink:#17333f;--muted:#526d79;--line:#cddce2;--accent:#087f80;--sidebar:#102d3e;--side-ink:#eef9f9;--shadow:0 3px 12px #102d3e0a;--hover:#eaf5f4;--primary:#087f80;--primary-hover:#086b6c;color-scheme:light}
+:root[data-theme="dark"] {--app-bg:#102d3e;--surface:#164352;--ink:#eef9f9;--muted:#bdd5dd;--line:#35636e;--accent:#91dfcd;--sidebar:#0c2533;--side-ink:#eef9f9;--shadow:none;--hover:#1c505d;color-scheme:dark}
+:root {color:var(--ink);background:var(--app-bg)}
+.shell .sidebar{background:var(--sidebar);color:var(--side-ink)}
+.shell .sidebar nav button,.shell .history button{color:#d5e7eb;font-weight:600}
+.shell .sidebar nav button.active,.shell .sidebar nav button:hover{background:#164352;color:#fff;box-shadow:inset 3px 0 #91dfcd}
+.shell .main>header{background:#102d3e;color:#eef9f9;border-bottom:1px solid #35636e;box-shadow:none}
+.shell .main>header h1,.shell .main:has(>.chat)>header h1{color:#fff;font-weight:750}
+.shell .main>header .snapshot,.shell .main>header .header-meta{color:#bdd5dd}
+.shell .main>header .gemini-tag{background:#164352;color:#91dfcd;border-color:#35636e}
+.shell .main,.shell .chat,.shell .composer-wrap{background:var(--app-bg);color:var(--ink)}
+.shell .panel,.shell .kpi,.shell .answer,.shell .composer,.shell .suggestions button{background:var(--surface);color:var(--ink);border-color:var(--line);box-shadow:none}
+.shell .page-heading h2,.shell .welcome h2,.shell .kpi strong{color:var(--ink);font-weight:780}
+.shell .panel h3,.shell .suggestions b,.shell .markdown strong,.shell .markdown h2,.shell .markdown h3{color:var(--ink);font-weight:700}
+.shell .markdown,.shell td,.shell td b,.shell .legend{color:var(--ink)}
+.shell .welcome p,.shell .suggestions small,.shell .kpi small,.shell .footnote,.shell .table-id,.shell .empty,.shell .loader,.shell .composer textarea::placeholder{color:var(--muted)}
+.shell .brand-icon,.shell .new-chat,.shell .send,.shell .small-btn.primary{background:var(--primary);color:white;border-color:var(--primary);font-weight:700}
+.shell .new-chat:hover,.shell .send:hover,.shell .small-btn.primary:hover{background:var(--primary-hover)}
+.shell .suggestion-icon,.shell .welcome-mark,.shell .bot-mark{background:var(--hover);color:var(--accent);border-color:var(--line)}
+.shell .suggestions button:hover,.shell .small-btn:hover{background:var(--hover);border-color:var(--accent)}
+.shell .kpi svg,.shell .table-action,.shell .markdown a,.shell .trace-line svg{color:var(--accent)}
+.shell .trace>summary,.shell .user-msg{background:var(--hover);color:var(--ink);border-color:var(--line)}
+.shell .trace>summary small,.shell .trace-line small{color:var(--muted)}
+.shell .thread-menu,.shell .account-menu{background:var(--surface);color:var(--ink);border-color:var(--line)}
+.shell .thread-menu button,.shell .account-menu button,.shell .account-menu small{color:var(--ink)}
+.shell .thread-menu button:hover,.shell .account-menu button:hover{background:var(--hover);color:var(--ink)}
+.shell .recharts-cartesian-axis-tick text,.shell .recharts-polar-angle-axis-tick text{fill:var(--muted)}
+.shell .recharts-default-tooltip{background:var(--surface)!important;color:var(--ink)!important;border-color:var(--line)!important}
+.shell .recharts-tooltip-item,.shell .recharts-tooltip-label{color:var(--ink)!important}
+.shell .um-page{--um-primary:var(--accent);--um-dark:var(--ink);--um-muted:var(--muted);--um-border:var(--line);--um-surface:var(--surface);background:var(--app-bg);padding:0}
+
+/* Scoped Cargo AI welcome redesign; other screens retain existing theme. */
+.shell .chat .cargo-hero {max-width:850px;padding:22px 0 30px;perspective:1100px;}
+.cargo-emblem{position:relative;width:150px;height:116px;margin:0 auto 18px;isolation:isolate;}
+.cargo-medallion{position:absolute;left:35px;top:5px;width:80px;height:80px;display:grid;place-items:center;border-radius:25px;background:linear-gradient(145deg,#397e85,#164352 55%,#102d3e);color:#eef9f9;border:1px solid #91dfcd;box-shadow:inset 2px 2px 5px #ffffff40,inset -4px -5px 8px #071e2a80,0 7px 0 #0c2533,0 16px 24px #071e2a55;transform:rotate(-8deg);animation:cargo-float 5s ease-in-out infinite;z-index:2;}
+.cargo-medallion svg{filter:drop-shadow(2px 3px 0 #087f80);}
+.cargo-pedestal{position:absolute;bottom:5px;left:15px;width:120px;height:28px;border-radius:50%;background:linear-gradient(145deg,#397e85,#164352);border:1px solid #81dcca;box-shadow:0 7px 0 #102d3e,0 15px 18px #102d3e35;}
+.cargo-orbit{position:absolute;inset:22px 0 18px;border:1px solid #81dcca80;border-radius:50%;transform:rotate(-24deg);}
+@keyframes cargo-float{0%,100%{transform:translateY(0) rotate(-8deg)}50%{transform:translateY(-7px) rotate(-3deg)}}
+.shell .chat .cargo-hero .eyebrow{font-weight:800;letter-spacing:2px;font-size:10px;margin-bottom:13px;}
+.shell .chat .cargo-hero h2{font-family:Manrope,Inter,system-ui,sans-serif;font-size:clamp(29px,4.2vw,52px);font-weight:800;letter-spacing:-.055em;line-height:1.12;color:var(--ink);margin:0;}
+.shell .chat .cargo-hero h2 span{display:block;color:var(--accent);}
+.shell .chat .cargo-hero>p{font-size:15px;font-weight:500;line-height:1.6;margin:16px auto 28px;max-width:650px;}
+.shell .cargo-hero .suggestions{gap:16px;}
+.shell .cargo-hero .suggestions button{min-height:105px;padding:17px;gap:15px;border-radius:16px;background:linear-gradient(145deg,var(--surface),var(--hover));border:1px solid var(--line);box-shadow:0 5px 0 var(--line),0 12px 22px #102d3e12;transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;}
+.shell .cargo-hero .suggestions button:hover:not(:disabled){transform:translateY(-5px) rotateX(3deg);box-shadow:0 8px 0 var(--line),0 18px 28px #102d3e25;border-color:var(--accent);}
+.shell .cargo-hero .suggestions button:active:not(:disabled){transform:translateY(3px);box-shadow:0 1px 0 var(--line);}
+.shell .cargo-hero .suggestion-icon{width:49px;height:49px;border-radius:13px;background:linear-gradient(145deg,#1a6771,#102d3e);color:#eef9f9;border:1px solid #397e85;box-shadow:inset 1px 1px 3px #ffffff30,0 4px 0 #0c2533;}
+.shell .cargo-hero .suggestions b{font-family:Manrope,Inter,sans-serif;font-size:15px;font-weight:800;letter-spacing:-.025em;}
+.shell .cargo-hero .suggestions small{font-size:12px;font-weight:500;line-height:1.5;}
+.shell .cargo-hero .suggestions button>svg{color:var(--accent);}
+@media(max-width:760px){.shell .chat .cargo-hero{padding:14px 0 22px}.shell .cargo-hero .suggestions{grid-template-columns:1fr;gap:12px}.shell .cargo-hero .suggestions button{min-height:78px;padding:12px}.shell .chat .cargo-hero h2{font-size:clamp(27px,7vw,40px)}}
+@media(max-height:650px){.cargo-emblem{transform:scale(.8);margin-bottom:0}.shell .chat .cargo-hero{padding-top:0}.shell .cargo-hero .suggestions button{min-height:76px}}
+@media(prefers-reduced-motion:reduce){.cargo-medallion{animation:none}.shell .cargo-hero .suggestions button:hover:not(:disabled){transform:none}}
+
+/* =========================================
+   CARGO AI — CLEAN COMPACT 3D WORKSPACE
+   ========================================= */
+
+/* Fit welcome screen within available space */
+.shell .chat .chat-content {
+    width: 100%;
+    max-width: 1100px;
+    min-height: 100%;
+    padding: 16px 28px;
+}
+
+.shell .chat .welcome {
+    width: 100%;
+    max-width: 880px;
+    margin: auto;
+    padding: 8px 0;
+    text-align: center;
+}
+
+/* Compact 3D logo */
+.shell .welcome-mark {
+    scale: 0.75;
+    margin: 0 auto 8px;
+    transform-origin: center;
+}
+
+/* Premium small label */
+.shell .welcome .eyebrow {
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin: 0 0 12px;
+}
+
+/* Bold and classy headline */
+.shell .chat .welcome h2 {
+    font-family: 'Manrope', 'Inter', sans-serif;
+    font-size: clamp(28px, 3vw, 42px);
+    font-weight: 800;
+    letter-spacing: -1.8px;
+    line-height: 1.15;
+    margin: 0;
+}
+
+/* Clean description */
+.shell .chat .welcome > p {
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.6;
+    max-width: 650px;
+    margin: 14px auto 22px;
+}
+
+/* Compact suggestion grid */
+.shell .welcome .suggestions {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+/* Clean 3D cards */
+.shell .welcome .suggestions button {
+    min-height: 82px;
+    height: auto;
+    padding: 14px 16px;
+    border-radius: 14px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    box-shadow: 0 4px 0 var(--line);
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease,
+        border-color 0.2s ease;
+}
+
+/* Subtle interactive depth */
+.shell .welcome .suggestions button:hover:not(:disabled) {
+    transform: translateY(-3px);
+    border-color: var(--accent);
+    box-shadow: 0 7px 14px #102d3e15;
+}
+
+.shell .welcome .suggestions button:active:not(:disabled) {
+    transform: translateY(2px);
+    box-shadow: 0 1px 0 var(--line);
+}
+
+/* Bold card titles */
+.shell .welcome .suggestions b {
+    font-family: 'Manrope', 'Inter', sans-serif;
+    font-size: 15px;
+    font-weight: 800;
+    letter-spacing: -0.3px;
+    color: var(--ink);
+}
+
+/* Card descriptions */
+.shell .welcome .suggestions small {
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 1.5;
+    margin-top: 4px;
+    color: var(--muted);
+}
+
+/* Compact raised icons */
+.shell .welcome .suggestion-icon {
+    width: 42px;
+    height: 42px;
+    min-width: 42px;
+    border-radius: 12px;
+    background: linear-gradient(
+        145deg,
+        #1a6771,
+        #102d3e
+    );
+    color: #eef9f9;
+    box-shadow: 0 3px 0 #0c2533;
+}
+
+.shell .welcome .suggestion-icon svg {
+    width: 22px;
+    height: 22px;
+}
+
+/* Clean bottom prompt input */
+.shell .composer-wrap {
+    padding: 8px 20px 12px;
+    flex-shrink: 0;
+}
+
+.shell .composer {
+    max-width: 920px;
+    border-radius: 16px;
+    padding: 9px 12px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+}
+
+.shell .composer textarea {
+    font-size: 14px;
+    font-weight: 500;
+    min-height: 40px;
+}
+
+/* Keep scrolling available for AI responses */
+.shell .chat-scroll {
+    min-height: 0;
+    overflow-y: auto;
+}
+
+/* Compact laptop screens */
+@media (max-height: 850px) {
+    .shell .chat .welcome {
+        padding: 0;
+    }
+
+    .shell .welcome-mark {
+        scale: 0.65;
+        margin-bottom: 0;
+    }
+
+    .shell .chat .welcome h2 {
+        font-size: clamp(26px, 3vw, 36px);
+    }
+
+    .shell .chat .welcome > p {
+        margin: 10px auto 16px;
+        font-size: 13px;
+    }
+
+    .shell .welcome .suggestions button {
+        min-height: 72px;
+        padding: 10px 14px;
+    }
+
+    .shell .welcome .suggestions {
+        gap: 10px;
+    }
 }
 
 /* Mobile responsiveness */
-
 @media (max-width: 760px) {
-  .main > header h1 {
-    font-size: 16px !important;
-  }
+    .shell .chat .chat-content {
+        padding: 12px;
+    }
 
-  .main > header h1::after {
+    .shell .chat .welcome h2 {
+        font-size: 28px;
+        letter-spacing: -1px;
+    }
+
+    .shell .welcome .suggestions {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .shell .welcome .suggestions button {
+        min-height: 70px;
+    }
+
+    .shell .composer-wrap {
+        padding: 8px 10px;
+    }
+}
+
+/* Respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+    .shell .welcome * {
+        animation: none !important;
+        transition: none !important;
+    }
+}
+/* =========================================
+   CARGO AI — ENTERPRISE HEADER
+   ========================================= */
+
+.shell .main > header {
+    min-height: 68px;
+    height: auto;
+    padding: 12px 24px;
+    background: linear-gradient(
+        110deg,
+        #102d3e,
+        #164352
+    );
+    border-bottom: 1px solid #35636e;
+    box-shadow: 0 3px 12px #102d3e12;
+    gap: 16px;
+}
+
+/* Bold premium page title */
+.shell .main > header h1 {
+    font-family: 'Manrope', 'Inter', sans-serif;
+    font-size: 21px;
+    font-weight: 800;
+    letter-spacing: -0.6px;
+    color: #ffffff;
+}
+
+/* Right-side metadata */
+.shell .header-meta {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+/* Professional role badge */
+.shell .header-meta .status {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    background: #ffffff09;
+    border: 1px solid #ffffff24;
+    color: #eef9f9;
+    border-radius: 8px;
+    padding: 9px 12px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+}
+
+.shell .header-meta .status svg {
+    color: #91dfcd;
+    width: 16px;
+    height: 16px;
+}
+
+/* Snapshot metadata */
+.shell .header-meta .snapshot {
+    color: #d5e7eb;
+    font-size: 12px;
+    font-weight: 500;
+    padding-left: 16px;
+    border-left: 1px solid #ffffff24;
+}
+
+.shell .header-meta .snapshot svg {
+    color: #91dfcd;
+}
+
+/* AI configuration indicator */
+.shell .header-meta .gemini-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #91dfcd0a;
+    color: #91dfcd;
+    border: 1px solid #91dfcd30;
+    border-radius: 8px;
+    padding: 9px 12px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.shell .gemini-tag > span {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+/* Responsive header */
+@media (max-width: 1000px) {
+    .shell .main > header {
+        min-height: 58px;
+        padding: 10px 16px;
+    }
+
+    .shell .main > header h1 {
+        font-size: 18px;
+    }
+
+    .shell .header-meta {
+        gap: 8px;
+    }
+
+    .shell .header-meta .snapshot,
+    .shell .header-meta .gemini-tag {
+        display: none;
+    }
+}
+/* =========================================
+   CARGO AI — SIDEBAR NAVIGATION SCROLL
+   ========================================= */
+
+.shell .sidebar > nav {
+    display: flex;
+    flex-direction: column;
+    flex: 0 1 auto;
+    min-height: 0;
+    max-height: 35vh;
+
+    overflow-y: auto;
+    overflow-x: hidden;
+
+    padding-right: 5px;
+    scrollbar-width: thin;
+    scrollbar-color: #49717b transparent;
+}
+
+/* Prevent navigation items from shrinking */
+.shell .sidebar > nav > button {
+    flex-shrink: 0;
+    min-height: 38px;
+}
+
+/* Professional slim scrollbar */
+.shell .sidebar > nav::-webkit-scrollbar {
+    width: 5px;
+}
+
+.shell .sidebar > nav::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.shell .sidebar > nav::-webkit-scrollbar-thumb {
+    background: #49717b;
+    border-radius: 10px;
+}
+
+.shell .sidebar > nav::-webkit-scrollbar-thumb:hover {
+    background: #91dfcd;
+}
+
+/* Independent conversation history scrolling */
+.shell .sidebar .history {
+    flex: 1 1 0;
+    min-height: 0;
+    overflow-y: auto;
+}
+
+/* Keep branding and account sections fixed */
+.shell .sidebar > .brand,
+.shell .sidebar > .new-chat,
+.shell .sidebar > .sidebar-foot,
+.shell .sidebar > .account-area {
+    flex-shrink: 0;
+}
+
+/* Smaller laptop screens */
+@media (max-height: 800px) {
+    .shell .sidebar > nav {
+        max-height: 30vh;
+    }
+}
+/* =========================================
+   CARGO AI — PREMIUM SIDEBAR REFINEMENT
+   ========================================= */
+
+/* Main sidebar */
+.shell .sidebar {
+    background: #102d3e;
+    border-right: 1px solid #35636e;
+}
+
+/* Brand typography */
+.shell .sidebar .brand strong {
+    color: #ffffff;
+    font-weight: 800;
+    letter-spacing: -0.8px;
+}
+
+.shell .sidebar .brand small {
+    color: #bdd5dd;
+    font-weight: 500;
+}
+
+/* Navigation items */
+.shell .sidebar nav button {
+    color: #d5e7eb;
+    font-weight: 600;
+    border-radius: 9px;
+}
+
+.shell .sidebar nav button svg {
+    color: #91dfcd;
+}
+
+/* Selected navigation */
+.shell .sidebar nav button.active {
+    background: #1a6771;
+    color: #ffffff;
+    font-weight: 750;
+    box-shadow: inset 3px 0 #91dfcd;
+}
+
+.shell .sidebar nav button.active svg {
+    color: #ffffff;
+}
+
+.shell .sidebar nav button:hover:not(.active) {
+    background: #164352;
+    color: #ffffff;
+}
+
+/* Separate conversation surface */
+.shell .sidebar .history {
+    background: #0c2533;
+    border: 1px solid #294c5b;
+    border-radius: 12px;
+    padding: 10px 8px;
+    margin-top: 14px;
+}
+
+/* Conversation heading */
+.shell .history-heading {
+    color: #91dfcd;
+    font-size: 11px;
+    font-weight: 750;
+    letter-spacing: 0.7px;
+    text-transform: uppercase;
+}
+
+/* Search field */
+.shell .history-search {
+    background: #164352;
+    border: 1px solid #35636e;
+    border-radius: 8px;
+    color: #91dfcd;
+}
+
+.shell .history-search input {
+    color: #ffffff;
+}
+
+.shell .history-search input::placeholder {
+    color: #a9c4ce;
+}
+
+/* Conversation titles */
+.shell .sidebar .thread-title {
+    color: #d5e7eb;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.shell .sidebar .thread-title svg {
+    color: #91dfcd;
+}
+
+.shell .thread-row:hover,
+.shell .thread-row.selected {
+    background: #164352;
+}
+
+/* Database connection section */
+.shell .sidebar-foot {
+    color: #91dfcd;
+    font-size: 11px;
+    font-weight: 600;
+    border-top: 1px solid #35636e;
+    padding: 12px 5px;
+}
+
+/* Premium bottom account card */
+.shell .sidebar .account-area {
+    margin-top: 6px;
+}
+
+.shell .sidebar .account-button {
+    background: #164352;
+    border: 1px solid #49717b;
+    border-radius: 12px;
+    padding: 11px 10px;
+    transition: background 0.2s ease;
+}
+
+.shell .sidebar .account-button:hover {
+    background: #1a6771;
+    border-color: #91dfcd;
+}
+
+/* Profile avatar */
+.shell .sidebar .avatar {
+    background: #91dfcd;
+    color: #102d3e;
+    font-size: 16px;
+    font-weight: 800;
+    width: 38px;
+    height: 38px;
+    border-radius: 10px;
+}
+
+/* Profile name */
+.shell .sidebar .account-text b {
+    color: #ffffff;
+    font-weight: 750;
+    font-size: 13px;
+}
+
+/* Account role */
+.shell .sidebar .account-text small {
+    color: #91dfcd;
+    font-weight: 600;
+    font-size: 11px;
+}
+
+/* Account menu icon */
+.shell .sidebar .account-button > svg {
+    color: #bdd5dd;
+}
+
+/* Slim matching scrollbars */
+.shell .sidebar nav,
+.shell .sidebar .history {
+    scrollbar-width: thin;
+    scrollbar-color: #49717b transparent;
+}
+
+/* Preserve collapsed sidebar */
+.shell.collapsed .sidebar .account-button {
+    padding: 6px;
+    justify-content: center;
+}
+/* =========================================
+   CARGO AI — MINIMAL ENTERPRISE SIDEBAR
+   ========================================= */
+
+.shell .sidebar {
+    background: #102d3e;
+    border-right: 1px solid #ffffff12;
+    padding: 14px 12px;
+    gap: 10px;
+}
+
+/* Brand */
+
+.shell .sidebar .brand strong {
+    color: #ffffff;
+    font-family: 'Manrope', 'Inter', sans-serif;
+    font-size: 23px;
+    font-weight: 800;
+    letter-spacing: -0.8px;
+}
+
+.shell .sidebar .brand small {
+    color: #a4bec9;
+    font-size: 10px;
+    font-weight: 500;
+}
+
+/* New investigation button */
+
+.shell .sidebar .new-chat {
+    min-height: 40px;
+    padding: 10px 14px;
+    background: #087f80;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 650;
+    box-shadow: none;
+}
+
+.shell .sidebar .new-chat:hover {
+    background: #096f73;
+}
+
+/* Navigation layout */
+
+.shell .sidebar > nav {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    flex: 0 1 auto;
+    min-height: 0;
+    max-height: 42vh;
+    padding: 3px 2px;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+/* Clean navigation items */
+
+.shell .sidebar nav button {
+    min-height: 36px;
+    padding: 8px 11px;
+    border: none;
+    border-radius: 7px;
+    background: transparent;
+    color: #d5e7eb;
+    font-size: 13px;
+    font-weight: 500;
+    box-shadow: none;
+    flex-shrink: 0;
+    transition: background 0.18s ease;
+}
+
+.shell .sidebar nav button svg {
+    width: 18px;
+    height: 18px;
+    color: #a4bec9;
+}
+
+/* Subtle active navigation */
+
+.shell .sidebar nav button.active {
+    background: #234b5b;
+    color: #ffffff;
+    font-weight: 650;
+    box-shadow: none;
+    border: none;
+}
+
+.shell .sidebar nav button.active svg {
+    color: #91dfcd;
+}
+
+.shell .sidebar nav button:hover:not(.active) {
+    background: #ffffff08;
+    color: #ffffff;
+}
+
+/* Remove heavy conversation container */
+
+.shell .sidebar .history {
+    background: transparent;
+    border: none;
+    border-top: 1px solid #ffffff15;
+    border-radius: 0;
+    padding: 12px 2px 4px;
+    margin-top: 4px;
+    box-shadow: none;
+    flex: 1 1 0;
+    min-height: 0;
+    overflow-y: auto;
+}
+
+/* Conversation heading */
+
+.shell .sidebar .history-heading {
+    color: #a4bec9;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+}
+
+/* Minimal search field */
+
+.shell .sidebar .history-search {
+    background: #ffffff06;
+    border: 1px solid #ffffff15;
+    border-radius: 7px;
+    padding: 8px 10px;
+    box-shadow: none;
+}
+
+.shell .sidebar .history-search input {
+    color: #eef9f9;
+    font-size: 12px;
+    font-weight: 400;
+}
+
+.shell .sidebar .history-search input::placeholder {
+    color: #8ba9b6;
+}
+
+.shell .sidebar .history-search svg {
+    color: #8ba9b6;
+}
+
+/* Conversation items */
+
+.shell .sidebar .thread-row {
+    background: transparent;
+    border: none;
+    border-radius: 6px;
+    min-height: 32px;
+    box-shadow: none;
+}
+
+.shell .sidebar .thread-title {
+    color: #bdd5dd;
+    font-size: 12px;
+    font-weight: 450;
+}
+
+.shell .sidebar .thread-title svg {
+    color: #8ba9b6;
+    width: 15px;
+    height: 15px;
+}
+
+.shell .sidebar .thread-row:hover,
+.shell .sidebar .thread-row.selected {
+    background: #ffffff08;
+}
+
+/* Database status */
+
+.shell .sidebar-foot {
+    background: transparent;
+    border-top: 1px solid #ffffff15;
+    color: #a4bec9;
+    font-size: 11px;
+    font-weight: 400;
+    padding: 10px 4px;
+    flex-shrink: 0;
+}
+
+/* Clean bottom account section */
+
+.shell .sidebar .account-area {
+    margin-top: 0;
+    flex-shrink: 0;
+}
+
+.shell .sidebar .account-button {
+    background: transparent;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    padding: 8px 6px;
+    box-shadow: none;
+    gap: 10px;
+}
+
+.shell .sidebar .account-button:hover {
+    background: #ffffff08;
+    border-color: #ffffff10;
+}
+
+/* Circular professional avatar */
+
+.shell .sidebar .avatar {
+    width: 34px;
+    height: 34px;
+    min-width: 34px;
+    border-radius: 50%;
+    background: #d5e7eb;
+    color: #102d3e;
+    font-size: 14px;
+    font-weight: 750;
+    box-shadow: none;
+}
+
+/* Account name and role */
+
+.shell .sidebar .account-text b {
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.shell .sidebar .account-text small {
+    color: #a4bec9;
+    font-size: 11px;
+    font-weight: 400;
+}
+
+.shell .sidebar .account-button > svg {
+    color: #8ba9b6;
+}
+
+/* Minimal scrollbars */
+
+.shell .sidebar nav,
+.shell .sidebar .history {
+    scrollbar-width: thin;
+    scrollbar-color: #ffffff20 transparent;
+}
+
+.shell .sidebar nav::-webkit-scrollbar,
+.shell .sidebar .history::-webkit-scrollbar {
+    width: 3px;
+}
+
+.shell .sidebar nav::-webkit-scrollbar-track,
+.shell .sidebar .history::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.shell .sidebar nav::-webkit-scrollbar-thumb,
+.shell .sidebar .history::-webkit-scrollbar-thumb {
+    background: #ffffff20;
+    border-radius: 10px;
+}
+
+.shell .sidebar nav::-webkit-scrollbar-thumb:hover,
+.shell .sidebar .history::-webkit-scrollbar-thumb:hover {
+    background: #ffffff45;
+}
+
+.shell .sidebar ::-webkit-scrollbar-button {
     display: none;
-  }
-
-  .main > header .gemini-tag {
-    padding: 5px 8px;
-  }
-}
-/* Floating premium header */
-
-.main > header {
-  margin: 10px 14px 6px !important;
-  width: auto !important;
-  border-radius: 18px !important;
-  border: 1px solid #ffffff25 !important;
-  box-shadow: 0 5px 18px #353b5925 !important;
-  flex-shrink: 0;
-  transition: box-shadow 0.25s ease;
 }
 
-.main > header:hover {
-  box-shadow: 0 7px 22px #353b5935 !important;
+/* Smaller laptop screens */
+
+@media (max-height: 800px) {
+    .shell .sidebar {
+        padding: 10px;
+        gap: 6px;
+    }
+
+    .shell .sidebar nav button {
+        min-height: 32px;
+        padding: 6px 10px;
+    }
+
+    .shell .sidebar > nav {
+        max-height: 40vh;
+    }
 }
 
-/* Responsive floating header */
+/* Preserve collapsed sidebar */
+
+.shell.collapsed .sidebar .account-button {
+    justify-content: center;
+    padding: 6px;
+}
+/* =========================================
+   CARGO AI — PREMIUM WORKSPACE FINISH
+   ========================================= */
+
+/* Subtle background depth — light appearance */
+.shell:not(.dark) .chat {
+    background: radial-gradient(
+        ellipse at 50% 25%,
+        #e7f3f2 0%,
+        #f6fafb 55%,
+        #f6fafb 100%
+    );
+}
+
+/* Refined headline */
+.shell .welcome h2 {
+    font-family: 'Manrope', 'Inter', sans-serif;
+    font-weight: 800;
+    letter-spacing: -1.8px;
+    line-height: 1.15;
+}
+
+/* Cleaner suggestion cards */
+.shell .welcome .suggestions button {
+    border-radius: 14px;
+    border: 1px solid #81a9b02e;
+    box-shadow:
+        0 2px 4px #102d3e06,
+        0 6px 18px #102d3e08;
+    transition:
+        transform 0.22s ease,
+        box-shadow 0.22s ease,
+        border-color 0.22s ease;
+}
+
+.shell .welcome .suggestions button:hover:not(:disabled) {
+    transform: translateY(-3px);
+    border-color: #087f80;
+    box-shadow: 0 10px 24px #087f801a;
+}
+
+/* Premium card typography */
+.shell .welcome .suggestions b {
+    font-family: 'Manrope', 'Inter', sans-serif;
+    font-weight: 750;
+    letter-spacing: -0.3px;
+}
+
+.shell .welcome .suggestions small {
+    font-weight: 400;
+    line-height: 1.5;
+}
+
+/* Modern prompt composer */
+.shell .composer {
+    border-radius: 20px;
+    border: 1px solid #81a9b055;
+    box-shadow: 0 6px 24px #102d3e08;
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.shell .composer:focus-within {
+    border-color: #087f80;
+    box-shadow: 0 0 0 3px #087f8012;
+}
+
+.shell .composer textarea {
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    font-weight: 450;
+    line-height: 1.6;
+}
+
+/* Keyboard accessibility */
+.shell .welcome .suggestions button:focus-visible {
+    outline: 2px solid #087f80;
+    outline-offset: 3px;
+}
+
+/* Smooth but restrained interaction */
+@media (prefers-reduced-motion: reduce) {
+    .shell .welcome .suggestions button {
+        transition: none;
+        transform: none;
+    }
+}
+/* =============================================
+   CARGO AI — FINAL ENTERPRISE UI REFINEMENT
+   ============================================= */
+
+/* 1. PROFESSIONAL HEADER */
+
+.shell .main > header {
+    min-height: 60px;
+    padding: 10px 24px;
+    background: linear-gradient(
+        110deg,
+        #102d3e,
+        #164352
+    );
+    border-bottom: 1px solid #ffffff12;
+    box-shadow: none;
+}
+
+.shell .main > header h1 {
+    font-family: 'Manrope', 'Inter', sans-serif;
+    font-size: 21px;
+    font-weight: 800;
+    letter-spacing: -0.7px;
+    color: #ffffff;
+}
+
+.shell .header-meta {
+    gap: 16px;
+}
+
+.shell .header-meta .status,
+.shell .header-meta .gemini-tag {
+    border-radius: 7px;
+    padding: 8px 12px;
+    font-size: 11px;
+    font-weight: 600;
+    background: #ffffff06;
+    border: 1px solid #ffffff18;
+}
+
+.shell .header-meta .snapshot {
+    font-size: 12px;
+    font-weight: 500;
+    color: #bdd5dd;
+}
+
+
+/* 2. PREMIUM SIDEBAR */
+
+.shell .sidebar {
+    background: #102d3e;
+    border-right: 1px solid #ffffff12;
+}
+
+.shell .sidebar nav button {
+    min-height: 36px;
+    font-size: 13px;
+    font-weight: 550;
+    letter-spacing: -0.15px;
+    border-radius: 7px;
+}
+
+.shell .sidebar nav button.active {
+    background: #234b5b;
+    color: #ffffff;
+    font-weight: 700;
+}
+
+.shell .sidebar nav button:hover:not(.active) {
+    background: #ffffff09;
+}
+
+.shell .sidebar .new-chat {
+    border-radius: 8px;
+    font-weight: 700;
+    transition: background 0.2s ease;
+}
+
+.shell .sidebar .new-chat:hover {
+    background: #096f73;
+}
+
+
+/* 3. CLEAN ACCOUNT SECTION */
+
+.shell .sidebar .account-button {
+    background: transparent;
+    border: 1px solid transparent;
+    border-radius: 10px;
+    padding: 10px 8px;
+    transition: background 0.2s ease;
+}
+
+.shell .sidebar .account-button:hover {
+    background: #ffffff08;
+    border-color: #ffffff12;
+}
+
+.shell .sidebar .avatar {
+    background: linear-gradient(
+        145deg,
+        #eef9f9,
+        #bdd5dd
+    );
+    color: #102d3e;
+    border-radius: 50%;
+    font-weight: 800;
+}
+
+
+/* 4. INTELLIGENCE WORKSPACE */
+
+.shell .chat .welcome {
+    max-width: 900px;
+    padding: 8px 0;
+    margin: auto;
+}
+
+.shell .chat .welcome h2 {
+    font-family: 'Manrope', 'Inter', sans-serif;
+    font-size: clamp(28px, 3vw, 40px);
+    font-weight: 800;
+    letter-spacing: -1.8px;
+    line-height: 1.12;
+}
+
+.shell .chat .welcome > p {
+    font-size: 14px;
+    font-weight: 450;
+    line-height: 1.6;
+    margin: 14px auto 22px;
+}
+
+.shell .welcome .eyebrow {
+    font-size: 10px;
+    font-weight: 750;
+    letter-spacing: 2px;
+}
+
+
+/* 5. REFINED 3D LOGO */
+
+.shell .welcome-mark {
+    scale: 0.82;
+    transform-origin: center;
+    margin-bottom: 4px;
+}
+
+
+/* 6. PREMIUM QUICK ACTION CARDS */
+
+.shell .welcome .suggestions {
+    gap: 12px;
+    max-width: 880px;
+    margin: 0 auto;
+}
+
+.shell .welcome .suggestions button {
+    min-height: 76px;
+    padding: 13px 16px;
+    border-radius: 12px;
+    border: 1px solid #81a9b030;
+
+    box-shadow:
+        0 2px 5px #102d3e05,
+        0 5px 15px #102d3e07;
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease,
+        border-color 0.2s ease;
+}
+
+.shell .welcome .suggestions button:hover:not(:disabled) {
+    transform: translateY(-3px);
+    border-color: #087f80;
+
+    box-shadow:
+        0 8px 22px #087f801a;
+}
+
+.shell .welcome .suggestions button:active:not(:disabled) {
+    transform: translateY(0);
+}
+
+.shell .welcome .suggestions b {
+    font-family: 'Manrope', 'Inter', sans-serif;
+    font-size: 15px;
+    font-weight: 750;
+    letter-spacing: -0.35px;
+}
+
+.shell .welcome .suggestions small {
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 1.5;
+}
+
+
+/* 7. MATCHING 3D CARD ICONS */
+
+.shell .welcome .suggestion-icon {
+    width: 42px;
+    height: 42px;
+    min-width: 42px;
+    border-radius: 11px;
+
+    background: linear-gradient(
+        145deg,
+        #1a6771,
+        #102d3e
+    );
+
+    color: #eef9f9;
+
+    box-shadow:
+        0 3px 0 #0c2533,
+        inset 0 1px 1px #ffffff20;
+}
+
+.shell .welcome .suggestion-icon svg {
+    width: 21px;
+    height: 21px;
+}
+
+
+/* 8. MODERN AI PROMPT INPUT */
+
+.shell .composer {
+    max-width: 940px;
+    border-radius: 18px;
+    padding: 10px 14px;
+    border: 1px solid #81a9b050;
+
+    box-shadow:
+        0 4px 20px #102d3e08;
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.shell .composer:focus-within {
+    border-color: #087f80;
+
+    box-shadow:
+        0 0 0 3px #087f8012,
+        0 6px 20px #102d3e08;
+}
+
+.shell .composer textarea {
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    font-weight: 450;
+    line-height: 1.6;
+    min-height: 38px;
+}
+
+.shell .composer button[type="submit"] {
+    border-radius: 11px;
+    transition:
+        background 0.2s ease,
+        transform 0.2s ease;
+}
+
+.shell .composer button[type="submit"]:not(:disabled) {
+    background: #087f80;
+    color: #ffffff;
+}
+
+.shell .composer button[type="submit"]:hover:not(:disabled) {
+    background: #096f73;
+    transform: translateY(-1px);
+}
+
+
+/* 9. CLEAN SCROLLBARS */
+
+.shell .sidebar nav,
+.shell .sidebar .history {
+    scrollbar-width: thin;
+    scrollbar-color: #ffffff25 transparent;
+}
+
+.shell .sidebar ::-webkit-scrollbar {
+    width: 4px;
+}
+
+.shell .sidebar ::-webkit-scrollbar-thumb {
+    background: #ffffff25;
+    border-radius: 10px;
+}
+
+.shell .sidebar ::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+
+/* 10. LAPTOP SCREEN OPTIMIZATION */
+
+@media (max-height: 850px) {
+
+    .shell .main > header {
+        min-height: 54px;
+        padding: 8px 20px;
+    }
+
+    .shell .chat .welcome h2 {
+        font-size: clamp(26px, 3vw, 34px);
+    }
+
+    .shell .welcome-mark {
+        scale: 0.70;
+        margin-bottom: 0;
+    }
+
+    .shell .chat .welcome > p {
+        margin: 10px auto 16px;
+        font-size: 13px;
+    }
+
+    .shell .welcome .suggestions button {
+        min-height: 68px;
+        padding: 10px 14px;
+    }
+
+    .shell .welcome .suggestions {
+        gap: 10px;
+    }
+}
+
+
+/* 11. MOBILE RESPONSIVENESS */
 
 @media (max-width: 760px) {
-  .main > header {
-    margin: 6px 8px 4px !important;
-    border-radius: 12px !important;
-  }
+
+    .shell .main > header {
+        padding: 10px 14px;
+    }
+
+    .shell .main > header h1 {
+        font-size: 17px;
+    }
+
+    .shell .chat .welcome h2 {
+        font-size: 27px;
+        letter-spacing: -1px;
+    }
+
+    .shell .welcome .suggestions {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .shell .composer {
+        border-radius: 14px;
+    }
 }
 
-/* Dark mode */
 
-[data-theme="dark"] .main > header {
-  box-shadow: 0 5px 18px #00000030 !important;
+/* 12. ACCESSIBILITY */
+
+.shell .welcome .suggestions button:focus-visible,
+.shell .sidebar nav button:focus-visible,
+.shell .account-button:focus-visible {
+    outline: 2px solid #91dfcd;
+    outline-offset: 2px;
 }
+
+@media (prefers-reduced-motion: reduce) {
+
+    .shell .welcome *,
+    .shell .composer *,
+    .shell .sidebar * {
+        animation: none !important;
+        transition: none !important;
+    }
+}
+/* Shared operational workspace refinement — scoped to authenticated shell. */
+.shell .page{padding:clamp(14px,2.2vw,32px);background:var(--app-bg)}
+.shell .page-heading{margin-bottom:24px;gap:12px}
+.shell .page-heading h2{font-family:Manrope,Inter,sans-serif;font-size:clamp(23px,2.5vw,32px);letter-spacing:-.9px;line-height:1.2}
+.shell .page-heading p{font-size:13px;line-height:1.6;margin-top:7px}
+.page-kicker{color:var(--accent);font-size:10px;font-weight:750;letter-spacing:1.6px;margin-bottom:9px}
+.shell .page .panel,.shell .page .kpi{border-radius:14px;border:1px solid var(--line);box-shadow:var(--shadow);padding:20px}
+.shell .page .panel h3{font-family:Manrope,Inter,sans-serif;font-size:16px;letter-spacing:-.25px}
+.shell .page .kpis{gap:14px;margin-bottom:20px}
+.shell .page .kpi{position:relative;gap:8px;min-height:124px;overflow:hidden}
+.shell .page .kpi svg{box-sizing:content-box;padding:9px;border-radius:10px;background:var(--hover);color:var(--accent)}
+.shell .page .kpi strong{font-size:clamp(21px,2.4vw,30px);line-height:1.15}
+.shell .page .kpi small{font-size:12px}
+.shell .page .kpi.clickable:hover{border-color:var(--accent);background:var(--hover)}
+.shell .page .kpi.clickable:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.shell .chart-grid{gap:16px;margin-bottom:20px}
+.shell .pie-flex>div:last-child{flex:1;min-width:95px}
+.shell .legend{gap:9px;font-size:12px}
+.shell .recharts-cartesian-grid line,.shell .recharts-cartesian-axis line{stroke:var(--line)}
+.shell .table-wrap{border:1px solid var(--line);border-radius:10px}
+.shell table th{background:var(--hover);color:var(--muted);font-weight:700;padding:12px;font-size:11px}
+.shell table td{padding:13px 12px;line-height:1.5}
+.shell .table-action{font-size:12px;padding:5px 0}
+.shell .small-btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:36px;padding:8px 13px;font-weight:600}
+.shell .shipment-table>.small-btn{margin:14px 8px 0 0}
+.shell .filters label,.shell .filters select,.shell .scenario-form input,.shell .scenario-form select,.shell .review-form textarea{min-height:38px;border-radius:8px}
+.shell .scenario-grid{gap:18px}
+.shell .scenario-form label,.shell .review-form label{font-size:12px;font-weight:600;color:var(--muted)}
+.shell .review-form{border-top:1px solid var(--line);margin-top:16px}
+.shell .approval-card .section-head{margin-bottom:18px}
+.shell .status,.shell .risk-pill{display:inline-flex;align-items:center;gap:5px;border-radius:6px;padding:4px 8px;font-size:11px;font-weight:650}
+.shell .status.neutral{background:var(--hover);color:var(--ink)}
+.shell .header-meta .status{background:#ffffff06;color:#eef9f9}
+.shell .risk-critical{background:#fde8eb;color:#9c2940}.shell .risk-high{background:#fff0df;color:#984d13}.shell .risk-medium{background:#fff5d6;color:#795900}.shell .risk-low{background:#def5ef;color:#17654f}.shell .risk-unknown{background:var(--hover);color:var(--muted)}
+.shell .empty{padding:52px 18px}.shell .empty h3{font-size:18px}.shell .empty p{line-height:1.6}
+.shell .markdown th,.shell .markdown code,.shell .markdown pre{background:var(--hover);color:var(--ink)}
+.shell .market-item{border-radius:8px;line-height:1.6}
+.shell .um-page{--um-primary:var(--primary);--um-surface:var(--surface);--um-dark:var(--ink);--um-muted:var(--muted);--um-border:var(--line)}
+:root[data-theme=dark] .shell .notice{background:#493a22;color:#ffe2a4;border-color:#806335}
+:root[data-theme=dark] .shell .error{background:#512d39;color:#ffd4da;border-color:#935263}
+:root[data-theme=dark] .shell .status.good{background:#204e43;color:#a7f3d0}
+:root[data-theme=dark] .shell .status.bad{background:#512d39;color:#ffd4da}
+:root[data-theme=dark] .shell .small-btn.danger{color:#ffd4da;border-color:#935263}
+.shell.dark .chat{background:radial-gradient(ellipse at 50% 25%,#164352,var(--app-bg) 65%)}
+@container (max-width:720px){.shell .page .kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.shell .page .panel,.shell .page .kpi{padding:14px}}
+@container (max-width:350px){.shell .page .kpis{grid-template-columns:1fr}}
+@media(max-width:760px){.shell .page .panel{padding:12px}.shell .page-heading{margin-bottom:16px}.shell .dashboard-page{padding-bottom:85px}.shell .main>header{gap:8px}.shell .sidebar.open{width:min(280px,88vw)}.shell .sidebar.open .account-button{justify-content:flex-start}}
+.shell .dashboard-page{padding-bottom:90px}
