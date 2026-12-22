@@ -1,4 +1,3 @@
-
 import os
 from pathlib import Path
 from functools import lru_cache
@@ -62,8 +61,20 @@ LLM_RETRIES = min(
 )
 
 
-# MySQL connection
+# MySQL connection with optional secure TLS
 def db_url(admin=False):
+
+    query = {"charset": "utf8mb4"}
+
+    if os.getenv("MYSQL_SSL", "false").lower() == "true":
+
+        query.update({
+            "ssl_ca": os.getenv(
+                "MYSQL_SSL_CA",
+                "/etc/ssl/certs/ca-certificates.crt"
+            ),
+            "ssl_check_hostname": "true"
+        })
 
     return URL.create(
         "mysql+pymysql",
@@ -80,7 +91,7 @@ def db_url(admin=False):
         host=os.getenv("MYSQL_HOST", "127.0.0.1"),
         port=int(os.getenv("MYSQL_PORT", "3306")),
         database=os.getenv("MYSQL_DATABASE", "cargo_ai"),
-        query={"charset": "utf8mb4"}
+        query=query
     )
 
 
