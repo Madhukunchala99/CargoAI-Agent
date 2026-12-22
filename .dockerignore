@@ -4,7 +4,6 @@ frontend/node_modules
 frontend/dist
 **/__pycache__
 .pytest_cache
-knowledge_base/vector_index
 **/.env.local
 **/firebase-admin*.json
 **/*.pem
