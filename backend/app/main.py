@@ -20,7 +20,7 @@ from .db import access_sessions, invitations
 from langgraph.checkpoint.sqlite import SqliteSaver
 from langgraph.types import Command
 
-from .config import ROOT, model, SNAPSHOT
+from .config import ROOT, INDEX, model, SNAPSHOT
 from .db import (
     Repository,
     sessions,
@@ -186,6 +186,7 @@ def create_app(repo=None, llm_factory=model, checkpoint_path=None):
 
         path = Path(
             checkpoint_path
+            or os.getenv("CHECKPOINT_PATH")
             or ROOT / "data/processed/checkpoints.sqlite"
         )
 
@@ -496,7 +497,7 @@ def create_app(repo=None, llm_factory=model, checkpoint_path=None):
                 os.getenv("GOOGLE_API_KEY")
             ),
             "knowledge_index": (
-                ROOT / "knowledge_base/vector_index/manifest.json"
+                INDEX / "manifest.json"
             ).exists(),
             "snapshot": SNAPSHOT,
             "tracing_enabled": os.getenv(

@@ -11,7 +11,11 @@ ROOT = Path(__file__).resolve().parents[2]
 load_dotenv(ROOT / ".env")
 
 RAW = ROOT / "data/raw"
-INDEX = ROOT / "knowledge_base/vector_index"
+
+INDEX = Path(
+    os.getenv("FAISS_INDEX_PATH")
+    or ROOT / "knowledge_base/vector_index"
+)
 
 # Dataset snapshot
 SNAPSHOT = os.getenv(
