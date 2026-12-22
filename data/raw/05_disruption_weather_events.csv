@@ -1,0 +1,201 @@
+event_id,event_type,affected_location,affected_lane_id,start_time_utc,end_time_utc,severity,source_name,event_summary
+DIS0001,Flight Capacity Constraint,Chennai,LANE040,2026-01-07T00:00:00Z,2026-01-08T06:00:00Z,Critical,Road Authority Bulletin,Synthetic classroom disruption event; verify against current operational sources.
+DIS0002,Labour Action,Kolkata,LANE009,2026-01-05T05:00:00Z,2026-01-06T13:00:00Z,High,Road Authority Bulletin,Synthetic classroom disruption event; verify against current operational sources.
+DIS0003,Port Congestion,Rotterdam,LANE016,2026-10-27T21:00:00Z,2026-10-28T18:00:00Z,Moderate,Carrier Advisory,Synthetic classroom disruption event; verify against current operational sources.
+DIS0004,Road Closure,Rotterdam,LANE015,2025-12-10T08:00:00Z,2025-12-13T12:00:00Z,Low,Road Authority Bulletin,Synthetic classroom disruption event; verify against current operational sources.
+DIS0005,Severe Weather,Hyderabad,LANE046,2026-02-19T04:00:00Z,2026-02-22T20:00:00Z,High,Carrier Advisory,Synthetic classroom disruption event; verify against current operational sources.
+DIS0006,Road Closure,Hyderabad,LANE016,2026-09-10T15:00:00Z,2026-09-15T07:00:00Z,Critical,Weather Advisory Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0007,Flight Capacity Constraint,Ahmedabad,LANE048,2026-08-19T20:00:00Z,2026-08-21T02:00:00Z,Moderate,Port Operations Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0008,Road Closure,Mumbai,LANE033,2026-06-07T14:00:00Z,2026-06-11T22:00:00Z,High,Port Operations Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0009,Labour Action,Singapore,LANE038,2026-06-12T02:00:00Z,2026-06-16T04:00:00Z,Critical,Weather Advisory Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0010,Road Closure,Chennai,LANE022,2026-10-01T20:00:00Z,2026-10-04T22:00:00Z,Critical,Road Authority Bulletin,Synthetic classroom disruption event; verify against current operational sources.
+DIS0011,Severe Weather,Nhava Sheva,LANE037,2026-07-08T16:00:00Z,2026-07-13T13:00:00Z,Critical,Weather Advisory Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0012,Labour Action,Hyderabad,LANE046,2026-09-07T10:00:00Z,2026-09-07T21:00:00Z,Critical,Road Authority Bulletin,Synthetic classroom disruption event; verify against current operational sources.
+DIS0013,Port Congestion,Jebel Ali,LANE033,2026-03-14T20:00:00Z,2026-03-17T17:00:00Z,High,Port Operations Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0014,Flight Capacity Constraint,Bengaluru,LANE001,2026-09-27T13:00:00Z,2026-09-28T07:00:00Z,Moderate,Road Authority Bulletin,Synthetic classroom disruption event; verify against current operational sources.
+DIS0015,Road Closure,Chennai,LANE022,2026-03-16T09:00:00Z,2026-03-17T00:00:00Z,Critical,Port Operations Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0016,Customs System Delay,Kolkata,LANE025,2026-07-13T07:00:00Z,2026-07-18T02:00:00Z,High,Road Authority Bulletin,Synthetic classroom disruption event; verify against current operational sources.
+DIS0017,Port Congestion,Nhava Sheva,LANE041,2025-12-25T12:00:00Z,2025-12-29T01:00:00Z,High,Weather Advisory Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0018,Port Congestion,Hamburg,LANE029,2026-01-31T16:00:00Z,2026-02-03T05:00:00Z,Moderate,Carrier Advisory,Synthetic classroom disruption event; verify against current operational sources.
+DIS0019,Labour Action,Singapore,LANE019,2025-12-20T18:00:00Z,2025-12-21T05:00:00Z,High,Carrier Advisory,Synthetic classroom disruption event; verify against current operational sources.
+DIS0020,Severe Weather,Ahmedabad,LANE027,2026-09-21T00:00:00Z,2026-09-22T00:00:00Z,Moderate,Weather Advisory Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0021,Flight Capacity Constraint,Delhi NCR,LANE040,2026-03-30T12:00:00Z,2026-03-31T04:00:00Z,Moderate,Road Authority Bulletin,Synthetic classroom disruption event; verify against current operational sources.
+DIS0022,Road Closure,Chennai,LANE030,2026-03-08T16:00:00Z,2026-03-10T03:00:00Z,High,Port Operations Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0023,Customs System Delay,Kolkata,LANE011,2026-10-14T14:00:00Z,2026-10-16T08:00:00Z,Low,Road Authority Bulletin,Synthetic classroom disruption event; verify against current operational sources.
+DIS0024,Labour Action,Pune,LANE045,2026-07-24T21:00:00Z,2026-07-28T06:00:00Z,High,Road Authority Bulletin,Synthetic classroom disruption event; verify against current operational sources.
+DIS0025,Road Closure,Hyderabad,LANE007,2026-06-25T05:00:00Z,2026-06-26T12:00:00Z,Moderate,Road Authority Bulletin,Synthetic classroom disruption event; verify against current operational sources.
+DIS0026,Labour Action,Delhi NCR,LANE002,2026-08-03T01:00:00Z,2026-08-06T08:00:00Z,Critical,Carrier Advisory,Synthetic classroom disruption event; verify against current operational sources.
+DIS0027,Customs System Delay,Singapore,LANE039,2025-12-06T12:00:00Z,2025-12-09T18:00:00Z,Critical,Carrier Advisory,Synthetic classroom disruption event; verify against current operational sources.
+DIS0028,Labour Action,Nhava Sheva,LANE041,2026-05-07T02:00:00Z,2026-05-10T13:00:00Z,Moderate,Carrier Advisory,Synthetic classroom disruption event; verify against current operational sources.
+DIS0029,Port Congestion,Singapore,LANE020,2026-03-04T08:00:00Z,2026-03-07T22:00:00Z,Critical,Port Operations Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0030,Severe Weather,Rotterdam,LANE019,2026-08-07T01:00:00Z,2026-08-11T04:00:00Z,High,Road Authority Bulletin,Synthetic classroom disruption event; verify against current operational sources.
+DIS0031,Severe Weather,Kolkata,LANE024,2026-03-30T21:00:00Z,2026-04-01T04:00:00Z,High,Weather Advisory Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0032,Road Closure,Delhi NCR,LANE048,2026-05-25T10:00:00Z,2026-05-30T01:00:00Z,High,Port Operations Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0033,Severe Weather,Nhava Sheva,LANE044,2026-10-16T17:00:00Z,2026-10-17T08:00:00Z,Critical,Carrier Advisory,Synthetic classroom disruption event; verify against current operational sources.
+DIS0034,Road Closure,Shanghai,LANE017,2026-01-31T15:00:00Z,2026-02-05T02:00:00Z,Low,Road Authority Bulletin,Synthetic classroom disruption event; verify against current operational sources.
+DIS0035,Customs System Delay,Chennai,LANE038,2026-08-09T14:00:00Z,2026-08-13T10:00:00Z,Critical,Carrier Advisory,Synthetic classroom disruption event; verify against current operational sources.
+DIS0036,Severe Weather,Hyderabad,LANE002,2026-02-12T23:00:00Z,2026-02-16T19:00:00Z,High,Weather Advisory Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0037,Road Closure,Delhi NCR,LANE042,2026-01-13T03:00:00Z,2026-01-16T18:00:00Z,Critical,Port Operations Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0038,Port Congestion,Delhi NCR,LANE032,2026-03-06T10:00:00Z,2026-03-06T21:00:00Z,Low,Port Operations Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0039,Flight Capacity Constraint,Jebel Ali,LANE025,2026-05-10T06:00:00Z,2026-05-15T05:00:00Z,Critical,Carrier Advisory,Synthetic classroom disruption event; verify against current operational sources.
+DIS0040,Customs System Delay,Jebel Ali,LANE027,2026-09-13T02:00:00Z,2026-09-16T11:00:00Z,Low,Road Authority Bulletin,Synthetic classroom disruption event; verify against current operational sources.
+DIS0041,Port Congestion,Chennai,LANE014,2026-09-05T14:00:00Z,2026-09-07T07:00:00Z,Critical,Road Authority Bulletin,Synthetic classroom disruption event; verify against current operational sources.
+DIS0042,Labour Action,Hamburg,LANE044,2026-05-11T04:00:00Z,2026-05-15T23:00:00Z,High,Carrier Advisory,Synthetic classroom disruption event; verify against current operational sources.
+DIS0043,Labour Action,Colombo,LANE008,2026-01-11T08:00:00Z,2026-01-13T16:00:00Z,Critical,Port Operations Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0044,Customs System Delay,Rotterdam,LANE002,2026-04-24T19:00:00Z,2026-04-28T11:00:00Z,Low,Carrier Advisory,Synthetic classroom disruption event; verify against current operational sources.
+DIS0045,Flight Capacity Constraint,Colombo,LANE005,2026-05-16T06:00:00Z,2026-05-17T04:00:00Z,Moderate,Weather Advisory Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0046,Severe Weather,Rotterdam,LANE001,2026-05-09T01:00:00Z,2026-05-11T01:00:00Z,High,Weather Advisory Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0047,Labour Action,Busan,LANE008,2026-02-27T17:00:00Z,2026-03-02T20:00:00Z,Low,Weather Advisory Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0048,Severe Weather,Singapore,LANE021,2025-12-11T03:00:00Z,2025-12-13T06:00:00Z,Low,Weather Advisory Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0049,Severe Weather,Pune,LANE034,2026-05-31T03:00:00Z,2026-05-31T15:00:00Z,Low,Port Operations Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0050,Labour Action,Ahmedabad,LANE038,2026-10-22T02:00:00Z,2026-10-24T17:00:00Z,Low,Road Authority Bulletin,Synthetic classroom disruption event; verify against current operational sources.
+DIS0051,Flight Capacity Constraint,Singapore,LANE047,2026-11-09T22:00:00Z,2026-11-11T08:00:00Z,High,Road Authority Bulletin,Synthetic classroom disruption event; verify against current operational sources.
+DIS0052,Road Closure,Delhi NCR,LANE028,2025-12-22T06:00:00Z,2025-12-22T19:00:00Z,Low,Road Authority Bulletin,Synthetic classroom disruption event; verify against current operational sources.
+DIS0053,Port Congestion,Mumbai,LANE039,2026-09-29T19:00:00Z,2026-09-30T10:00:00Z,Moderate,Port Operations Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0054,Flight Capacity Constraint,Singapore,LANE036,2026-02-25T03:00:00Z,2026-02-26T20:00:00Z,High,Road Authority Bulletin,Synthetic classroom disruption event; verify against current operational sources.
+DIS0055,Road Closure,Ahmedabad,LANE039,2026-11-28T04:00:00Z,2026-11-29T23:00:00Z,Critical,Port Operations Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0056,Customs System Delay,Kolkata,LANE047,2026-02-17T02:00:00Z,2026-02-21T21:00:00Z,Moderate,Road Authority Bulletin,Synthetic classroom disruption event; verify against current operational sources.
+DIS0057,Severe Weather,Pune,LANE022,2026-10-05T06:00:00Z,2026-10-10T05:00:00Z,Critical,Road Authority Bulletin,Synthetic classroom disruption event; verify against current operational sources.
+DIS0058,Port Congestion,Mumbai,LANE028,2026-09-10T23:00:00Z,2026-09-15T02:00:00Z,High,Carrier Advisory,Synthetic classroom disruption event; verify against current operational sources.
+DIS0059,Customs System Delay,Hyderabad,LANE005,2026-08-13T12:00:00Z,2026-08-14T13:00:00Z,Low,Port Operations Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0060,Port Congestion,Chennai,LANE009,2026-02-02T15:00:00Z,2026-02-05T04:00:00Z,Low,Carrier Advisory,Synthetic classroom disruption event; verify against current operational sources.
+DIS0061,Labour Action,Pune,LANE047,2026-02-22T10:00:00Z,2026-02-24T20:00:00Z,Low,Carrier Advisory,Synthetic classroom disruption event; verify against current operational sources.
+DIS0062,Port Congestion,Singapore,LANE033,2026-07-02T07:00:00Z,2026-07-04T10:00:00Z,Moderate,Weather Advisory Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0063,Port Congestion,Chennai,LANE036,2026-10-26T04:00:00Z,2026-10-27T14:00:00Z,High,Port Operations Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0064,Severe Weather,Pune,LANE036,2026-06-09T04:00:00Z,2026-06-12T11:00:00Z,Low,Carrier Advisory,Synthetic classroom disruption event; verify against current operational sources.
+DIS0065,Labour Action,Delhi NCR,LANE022,2025-12-20T18:00:00Z,2025-12-21T23:00:00Z,High,Port Operations Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0066,Severe Weather,Singapore,LANE043,2026-04-03T20:00:00Z,2026-04-08T17:00:00Z,Critical,Port Operations Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0067,Customs System Delay,Shanghai,LANE006,2026-03-07T20:00:00Z,2026-03-12T00:00:00Z,Moderate,Road Authority Bulletin,Synthetic classroom disruption event; verify against current operational sources.
+DIS0068,Labour Action,Busan,LANE024,2026-09-13T14:00:00Z,2026-09-16T06:00:00Z,High,Carrier Advisory,Synthetic classroom disruption event; verify against current operational sources.
+DIS0069,Port Congestion,Jebel Ali,LANE011,2026-01-27T23:00:00Z,2026-02-01T22:00:00Z,Low,Port Operations Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0070,Customs System Delay,Pune,LANE032,2026-06-04T18:00:00Z,2026-06-07T08:00:00Z,Critical,Road Authority Bulletin,Synthetic classroom disruption event; verify against current operational sources.
+DIS0071,Flight Capacity Constraint,Hamburg,LANE023,2026-06-05T11:00:00Z,2026-06-06T20:00:00Z,Critical,Port Operations Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0072,Customs System Delay,Singapore,LANE032,2026-06-12T08:00:00Z,2026-06-16T04:00:00Z,High,Port Operations Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0073,Flight Capacity Constraint,Singapore,LANE001,2026-04-30T12:00:00Z,2026-05-02T20:00:00Z,Moderate,Carrier Advisory,Synthetic classroom disruption event; verify against current operational sources.
+DIS0074,Severe Weather,Chennai,LANE019,2026-04-24T04:00:00Z,2026-04-28T12:00:00Z,High,Port Operations Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0075,Customs System Delay,Pune,LANE012,2025-12-06T06:00:00Z,2025-12-09T03:00:00Z,Moderate,Road Authority Bulletin,Synthetic classroom disruption event; verify against current operational sources.
+DIS0076,Severe Weather,Ahmedabad,LANE036,2026-11-29T13:00:00Z,2026-12-03T13:00:00Z,High,Port Operations Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0077,Customs System Delay,Singapore,LANE028,2026-08-29T01:00:00Z,2026-09-02T21:00:00Z,Low,Road Authority Bulletin,Synthetic classroom disruption event; verify against current operational sources.
+DIS0078,Labour Action,Singapore,LANE028,2026-01-23T03:00:00Z,2026-01-27T23:00:00Z,Critical,Road Authority Bulletin,Synthetic classroom disruption event; verify against current operational sources.
+DIS0079,Road Closure,Shanghai,LANE021,2026-06-16T15:00:00Z,2026-06-17T11:00:00Z,Moderate,Road Authority Bulletin,Synthetic classroom disruption event; verify against current operational sources.
+DIS0080,Road Closure,Hamburg,LANE016,2026-08-05T00:00:00Z,2026-08-05T17:00:00Z,Critical,Road Authority Bulletin,Synthetic classroom disruption event; verify against current operational sources.
+DIS0081,Road Closure,Delhi NCR,LANE048,2026-11-23T16:00:00Z,2026-11-24T08:00:00Z,High,Weather Advisory Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0082,Severe Weather,Rotterdam,LANE033,2026-07-16T08:00:00Z,2026-07-20T17:00:00Z,Low,Weather Advisory Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0083,Customs System Delay,Jebel Ali,LANE016,2026-07-27T12:00:00Z,2026-07-29T14:00:00Z,Low,Weather Advisory Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0084,Severe Weather,Rotterdam,LANE010,2026-05-24T17:00:00Z,2026-05-26T00:00:00Z,Low,Weather Advisory Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0085,Flight Capacity Constraint,Singapore,LANE029,2026-11-03T07:00:00Z,2026-11-06T00:00:00Z,High,Carrier Advisory,Synthetic classroom disruption event; verify against current operational sources.
+DIS0086,Port Congestion,Hyderabad,LANE029,2026-03-14T01:00:00Z,2026-03-16T15:00:00Z,High,Carrier Advisory,Synthetic classroom disruption event; verify against current operational sources.
+DIS0087,Flight Capacity Constraint,Rotterdam,LANE020,2026-01-08T08:00:00Z,2026-01-10T11:00:00Z,Critical,Road Authority Bulletin,Synthetic classroom disruption event; verify against current operational sources.
+DIS0088,Labour Action,Delhi NCR,LANE005,2025-12-26T16:00:00Z,2025-12-27T05:00:00Z,Low,Road Authority Bulletin,Synthetic classroom disruption event; verify against current operational sources.
+DIS0089,Flight Capacity Constraint,Singapore,LANE029,2026-10-12T21:00:00Z,2026-10-16T05:00:00Z,Moderate,Carrier Advisory,Synthetic classroom disruption event; verify against current operational sources.
+DIS0090,Severe Weather,Singapore,LANE029,2026-10-21T16:00:00Z,2026-10-24T14:00:00Z,Low,Carrier Advisory,Synthetic classroom disruption event; verify against current operational sources.
+DIS0091,Customs System Delay,Busan,LANE003,2026-01-27T13:00:00Z,2026-01-30T11:00:00Z,Moderate,Road Authority Bulletin,Synthetic classroom disruption event; verify against current operational sources.
+DIS0092,Flight Capacity Constraint,Rotterdam,LANE011,2026-09-26T23:00:00Z,2026-09-30T00:00:00Z,High,Carrier Advisory,Synthetic classroom disruption event; verify against current operational sources.
+DIS0093,Road Closure,Mumbai,LANE044,2026-06-12T02:00:00Z,2026-06-14T09:00:00Z,Low,Carrier Advisory,Synthetic classroom disruption event; verify against current operational sources.
+DIS0094,Port Congestion,Kolkata,LANE044,2026-01-14T23:00:00Z,2026-01-16T23:00:00Z,Critical,Carrier Advisory,Synthetic classroom disruption event; verify against current operational sources.
+DIS0095,Customs System Delay,Rotterdam,LANE010,2026-05-22T00:00:00Z,2026-05-26T02:00:00Z,High,Port Operations Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0096,Labour Action,Delhi NCR,LANE009,2026-03-07T13:00:00Z,2026-03-09T15:00:00Z,Low,Carrier Advisory,Synthetic classroom disruption event; verify against current operational sources.
+DIS0097,Labour Action,Jebel Ali,LANE043,2026-08-15T03:00:00Z,2026-08-18T19:00:00Z,Low,Road Authority Bulletin,Synthetic classroom disruption event; verify against current operational sources.
+DIS0098,Port Congestion,Chennai,LANE020,2026-11-13T03:00:00Z,2026-11-15T07:00:00Z,Moderate,Weather Advisory Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0099,Road Closure,Colombo,LANE015,2026-07-22T06:00:00Z,2026-07-26T14:00:00Z,Moderate,Weather Advisory Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0100,Port Congestion,Ahmedabad,LANE050,2026-01-22T16:00:00Z,2026-01-24T11:00:00Z,Low,Carrier Advisory,Synthetic classroom disruption event; verify against current operational sources.
+DIS0101,Road Closure,Jebel Ali,LANE011,2026-02-28T11:00:00Z,2026-03-03T21:00:00Z,Moderate,Weather Advisory Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0102,Road Closure,Chennai,LANE044,2026-09-25T18:00:00Z,2026-09-26T05:00:00Z,Moderate,Road Authority Bulletin,Synthetic classroom disruption event; verify against current operational sources.
+DIS0103,Customs System Delay,Bengaluru,LANE015,2026-06-13T12:00:00Z,2026-06-17T18:00:00Z,Moderate,Carrier Advisory,Synthetic classroom disruption event; verify against current operational sources.
+DIS0104,Severe Weather,Chennai,LANE044,2026-10-17T04:00:00Z,2026-10-21T20:00:00Z,Critical,Road Authority Bulletin,Synthetic classroom disruption event; verify against current operational sources.
+DIS0105,Road Closure,Ahmedabad,LANE034,2026-06-11T08:00:00Z,2026-06-15T17:00:00Z,Critical,Weather Advisory Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0106,Flight Capacity Constraint,Jebel Ali,LANE017,2026-04-16T07:00:00Z,2026-04-20T19:00:00Z,Low,Road Authority Bulletin,Synthetic classroom disruption event; verify against current operational sources.
+DIS0107,Port Congestion,Ahmedabad,LANE008,2026-08-11T09:00:00Z,2026-08-14T13:00:00Z,High,Port Operations Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0108,Road Closure,Ahmedabad,LANE010,2026-03-20T10:00:00Z,2026-03-22T02:00:00Z,Critical,Port Operations Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0109,Road Closure,Chennai,LANE002,2026-05-01T13:00:00Z,2026-05-06T03:00:00Z,Critical,Port Operations Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0110,Labour Action,Nhava Sheva,LANE025,2026-08-28T15:00:00Z,2026-08-31T13:00:00Z,Low,Carrier Advisory,Synthetic classroom disruption event; verify against current operational sources.
+DIS0111,Labour Action,Hamburg,LANE046,2026-05-03T06:00:00Z,2026-05-03T15:00:00Z,High,Weather Advisory Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0112,Labour Action,Hyderabad,LANE045,2026-03-04T22:00:00Z,2026-03-05T08:00:00Z,Moderate,Road Authority Bulletin,Synthetic classroom disruption event; verify against current operational sources.
+DIS0113,Port Congestion,Rotterdam,LANE002,2026-10-03T05:00:00Z,2026-10-06T17:00:00Z,High,Weather Advisory Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0114,Customs System Delay,Rotterdam,LANE034,2026-03-13T01:00:00Z,2026-03-16T05:00:00Z,Critical,Port Operations Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0115,Labour Action,Hamburg,LANE004,2026-06-15T16:00:00Z,2026-06-17T04:00:00Z,Moderate,Road Authority Bulletin,Synthetic classroom disruption event; verify against current operational sources.
+DIS0116,Port Congestion,Hyderabad,LANE039,2026-10-09T01:00:00Z,2026-10-09T15:00:00Z,Low,Weather Advisory Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0117,Road Closure,Shanghai,LANE040,2026-03-09T00:00:00Z,2026-03-10T19:00:00Z,High,Weather Advisory Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0118,Customs System Delay,Rotterdam,LANE034,2026-09-11T09:00:00Z,2026-09-12T14:00:00Z,High,Port Operations Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0119,Flight Capacity Constraint,Ahmedabad,LANE036,2026-11-25T02:00:00Z,2026-11-28T05:00:00Z,Low,Road Authority Bulletin,Synthetic classroom disruption event; verify against current operational sources.
+DIS0120,Customs System Delay,Delhi NCR,LANE024,2026-10-17T22:00:00Z,2026-10-18T09:00:00Z,High,Port Operations Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0121,Port Congestion,Chennai,LANE016,2026-08-01T18:00:00Z,2026-08-06T04:00:00Z,Low,Carrier Advisory,Synthetic classroom disruption event; verify against current operational sources.
+DIS0122,Labour Action,Kolkata,LANE022,2026-03-02T01:00:00Z,2026-03-02T12:00:00Z,Moderate,Road Authority Bulletin,Synthetic classroom disruption event; verify against current operational sources.
+DIS0123,Severe Weather,Jebel Ali,LANE005,2026-10-23T16:00:00Z,2026-10-27T06:00:00Z,Critical,Port Operations Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0124,Port Congestion,Colombo,LANE003,2026-06-19T07:00:00Z,2026-06-20T14:00:00Z,High,Carrier Advisory,Synthetic classroom disruption event; verify against current operational sources.
+DIS0125,Flight Capacity Constraint,Hyderabad,LANE017,2026-11-17T20:00:00Z,2026-11-20T04:00:00Z,Low,Weather Advisory Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0126,Port Congestion,Mumbai,LANE018,2026-06-14T07:00:00Z,2026-06-16T10:00:00Z,Low,Carrier Advisory,Synthetic classroom disruption event; verify against current operational sources.
+DIS0127,Road Closure,Bengaluru,LANE025,2026-09-25T07:00:00Z,2026-09-30T06:00:00Z,High,Weather Advisory Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0128,Road Closure,Chennai,LANE034,2026-11-04T17:00:00Z,2026-11-08T15:00:00Z,High,Port Operations Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0129,Road Closure,Rotterdam,LANE012,2026-09-16T19:00:00Z,2026-09-17T11:00:00Z,High,Carrier Advisory,Synthetic classroom disruption event; verify against current operational sources.
+DIS0130,Labour Action,Delhi NCR,LANE020,2026-02-09T00:00:00Z,2026-02-09T16:00:00Z,Critical,Road Authority Bulletin,Synthetic classroom disruption event; verify against current operational sources.
+DIS0131,Road Closure,Chennai,LANE029,2026-03-24T18:00:00Z,2026-03-28T16:00:00Z,Low,Carrier Advisory,Synthetic classroom disruption event; verify against current operational sources.
+DIS0132,Customs System Delay,Singapore,LANE005,2026-09-23T22:00:00Z,2026-09-25T15:00:00Z,Critical,Carrier Advisory,Synthetic classroom disruption event; verify against current operational sources.
+DIS0133,Customs System Delay,Busan,LANE002,2026-11-16T06:00:00Z,2026-11-20T18:00:00Z,Moderate,Road Authority Bulletin,Synthetic classroom disruption event; verify against current operational sources.
+DIS0134,Port Congestion,Nhava Sheva,LANE050,2025-12-24T18:00:00Z,2025-12-25T16:00:00Z,High,Carrier Advisory,Synthetic classroom disruption event; verify against current operational sources.
+DIS0135,Port Congestion,Rotterdam,LANE010,2026-08-19T08:00:00Z,2026-08-22T14:00:00Z,Critical,Carrier Advisory,Synthetic classroom disruption event; verify against current operational sources.
+DIS0136,Port Congestion,Singapore,LANE009,2026-08-11T23:00:00Z,2026-08-14T13:00:00Z,High,Road Authority Bulletin,Synthetic classroom disruption event; verify against current operational sources.
+DIS0137,Labour Action,Nhava Sheva,LANE008,2026-07-03T14:00:00Z,2026-07-07T07:00:00Z,Low,Weather Advisory Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0138,Road Closure,Kolkata,LANE008,2026-11-06T16:00:00Z,2026-11-09T16:00:00Z,High,Carrier Advisory,Synthetic classroom disruption event; verify against current operational sources.
+DIS0139,Flight Capacity Constraint,Delhi NCR,LANE045,2026-10-01T15:00:00Z,2026-10-03T00:00:00Z,Critical,Weather Advisory Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0140,Port Congestion,Bengaluru,LANE012,2026-02-22T17:00:00Z,2026-02-23T16:00:00Z,Critical,Port Operations Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0141,Labour Action,Rotterdam,LANE036,2026-07-07T04:00:00Z,2026-07-10T23:00:00Z,High,Carrier Advisory,Synthetic classroom disruption event; verify against current operational sources.
+DIS0142,Customs System Delay,Busan,LANE024,2026-03-18T12:00:00Z,2026-03-22T13:00:00Z,Moderate,Port Operations Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0143,Severe Weather,Nhava Sheva,LANE032,2026-04-17T04:00:00Z,2026-04-21T15:00:00Z,Low,Carrier Advisory,Synthetic classroom disruption event; verify against current operational sources.
+DIS0144,Flight Capacity Constraint,Jebel Ali,LANE040,2026-08-09T20:00:00Z,2026-08-12T13:00:00Z,Low,Port Operations Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0145,Customs System Delay,Hyderabad,LANE034,2026-06-30T03:00:00Z,2026-07-02T11:00:00Z,Critical,Road Authority Bulletin,Synthetic classroom disruption event; verify against current operational sources.
+DIS0146,Labour Action,Rotterdam,LANE029,2026-01-20T08:00:00Z,2026-01-21T06:00:00Z,Critical,Carrier Advisory,Synthetic classroom disruption event; verify against current operational sources.
+DIS0147,Flight Capacity Constraint,Singapore,LANE012,2026-02-26T14:00:00Z,2026-03-03T12:00:00Z,Moderate,Road Authority Bulletin,Synthetic classroom disruption event; verify against current operational sources.
+DIS0148,Port Congestion,Hamburg,LANE034,2026-11-09T06:00:00Z,2026-11-14T03:00:00Z,Moderate,Carrier Advisory,Synthetic classroom disruption event; verify against current operational sources.
+DIS0149,Labour Action,Nhava Sheva,LANE023,2026-03-23T09:00:00Z,2026-03-24T11:00:00Z,High,Port Operations Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0150,Customs System Delay,Kolkata,LANE018,2026-05-21T01:00:00Z,2026-05-22T08:00:00Z,Moderate,Carrier Advisory,Synthetic classroom disruption event; verify against current operational sources.
+DIS0151,Customs System Delay,Busan,LANE038,2026-02-02T18:00:00Z,2026-02-05T16:00:00Z,Moderate,Weather Advisory Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0152,Flight Capacity Constraint,Singapore,LANE002,2026-07-19T11:00:00Z,2026-07-24T04:00:00Z,Low,Port Operations Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0153,Severe Weather,Singapore,LANE027,2026-05-30T16:00:00Z,2026-06-03T09:00:00Z,Low,Road Authority Bulletin,Synthetic classroom disruption event; verify against current operational sources.
+DIS0154,Labour Action,Hyderabad,LANE016,2026-06-16T17:00:00Z,2026-06-20T09:00:00Z,Critical,Carrier Advisory,Synthetic classroom disruption event; verify against current operational sources.
+DIS0155,Customs System Delay,Singapore,LANE011,2026-10-06T14:00:00Z,2026-10-07T05:00:00Z,Critical,Road Authority Bulletin,Synthetic classroom disruption event; verify against current operational sources.
+DIS0156,Severe Weather,Mumbai,LANE039,2026-10-27T13:00:00Z,2026-10-30T06:00:00Z,Moderate,Carrier Advisory,Synthetic classroom disruption event; verify against current operational sources.
+DIS0157,Labour Action,Delhi NCR,LANE009,2026-07-06T23:00:00Z,2026-07-11T02:00:00Z,High,Port Operations Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0158,Road Closure,Hamburg,LANE018,2026-07-06T20:00:00Z,2026-07-08T08:00:00Z,Critical,Weather Advisory Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0159,Port Congestion,Delhi NCR,LANE025,2026-03-07T04:00:00Z,2026-03-07T22:00:00Z,Critical,Weather Advisory Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0160,Labour Action,Singapore,LANE047,2026-03-20T00:00:00Z,2026-03-24T14:00:00Z,High,Weather Advisory Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0161,Flight Capacity Constraint,Bengaluru,LANE032,2026-03-19T18:00:00Z,2026-03-22T15:00:00Z,High,Road Authority Bulletin,Synthetic classroom disruption event; verify against current operational sources.
+DIS0162,Road Closure,Ahmedabad,LANE030,2025-12-16T19:00:00Z,2025-12-17T12:00:00Z,Moderate,Weather Advisory Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0163,Port Congestion,Delhi NCR,LANE032,2026-07-29T21:00:00Z,2026-07-30T09:00:00Z,Critical,Carrier Advisory,Synthetic classroom disruption event; verify against current operational sources.
+DIS0164,Port Congestion,Pune,LANE009,2025-12-06T13:00:00Z,2025-12-11T07:00:00Z,High,Carrier Advisory,Synthetic classroom disruption event; verify against current operational sources.
+DIS0165,Port Congestion,Delhi NCR,LANE004,2026-09-02T06:00:00Z,2026-09-04T10:00:00Z,Moderate,Carrier Advisory,Synthetic classroom disruption event; verify against current operational sources.
+DIS0166,Road Closure,Ahmedabad,LANE029,2026-06-16T00:00:00Z,2026-06-16T15:00:00Z,High,Port Operations Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0167,Road Closure,Chennai,LANE022,2026-02-26T20:00:00Z,2026-02-27T14:00:00Z,High,Weather Advisory Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0168,Flight Capacity Constraint,Delhi NCR,LANE033,2026-04-15T21:00:00Z,2026-04-19T08:00:00Z,Low,Port Operations Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0169,Customs System Delay,Mumbai,LANE031,2025-12-27T13:00:00Z,2025-12-28T12:00:00Z,Critical,Weather Advisory Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0170,Labour Action,Rotterdam,LANE021,2026-11-17T22:00:00Z,2026-11-18T21:00:00Z,Moderate,Road Authority Bulletin,Synthetic classroom disruption event; verify against current operational sources.
+DIS0171,Labour Action,Ahmedabad,LANE033,2026-06-23T06:00:00Z,2026-06-26T15:00:00Z,Critical,Carrier Advisory,Synthetic classroom disruption event; verify against current operational sources.
+DIS0172,Port Congestion,Chennai,LANE022,2026-10-21T04:00:00Z,2026-10-25T18:00:00Z,Low,Road Authority Bulletin,Synthetic classroom disruption event; verify against current operational sources.
+DIS0173,Customs System Delay,Shanghai,LANE039,2026-06-29T00:00:00Z,2026-07-03T11:00:00Z,Critical,Carrier Advisory,Synthetic classroom disruption event; verify against current operational sources.
+DIS0174,Port Congestion,Singapore,LANE031,2026-05-05T08:00:00Z,2026-05-09T10:00:00Z,Moderate,Road Authority Bulletin,Synthetic classroom disruption event; verify against current operational sources.
+DIS0175,Customs System Delay,Nhava Sheva,LANE003,2026-03-11T21:00:00Z,2026-03-16T12:00:00Z,Low,Weather Advisory Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0176,Labour Action,Pune,LANE010,2025-12-13T22:00:00Z,2025-12-16T12:00:00Z,Critical,Weather Advisory Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0177,Flight Capacity Constraint,Hyderabad,LANE048,2026-09-07T03:00:00Z,2026-09-10T01:00:00Z,Low,Weather Advisory Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0178,Flight Capacity Constraint,Mumbai,LANE043,2026-11-20T02:00:00Z,2026-11-21T10:00:00Z,Critical,Road Authority Bulletin,Synthetic classroom disruption event; verify against current operational sources.
+DIS0179,Road Closure,Kolkata,LANE022,2026-07-03T04:00:00Z,2026-07-04T08:00:00Z,High,Carrier Advisory,Synthetic classroom disruption event; verify against current operational sources.
+DIS0180,Severe Weather,Chennai,LANE036,2026-10-27T12:00:00Z,2026-10-28T18:00:00Z,High,Weather Advisory Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0181,Labour Action,Colombo,LANE045,2026-06-22T04:00:00Z,2026-06-26T12:00:00Z,Critical,Carrier Advisory,Synthetic classroom disruption event; verify against current operational sources.
+DIS0182,Flight Capacity Constraint,Chennai,LANE019,2026-10-24T13:00:00Z,2026-10-26T15:00:00Z,Low,Road Authority Bulletin,Synthetic classroom disruption event; verify against current operational sources.
+DIS0183,Labour Action,Jebel Ali,LANE019,2026-08-27T08:00:00Z,2026-08-31T22:00:00Z,Low,Carrier Advisory,Synthetic classroom disruption event; verify against current operational sources.
+DIS0184,Road Closure,Chennai,LANE048,2026-01-23T22:00:00Z,2026-01-26T00:00:00Z,Critical,Weather Advisory Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0185,Flight Capacity Constraint,Chennai,LANE036,2026-04-17T22:00:00Z,2026-04-22T13:00:00Z,High,Weather Advisory Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0186,Customs System Delay,Singapore,LANE016,2026-02-13T13:00:00Z,2026-02-17T01:00:00Z,Moderate,Port Operations Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0187,Customs System Delay,Nhava Sheva,LANE004,2026-11-28T12:00:00Z,2026-11-29T22:00:00Z,Low,Road Authority Bulletin,Synthetic classroom disruption event; verify against current operational sources.
+DIS0188,Road Closure,Hamburg,LANE044,2026-07-14T11:00:00Z,2026-07-18T12:00:00Z,Moderate,Port Operations Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0189,Customs System Delay,Hyderabad,LANE031,2026-03-18T19:00:00Z,2026-03-21T05:00:00Z,Moderate,Carrier Advisory,Synthetic classroom disruption event; verify against current operational sources.
+DIS0190,Customs System Delay,Singapore,LANE050,2026-07-08T06:00:00Z,2026-07-10T00:00:00Z,Low,Weather Advisory Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0191,Road Closure,Busan,LANE003,2025-12-26T11:00:00Z,2025-12-27T15:00:00Z,Critical,Road Authority Bulletin,Synthetic classroom disruption event; verify against current operational sources.
+DIS0192,Labour Action,Singapore,LANE001,2026-04-07T04:00:00Z,2026-04-11T09:00:00Z,High,Port Operations Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0193,Road Closure,Kolkata,LANE034,2026-07-17T17:00:00Z,2026-07-19T11:00:00Z,Critical,Weather Advisory Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0194,Labour Action,Colombo,LANE008,2026-11-10T05:00:00Z,2026-11-12T22:00:00Z,High,Weather Advisory Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0195,Labour Action,Busan,LANE001,2026-10-10T06:00:00Z,2026-10-13T22:00:00Z,High,Carrier Advisory,Synthetic classroom disruption event; verify against current operational sources.
+DIS0196,Flight Capacity Constraint,Delhi NCR,LANE028,2026-04-11T20:00:00Z,2026-04-13T00:00:00Z,High,Port Operations Feed,Synthetic classroom disruption event; verify against current operational sources.
+DIS0197,Port Congestion,Busan,LANE009,2026-08-31T15:00:00Z,2026-09-04T10:00:00Z,Critical,Carrier Advisory,Synthetic classroom disruption event; verify against current operational sources.
+DIS0198,Labour Action,Delhi NCR,LANE016,2026-05-19T08:00:00Z,2026-05-19T14:00:00Z,Critical,Carrier Advisory,Synthetic classroom disruption event; verify against current operational sources.
+DIS0199,Flight Capacity Constraint,Singapore,LANE001,2026-07-14T00:00:00Z,2026-07-15T20:00:00Z,High,Carrier Advisory,Synthetic classroom disruption event; verify against current operational sources.
+DIS0200,Customs System Delay,Hamburg,LANE030,2026-05-11T07:00:00Z,2026-05-11T20:00:00Z,High,Weather Advisory Feed,Synthetic classroom disruption event; verify against current operational sources.

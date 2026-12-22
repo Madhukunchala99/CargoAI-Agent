@@ -1,0 +1,8 @@
+node_modules
+dist
+.env
+**/firebase-admin*.json
+*.key
+*.pem
+
+test-only

@@ -1,0 +1,105 @@
+
+================================================================================
+FILE: 01_shipment_master.csv
+Total records: 500
+Total columns: 17
+Columns: ['shipment_id', 'carrier_id', 'lane_id', 'origin', 'destination', 'mode', 'container_or_vehicle_type', 'planned_departure_utc', 'planned_arrival_utc', 'actual_arrival_utc', 'sku_id', 'quantity', 'product_category', 'handling_requirement', 'origin_hub_id', 'destination_hub_id', 'current_status']
+First record: {'shipment_id': 'SHP0001', 'carrier_id': 'CAR008', 'lane_id': 'LANE001', 'origin': 'Shanghai', 'destination': 'Pune', 'mode': 'Sea', 'container_or_vehicle_type': '20ft Container', 'planned_departure_utc': '2026-06-26T21:00:00Z', 'planned_arrival_utc': '2026-07-15T18:35:59Z', 'actual_arrival_utc': '', 'sku_id': 'SKU012', 'quantity': '1328', 'product_category': 'Automotive Parts', 'handling_requirement': 'Standard', 'origin_hub_id': 'HUB_S', 'destination_hub_id': 'HUB_N', 'current_status': 'Delayed'}
+
+================================================================================
+FILE: 02_tracking_events.csv
+Total records: 20000
+Total columns: 9
+Columns: ['tracking_event_id', 'shipment_id', 'event_timestamp_utc', 'event_type', 'location', 'status', 'source_system', 'source_timezone', 'data_quality_status']
+First record: {'tracking_event_id': 'TRK000101', 'shipment_id': 'SHP0001', 'event_timestamp_utc': '2026-06-26T21:00:00Z', 'event_type': 'Booking Confirmed', 'location': 'Shanghai', 'status': 'Confirmed', 'source_system': 'Carrier API', 'source_timezone': 'UTC', 'data_quality_status': 'Validated'}
+
+================================================================================
+FILE: 03_carrier_records.csv
+Total records: 15
+Total columns: 8
+Columns: ['carrier_id', 'carrier_name', 'modes_served', 'service_level', 'on_time_performance_pct', 'reliability_score', 'contact_email', 'active_status']
+First record: {'carrier_id': 'CAR001', 'carrier_name': 'Apex Logistics', 'modes_served': 'Sea, Air, Road', 'service_level': 'Standard', 'on_time_performance_pct': '82.46', 'reliability_score': '0.919', 'contact_email': 'operations1@example-logistics.test', 'active_status': 'Active'}
+
+================================================================================
+FILE: 04_lane_port_records.csv
+Total records: 50
+Total columns: 10
+Columns: ['lane_id', 'origin_location', 'destination_location', 'origin_port_or_hub', 'destination_port_or_hub', 'mode', 'average_transit_days', 'average_port_dwell_hours', 'congestion_indicator', 'seasonality_notes']
+First record: {'lane_id': 'LANE001', 'origin_location': 'Shanghai', 'destination_location': 'Pune', 'origin_port_or_hub': 'Shanghai', 'destination_port_or_hub': 'Pune', 'mode': 'Sea', 'average_transit_days': '18.9', 'average_port_dwell_hours': '30.9', 'congestion_indicator': 'High', 'seasonality_notes': 'Holiday volume variation'}
+
+================================================================================
+FILE: 05_disruption_weather_events.csv
+Total records: 200
+Total columns: 9
+Columns: ['event_id', 'event_type', 'affected_location', 'affected_lane_id', 'start_time_utc', 'end_time_utc', 'severity', 'source_name', 'event_summary']
+First record: {'event_id': 'DIS0001', 'event_type': 'Flight Capacity Constraint', 'affected_location': 'Chennai', 'affected_lane_id': 'LANE040', 'start_time_utc': '2026-01-07T00:00:00Z', 'end_time_utc': '2026-01-08T06:00:00Z', 'severity': 'Critical', 'source_name': 'Road Authority Bulletin', 'event_summary': 'Synthetic classroom disruption event; verify against current operational sources.'}
+
+================================================================================
+FILE: 06_customer_orders_sla.csv
+Total records: 1000
+Total columns: 12
+Columns: ['order_id', 'customer_id', 'customer_name', 'shipment_id', 'sku_id', 'quantity', 'order_date_utc', 'committed_delivery_utc', 'priority', 'sla_id', 'penalty_clause_inr_per_day', 'order_status']
+First record: {'order_id': 'ORD0001', 'customer_id': 'CUST001', 'customer_name': 'Customer 001', 'shipment_id': 'SHP0001', 'sku_id': 'SKU012', 'quantity': '664', 'order_date_utc': '2026-06-03T21:00:00Z', 'committed_delivery_utc': '2026-07-18T18:35:59Z', 'priority': 'Medium', 'sla_id': 'SLA001', 'penalty_clause_inr_per_day': '0', 'order_status': 'Fulfilled'}
+
+================================================================================
+FILE: 07_purchase_orders.csv
+Total records: 400
+Total columns: 9
+Columns: ['po_id', 'supplier_id', 'sku_id', 'hub_id', 'quantity', 'order_date_utc', 'expected_delivery_utc', 'order_status', 'unit_cost_inr']
+First record: {'po_id': 'PO0001', 'supplier_id': 'SUP001', 'sku_id': 'SKU014', 'hub_id': 'HUB_W', 'quantity': '4586', 'order_date_utc': '2026-02-10T00:00:00Z', 'expected_delivery_utc': '2026-03-19T00:00:00Z', 'order_status': 'Confirmed', 'unit_cost_inr': '18246.2'}
+
+================================================================================
+FILE: 08_supplier_records.csv
+Total records: 30
+Total columns: 8
+Columns: ['supplier_id', 'supplier_name', 'country', 'qualification_status', 'average_lead_time_days', 'monthly_capacity_units', 'reliability_score', 'supplied_sku_ids']
+First record: {'supplier_id': 'SUP001', 'supplier_name': 'Aster Components 01', 'country': 'Germany', 'qualification_status': 'Conditional', 'average_lead_time_days': '37', 'monthly_capacity_units': '9201', 'reliability_score': '0.746', 'supplied_sku_ids': 'SKU043;SKU120;SKU033;SKU137;SKU007;SKU101;SKU145;SKU022;SKU110;SKU035'}
+
+================================================================================
+FILE: 09_sku_master.csv
+Total records: 150
+Total columns: 10
+Columns: ['sku_id', 'sku_description', 'product_category', 'unit_of_measure', 'unit_cost_inr', 'handling_requirement', 'temperature_min_c', 'temperature_max_c', 'compatible_sku_ids', 'active_status']
+First record: {'sku_id': 'SKU001', 'sku_description': 'Electronic Components Item 001', 'product_category': 'Electronic Components', 'unit_of_measure': 'units', 'unit_cost_inr': '7064.63', 'handling_requirement': 'Fragile', 'temperature_min_c': '', 'temperature_max_c': '', 'compatible_sku_ids': '', 'active_status': 'Active'}
+
+================================================================================
+FILE: 10_inventory_records.csv
+Total records: 450
+Total columns: 9
+Columns: ['inventory_record_id', 'sku_id', 'hub_id', 'on_hand_quantity', 'reserved_quantity', 'available_quantity', 'safety_stock_quantity', 'daily_consumption_units', 'inventory_as_of_utc']
+First record: {'inventory_record_id': 'INV-SKU001-HUB_W', 'sku_id': 'SKU001', 'hub_id': 'HUB_W', 'on_hand_quantity': '1254', 'reserved_quantity': '264', 'available_quantity': '990', 'safety_stock_quantity': '208', 'daily_consumption_units': '14', 'inventory_as_of_utc': '2026-11-30T22:00:00Z'}
+
+================================================================================
+FILE: 11_customs_compliance_records.csv
+Total records: 500
+Total columns: 7
+Columns: ['customs_record_id', 'shipment_id', 'document_status', 'clearance_stage', 'hold_reason', 'regulatory_notes', 'last_updated_utc']
+First record: {'customs_record_id': 'CUS0001', 'shipment_id': 'SHP0001', 'document_status': 'Complete', 'clearance_stage': 'In Transit', 'hold_reason': 'None', 'regulatory_notes': 'Synthetic classroom record; confirm actual requirements with authorised compliance personnel.', 'last_updated_utc': '2026-11-22T00:00:00Z'}
+
+================================================================================
+FILE: 12_freight_rate_cost_records.csv
+Total records: 300
+Total columns: 11
+Columns: ['freight_rate_id', 'carrier_id', 'lane_id', 'mode', 'currency', 'base_rate_inr', 'expedite_surcharge_inr', 'demurrage_per_day_inr', 'detention_per_day_inr', 'effective_from', 'effective_to']
+First record: {'freight_rate_id': 'FRT0001', 'carrier_id': 'CAR012', 'lane_id': 'LANE042', 'mode': 'Air', 'currency': 'INR', 'base_rate_inr': '199878.72', 'expedite_surcharge_inr': '54926.87', 'demurrage_per_day_inr': '7791.71', 'detention_per_day_inr': '2011.8', 'effective_from': '2026-01-01', 'effective_to': '2026-12-31'}
+
+================================================================================
+FILE: 13_logistics_budgets.csv
+Total records: 36
+Total columns: 8
+Columns: ['budget_id', 'hub_id', 'planning_period', 'currency', 'allocated_budget_inr', 'actual_expenditure_inr', 'committed_costs_inr', 'available_budget_inr']
+First record: {'budget_id': 'BUD-HUB_W-01', 'hub_id': 'HUB_W', 'planning_period': '2026-01', 'currency': 'INR', 'allocated_budget_inr': '1000000', 'actual_expenditure_inr': '257874', 'committed_costs_inr': '70431', 'available_budget_inr': '671695'}
+
+================================================================================
+FILE: 14_knowledge_base_index.csv
+Total records: 15
+Total columns: 12
+Columns: ['document_id', 'title', 'document_type', 'version', 'effective_date', 'expiry_date', 'applicable_carrier', 'applicable_lane', 'applicable_product_category', 'file_name', 'source_label', 'summary']
+First record: {'document_id': 'KBDOC001', 'title': 'Carrier Contract and SLA Framework', 'document_type': 'Carrier contracts', 'version': '1.0', 'effective_date': '2026-01-01', 'expiry_date': '2027-12-31', 'applicable_carrier': 'All applicable carriers', 'applicable_lane': 'All applicable lanes', 'applicable_product_category': 'All applicable categories', 'file_name': 'kbdoc001_carrier_contract_and_sla_framework.md', 'source_label': 'Synthetic classroom material', 'summary': 'Carrier performance and service commitments'}
+
+================================================================================
+FILE: data_dictionary.csv
+Total records: 139
+Total columns: 5
+Columns: ['dataset_file', 'column_name', 'data_type', 'nullable', 'description']
+First record: {'dataset_file': '01_shipment_master.csv', 'column_name': 'shipment_id', 'data_type': 'object', 'nullable': 'False', 'description': 'Synthetic operational field; see project data model.'}

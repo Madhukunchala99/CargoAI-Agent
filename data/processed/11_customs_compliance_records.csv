@@ -1,0 +1,501 @@
+customs_record_id,shipment_id,document_status,clearance_stage,hold_reason,regulatory_notes,last_updated_utc
+CUS0001,SHP0001,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-22T00:00:00Z
+CUS0002,SHP0002,Under Review,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-12-01T00:00:00Z
+CUS0003,SHP0003,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-28T00:00:00Z
+CUS0004,SHP0004,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-11T00:00:00Z
+CUS0005,SHP0005,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-16T00:00:00Z
+CUS0006,SHP0006,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-06T00:00:00Z
+CUS0007,SHP0007,Under Review,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-27T00:00:00Z
+CUS0008,SHP0008,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-30T00:00:00Z
+CUS0009,SHP0009,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-21T00:00:00Z
+CUS0010,SHP0010,Pending,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-25T00:00:00Z
+CUS0011,SHP0011,Under Review,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-01T00:00:00Z
+CUS0012,SHP0012,Under Review,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-03T00:00:00Z
+CUS0013,SHP0013,Pending,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-24T00:00:00Z
+CUS0014,SHP0014,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-20T00:00:00Z
+CUS0015,SHP0015,Pending,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-20T00:00:00Z
+CUS0016,SHP0016,Under Review,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-23T00:00:00Z
+CUS0017,SHP0017,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-27T00:00:00Z
+CUS0018,SHP0018,Pending,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-06T00:00:00Z
+CUS0019,SHP0019,Under Review,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-22T00:00:00Z
+CUS0020,SHP0020,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-23T00:00:00Z
+CUS0021,SHP0021,Under Review,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-19T00:00:00Z
+CUS0022,SHP0022,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-15T00:00:00Z
+CUS0023,SHP0023,Under Review,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-21T00:00:00Z
+CUS0024,SHP0024,Under Review,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-08T00:00:00Z
+CUS0025,SHP0025,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-24T00:00:00Z
+CUS0026,SHP0026,Pending,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-12-01T00:00:00Z
+CUS0027,SHP0027,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-01T00:00:00Z
+CUS0028,SHP0028,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-28T00:00:00Z
+CUS0029,SHP0029,Pending,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-02T00:00:00Z
+CUS0030,SHP0030,Pending,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-26T00:00:00Z
+CUS0031,SHP0031,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-27T00:00:00Z
+CUS0032,SHP0032,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-29T00:00:00Z
+CUS0033,SHP0033,Under Review,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-17T00:00:00Z
+CUS0034,SHP0034,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-18T00:00:00Z
+CUS0035,SHP0035,Pending,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-27T00:00:00Z
+CUS0036,SHP0036,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-03T00:00:00Z
+CUS0037,SHP0037,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-28T00:00:00Z
+CUS0038,SHP0038,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-23T00:00:00Z
+CUS0039,SHP0039,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-02T00:00:00Z
+CUS0040,SHP0040,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-21T00:00:00Z
+CUS0041,SHP0041,Pending,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-29T00:00:00Z
+CUS0042,SHP0042,Under Review,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-30T00:00:00Z
+CUS0043,SHP0043,Under Review,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-17T00:00:00Z
+CUS0044,SHP0044,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-05T00:00:00Z
+CUS0045,SHP0045,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-23T00:00:00Z
+CUS0046,SHP0046,Pending,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-04T00:00:00Z
+CUS0047,SHP0047,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-27T00:00:00Z
+CUS0048,SHP0048,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-05T00:00:00Z
+CUS0049,SHP0049,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-17T00:00:00Z
+CUS0050,SHP0050,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-10T00:00:00Z
+CUS0051,SHP0051,Pending,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-07T00:00:00Z
+CUS0052,SHP0052,Under Review,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-23T00:00:00Z
+CUS0053,SHP0053,Pending,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-14T00:00:00Z
+CUS0054,SHP0054,Pending,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-23T00:00:00Z
+CUS0055,SHP0055,Pending,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-30T00:00:00Z
+CUS0056,SHP0056,Under Review,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-29T00:00:00Z
+CUS0057,SHP0057,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-02T00:00:00Z
+CUS0058,SHP0058,Under Review,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-06T00:00:00Z
+CUS0059,SHP0059,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-12T00:00:00Z
+CUS0060,SHP0060,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-16T00:00:00Z
+CUS0061,SHP0061,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-22T00:00:00Z
+CUS0062,SHP0062,Pending,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-24T00:00:00Z
+CUS0063,SHP0063,Pending,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-25T00:00:00Z
+CUS0064,SHP0064,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-25T00:00:00Z
+CUS0065,SHP0065,Pending,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-18T00:00:00Z
+CUS0066,SHP0066,Pending,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-03T00:00:00Z
+CUS0067,SHP0067,Pending,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-17T00:00:00Z
+CUS0068,SHP0068,Under Review,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-03T00:00:00Z
+CUS0069,SHP0069,Under Review,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-09T00:00:00Z
+CUS0070,SHP0070,Under Review,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-28T00:00:00Z
+CUS0071,SHP0071,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-02T00:00:00Z
+CUS0072,SHP0072,Pending,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-12T00:00:00Z
+CUS0073,SHP0073,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-17T00:00:00Z
+CUS0074,SHP0074,Pending,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-29T00:00:00Z
+CUS0075,SHP0075,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-28T00:00:00Z
+CUS0076,SHP0076,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-13T00:00:00Z
+CUS0077,SHP0077,Pending,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-13T00:00:00Z
+CUS0078,SHP0078,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-29T00:00:00Z
+CUS0079,SHP0079,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-03T00:00:00Z
+CUS0080,SHP0080,Under Review,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-23T00:00:00Z
+CUS0081,SHP0081,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-11T00:00:00Z
+CUS0082,SHP0082,Pending,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-16T00:00:00Z
+CUS0083,SHP0083,Under Review,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-09T00:00:00Z
+CUS0084,SHP0084,Pending,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-16T00:00:00Z
+CUS0085,SHP0085,Under Review,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-12-01T00:00:00Z
+CUS0086,SHP0086,Under Review,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-07T00:00:00Z
+CUS0087,SHP0087,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-23T00:00:00Z
+CUS0088,SHP0088,Pending,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-04T00:00:00Z
+CUS0089,SHP0089,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-29T00:00:00Z
+CUS0090,SHP0090,Under Review,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-07T00:00:00Z
+CUS0091,SHP0091,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-25T00:00:00Z
+CUS0092,SHP0092,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-18T00:00:00Z
+CUS0093,SHP0093,Pending,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-28T00:00:00Z
+CUS0094,SHP0094,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-23T00:00:00Z
+CUS0095,SHP0095,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-09T00:00:00Z
+CUS0096,SHP0096,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-17T00:00:00Z
+CUS0097,SHP0097,Under Review,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-28T00:00:00Z
+CUS0098,SHP0098,Pending,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-08T00:00:00Z
+CUS0099,SHP0099,Pending,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-27T00:00:00Z
+CUS0100,SHP0100,Under Review,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-04T00:00:00Z
+CUS0101,SHP0101,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-17T00:00:00Z
+CUS0102,SHP0102,Pending,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-10T00:00:00Z
+CUS0103,SHP0103,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-21T00:00:00Z
+CUS0104,SHP0104,Pending,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-28T00:00:00Z
+CUS0105,SHP0105,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-06T00:00:00Z
+CUS0106,SHP0106,Under Review,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-04T00:00:00Z
+CUS0107,SHP0107,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-05T00:00:00Z
+CUS0108,SHP0108,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-11T00:00:00Z
+CUS0109,SHP0109,Under Review,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-03T00:00:00Z
+CUS0110,SHP0110,Under Review,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-19T00:00:00Z
+CUS0111,SHP0111,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-05T00:00:00Z
+CUS0112,SHP0112,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-21T00:00:00Z
+CUS0113,SHP0113,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-08T00:00:00Z
+CUS0114,SHP0114,Under Review,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-28T00:00:00Z
+CUS0115,SHP0115,Under Review,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-12T00:00:00Z
+CUS0116,SHP0116,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-28T00:00:00Z
+CUS0117,SHP0117,Under Review,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-14T00:00:00Z
+CUS0118,SHP0118,Pending,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-23T00:00:00Z
+CUS0119,SHP0119,Pending,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-14T00:00:00Z
+CUS0120,SHP0120,Pending,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-12T00:00:00Z
+CUS0121,SHP0121,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-15T00:00:00Z
+CUS0122,SHP0122,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-27T00:00:00Z
+CUS0123,SHP0123,Pending,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-10T00:00:00Z
+CUS0124,SHP0124,Under Review,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-04T00:00:00Z
+CUS0125,SHP0125,Under Review,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-26T00:00:00Z
+CUS0126,SHP0126,Pending,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-24T00:00:00Z
+CUS0127,SHP0127,Pending,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-14T00:00:00Z
+CUS0128,SHP0128,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-02T00:00:00Z
+CUS0129,SHP0129,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-09T00:00:00Z
+CUS0130,SHP0130,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-25T00:00:00Z
+CUS0131,SHP0131,Pending,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-13T00:00:00Z
+CUS0132,SHP0132,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-30T00:00:00Z
+CUS0133,SHP0133,Pending,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-22T00:00:00Z
+CUS0134,SHP0134,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-20T00:00:00Z
+CUS0135,SHP0135,Under Review,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-15T00:00:00Z
+CUS0136,SHP0136,Pending,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-23T00:00:00Z
+CUS0137,SHP0137,Pending,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-08T00:00:00Z
+CUS0138,SHP0138,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-07T00:00:00Z
+CUS0139,SHP0139,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-12T00:00:00Z
+CUS0140,SHP0140,Under Review,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-12-01T00:00:00Z
+CUS0141,SHP0141,Under Review,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-29T00:00:00Z
+CUS0142,SHP0142,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-17T00:00:00Z
+CUS0143,SHP0143,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-09T00:00:00Z
+CUS0144,SHP0144,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-16T00:00:00Z
+CUS0145,SHP0145,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-20T00:00:00Z
+CUS0146,SHP0146,Under Review,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-13T00:00:00Z
+CUS0147,SHP0147,Under Review,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-04T00:00:00Z
+CUS0148,SHP0148,Under Review,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-20T00:00:00Z
+CUS0149,SHP0149,Pending,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-02T00:00:00Z
+CUS0150,SHP0150,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-27T00:00:00Z
+CUS0151,SHP0151,Pending,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-10T00:00:00Z
+CUS0152,SHP0152,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-17T00:00:00Z
+CUS0153,SHP0153,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-14T00:00:00Z
+CUS0154,SHP0154,Pending,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-24T00:00:00Z
+CUS0155,SHP0155,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-22T00:00:00Z
+CUS0156,SHP0156,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-19T00:00:00Z
+CUS0157,SHP0157,Under Review,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-18T00:00:00Z
+CUS0158,SHP0158,Under Review,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-20T00:00:00Z
+CUS0159,SHP0159,Pending,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-21T00:00:00Z
+CUS0160,SHP0160,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-03T00:00:00Z
+CUS0161,SHP0161,Pending,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-14T00:00:00Z
+CUS0162,SHP0162,Under Review,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-09T00:00:00Z
+CUS0163,SHP0163,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-21T00:00:00Z
+CUS0164,SHP0164,Under Review,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-22T00:00:00Z
+CUS0165,SHP0165,Pending,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-02T00:00:00Z
+CUS0166,SHP0166,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-10T00:00:00Z
+CUS0167,SHP0167,Pending,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-08T00:00:00Z
+CUS0168,SHP0168,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-02T00:00:00Z
+CUS0169,SHP0169,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-04T00:00:00Z
+CUS0170,SHP0170,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-23T00:00:00Z
+CUS0171,SHP0171,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-18T00:00:00Z
+CUS0172,SHP0172,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-30T00:00:00Z
+CUS0173,SHP0173,Under Review,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-26T00:00:00Z
+CUS0174,SHP0174,Pending,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-02T00:00:00Z
+CUS0175,SHP0175,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-08T00:00:00Z
+CUS0176,SHP0176,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-05T00:00:00Z
+CUS0177,SHP0177,Pending,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-16T00:00:00Z
+CUS0178,SHP0178,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-25T00:00:00Z
+CUS0179,SHP0179,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-21T00:00:00Z
+CUS0180,SHP0180,Pending,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-19T00:00:00Z
+CUS0181,SHP0181,Under Review,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-12-01T00:00:00Z
+CUS0182,SHP0182,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-12T00:00:00Z
+CUS0183,SHP0183,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-08T00:00:00Z
+CUS0184,SHP0184,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-08T00:00:00Z
+CUS0185,SHP0185,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-19T00:00:00Z
+CUS0186,SHP0186,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-13T00:00:00Z
+CUS0187,SHP0187,Pending,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-22T00:00:00Z
+CUS0188,SHP0188,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-09T00:00:00Z
+CUS0189,SHP0189,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-04T00:00:00Z
+CUS0190,SHP0190,Pending,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-29T00:00:00Z
+CUS0191,SHP0191,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-23T00:00:00Z
+CUS0192,SHP0192,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-03T00:00:00Z
+CUS0193,SHP0193,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-21T00:00:00Z
+CUS0194,SHP0194,Under Review,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-28T00:00:00Z
+CUS0195,SHP0195,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-16T00:00:00Z
+CUS0196,SHP0196,Pending,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-25T00:00:00Z
+CUS0197,SHP0197,Pending,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-09T00:00:00Z
+CUS0198,SHP0198,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-12-01T00:00:00Z
+CUS0199,SHP0199,Under Review,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-05T00:00:00Z
+CUS0200,SHP0200,Pending,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-18T00:00:00Z
+CUS0201,SHP0201,Pending,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-16T00:00:00Z
+CUS0202,SHP0202,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-30T00:00:00Z
+CUS0203,SHP0203,Pending,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-29T00:00:00Z
+CUS0204,SHP0204,Pending,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-15T00:00:00Z
+CUS0205,SHP0205,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-21T00:00:00Z
+CUS0206,SHP0206,Pending,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-17T00:00:00Z
+CUS0207,SHP0207,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-04T00:00:00Z
+CUS0208,SHP0208,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-20T00:00:00Z
+CUS0209,SHP0209,Pending,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-23T00:00:00Z
+CUS0210,SHP0210,Pending,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-02T00:00:00Z
+CUS0211,SHP0211,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-02T00:00:00Z
+CUS0212,SHP0212,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-08T00:00:00Z
+CUS0213,SHP0213,Under Review,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-21T00:00:00Z
+CUS0214,SHP0214,Under Review,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-28T00:00:00Z
+CUS0215,SHP0215,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-29T00:00:00Z
+CUS0216,SHP0216,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-18T00:00:00Z
+CUS0217,SHP0217,Under Review,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-12T00:00:00Z
+CUS0218,SHP0218,Under Review,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-14T00:00:00Z
+CUS0219,SHP0219,Pending,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-19T00:00:00Z
+CUS0220,SHP0220,Pending,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-09T00:00:00Z
+CUS0221,SHP0221,Under Review,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-21T00:00:00Z
+CUS0222,SHP0222,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-21T00:00:00Z
+CUS0223,SHP0223,Pending,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-20T00:00:00Z
+CUS0224,SHP0224,Under Review,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-12T00:00:00Z
+CUS0225,SHP0225,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-23T00:00:00Z
+CUS0226,SHP0226,Under Review,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-28T00:00:00Z
+CUS0227,SHP0227,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-09T00:00:00Z
+CUS0228,SHP0228,Under Review,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-03T00:00:00Z
+CUS0229,SHP0229,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-29T00:00:00Z
+CUS0230,SHP0230,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-14T00:00:00Z
+CUS0231,SHP0231,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-05T00:00:00Z
+CUS0232,SHP0232,Pending,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-13T00:00:00Z
+CUS0233,SHP0233,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-20T00:00:00Z
+CUS0234,SHP0234,Under Review,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-28T00:00:00Z
+CUS0235,SHP0235,Pending,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-25T00:00:00Z
+CUS0236,SHP0236,Pending,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-05T00:00:00Z
+CUS0237,SHP0237,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-18T00:00:00Z
+CUS0238,SHP0238,Under Review,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-04T00:00:00Z
+CUS0239,SHP0239,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-11T00:00:00Z
+CUS0240,SHP0240,Pending,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-09T00:00:00Z
+CUS0241,SHP0241,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-25T00:00:00Z
+CUS0242,SHP0242,Under Review,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-08T00:00:00Z
+CUS0243,SHP0243,Pending,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-28T00:00:00Z
+CUS0244,SHP0244,Pending,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-21T00:00:00Z
+CUS0245,SHP0245,Under Review,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-16T00:00:00Z
+CUS0246,SHP0246,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-16T00:00:00Z
+CUS0247,SHP0247,Under Review,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-22T00:00:00Z
+CUS0248,SHP0248,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-18T00:00:00Z
+CUS0249,SHP0249,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-22T00:00:00Z
+CUS0250,SHP0250,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-30T00:00:00Z
+CUS0251,SHP0251,Pending,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-19T00:00:00Z
+CUS0252,SHP0252,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-23T00:00:00Z
+CUS0253,SHP0253,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-18T00:00:00Z
+CUS0254,SHP0254,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-02T00:00:00Z
+CUS0255,SHP0255,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-24T00:00:00Z
+CUS0256,SHP0256,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-13T00:00:00Z
+CUS0257,SHP0257,Under Review,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-05T00:00:00Z
+CUS0258,SHP0258,Under Review,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-14T00:00:00Z
+CUS0259,SHP0259,Pending,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-20T00:00:00Z
+CUS0260,SHP0260,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-10T00:00:00Z
+CUS0261,SHP0261,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-28T00:00:00Z
+CUS0262,SHP0262,Pending,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-11T00:00:00Z
+CUS0263,SHP0263,Pending,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-30T00:00:00Z
+CUS0264,SHP0264,Pending,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-06T00:00:00Z
+CUS0265,SHP0265,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-08T00:00:00Z
+CUS0266,SHP0266,Pending,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-11T00:00:00Z
+CUS0267,SHP0267,Under Review,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-19T00:00:00Z
+CUS0268,SHP0268,Under Review,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-06T00:00:00Z
+CUS0269,SHP0269,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-14T00:00:00Z
+CUS0270,SHP0270,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-30T00:00:00Z
+CUS0271,SHP0271,Under Review,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-13T00:00:00Z
+CUS0272,SHP0272,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-11T00:00:00Z
+CUS0273,SHP0273,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-10T00:00:00Z
+CUS0274,SHP0274,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-16T00:00:00Z
+CUS0275,SHP0275,Pending,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-06T00:00:00Z
+CUS0276,SHP0276,Pending,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-09T00:00:00Z
+CUS0277,SHP0277,Under Review,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-14T00:00:00Z
+CUS0278,SHP0278,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-13T00:00:00Z
+CUS0279,SHP0279,Under Review,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-03T00:00:00Z
+CUS0280,SHP0280,Pending,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-12-01T00:00:00Z
+CUS0281,SHP0281,Under Review,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-12-01T00:00:00Z
+CUS0282,SHP0282,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-07T00:00:00Z
+CUS0283,SHP0283,Under Review,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-25T00:00:00Z
+CUS0284,SHP0284,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-21T00:00:00Z
+CUS0285,SHP0285,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-08T00:00:00Z
+CUS0286,SHP0286,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-05T00:00:00Z
+CUS0287,SHP0287,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-21T00:00:00Z
+CUS0288,SHP0288,Under Review,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-23T00:00:00Z
+CUS0289,SHP0289,Pending,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-25T00:00:00Z
+CUS0290,SHP0290,Pending,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-12-01T00:00:00Z
+CUS0291,SHP0291,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-07T00:00:00Z
+CUS0292,SHP0292,Under Review,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-07T00:00:00Z
+CUS0293,SHP0293,Under Review,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-27T00:00:00Z
+CUS0294,SHP0294,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-13T00:00:00Z
+CUS0295,SHP0295,Pending,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-02T00:00:00Z
+CUS0296,SHP0296,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-04T00:00:00Z
+CUS0297,SHP0297,Under Review,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-13T00:00:00Z
+CUS0298,SHP0298,Under Review,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-04T00:00:00Z
+CUS0299,SHP0299,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-29T00:00:00Z
+CUS0300,SHP0300,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-11T00:00:00Z
+CUS0301,SHP0301,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-01T00:00:00Z
+CUS0302,SHP0302,Under Review,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-14T00:00:00Z
+CUS0303,SHP0303,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-14T00:00:00Z
+CUS0304,SHP0304,Pending,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-23T00:00:00Z
+CUS0305,SHP0305,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-02T00:00:00Z
+CUS0306,SHP0306,Under Review,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-09T00:00:00Z
+CUS0307,SHP0307,Pending,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-03T00:00:00Z
+CUS0308,SHP0308,Under Review,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-27T00:00:00Z
+CUS0309,SHP0309,Under Review,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-25T00:00:00Z
+CUS0310,SHP0310,Pending,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-07T00:00:00Z
+CUS0311,SHP0311,Pending,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-21T00:00:00Z
+CUS0312,SHP0312,Under Review,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-13T00:00:00Z
+CUS0313,SHP0313,Under Review,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-30T00:00:00Z
+CUS0314,SHP0314,Under Review,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-11T00:00:00Z
+CUS0315,SHP0315,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-04T00:00:00Z
+CUS0316,SHP0316,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-18T00:00:00Z
+CUS0317,SHP0317,Under Review,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-04T00:00:00Z
+CUS0318,SHP0318,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-21T00:00:00Z
+CUS0319,SHP0319,Under Review,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-16T00:00:00Z
+CUS0320,SHP0320,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-06T00:00:00Z
+CUS0321,SHP0321,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-28T00:00:00Z
+CUS0322,SHP0322,Pending,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-04T00:00:00Z
+CUS0323,SHP0323,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-18T00:00:00Z
+CUS0324,SHP0324,Under Review,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-09T00:00:00Z
+CUS0325,SHP0325,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-16T00:00:00Z
+CUS0326,SHP0326,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-24T00:00:00Z
+CUS0327,SHP0327,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-08T00:00:00Z
+CUS0328,SHP0328,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-03T00:00:00Z
+CUS0329,SHP0329,Pending,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-11T00:00:00Z
+CUS0330,SHP0330,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-15T00:00:00Z
+CUS0331,SHP0331,Under Review,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-16T00:00:00Z
+CUS0332,SHP0332,Pending,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-23T00:00:00Z
+CUS0333,SHP0333,Under Review,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-05T00:00:00Z
+CUS0334,SHP0334,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-13T00:00:00Z
+CUS0335,SHP0335,Under Review,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-03T00:00:00Z
+CUS0336,SHP0336,Under Review,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-29T00:00:00Z
+CUS0337,SHP0337,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-29T00:00:00Z
+CUS0338,SHP0338,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-28T00:00:00Z
+CUS0339,SHP0339,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-14T00:00:00Z
+CUS0340,SHP0340,Pending,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-29T00:00:00Z
+CUS0341,SHP0341,Pending,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-17T00:00:00Z
+CUS0342,SHP0342,Pending,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-19T00:00:00Z
+CUS0343,SHP0343,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-25T00:00:00Z
+CUS0344,SHP0344,Pending,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-07T00:00:00Z
+CUS0345,SHP0345,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-12-01T00:00:00Z
+CUS0346,SHP0346,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-07T00:00:00Z
+CUS0347,SHP0347,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-12T00:00:00Z
+CUS0348,SHP0348,Under Review,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-03T00:00:00Z
+CUS0349,SHP0349,Under Review,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-15T00:00:00Z
+CUS0350,SHP0350,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-23T00:00:00Z
+CUS0351,SHP0351,Under Review,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-25T00:00:00Z
+CUS0352,SHP0352,Pending,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-18T00:00:00Z
+CUS0353,SHP0353,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-12-01T00:00:00Z
+CUS0354,SHP0354,Under Review,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-03T00:00:00Z
+CUS0355,SHP0355,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-25T00:00:00Z
+CUS0356,SHP0356,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-10T00:00:00Z
+CUS0357,SHP0357,Under Review,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-01T00:00:00Z
+CUS0358,SHP0358,Under Review,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-01T00:00:00Z
+CUS0359,SHP0359,Pending,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-19T00:00:00Z
+CUS0360,SHP0360,Under Review,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-06T00:00:00Z
+CUS0361,SHP0361,Pending,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-12-01T00:00:00Z
+CUS0362,SHP0362,Under Review,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-05T00:00:00Z
+CUS0363,SHP0363,Under Review,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-11T00:00:00Z
+CUS0364,SHP0364,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-29T00:00:00Z
+CUS0365,SHP0365,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-27T00:00:00Z
+CUS0366,SHP0366,Pending,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-13T00:00:00Z
+CUS0367,SHP0367,Under Review,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-16T00:00:00Z
+CUS0368,SHP0368,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-04T00:00:00Z
+CUS0369,SHP0369,Pending,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-29T00:00:00Z
+CUS0370,SHP0370,Pending,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-02T00:00:00Z
+CUS0371,SHP0371,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-14T00:00:00Z
+CUS0372,SHP0372,Under Review,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-09T00:00:00Z
+CUS0373,SHP0373,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-21T00:00:00Z
+CUS0374,SHP0374,Pending,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-01T00:00:00Z
+CUS0375,SHP0375,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-26T00:00:00Z
+CUS0376,SHP0376,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-23T00:00:00Z
+CUS0377,SHP0377,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-06T00:00:00Z
+CUS0378,SHP0378,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-14T00:00:00Z
+CUS0379,SHP0379,Pending,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-07T00:00:00Z
+CUS0380,SHP0380,Under Review,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-27T00:00:00Z
+CUS0381,SHP0381,Pending,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-30T00:00:00Z
+CUS0382,SHP0382,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-04T00:00:00Z
+CUS0383,SHP0383,Pending,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-29T00:00:00Z
+CUS0384,SHP0384,Under Review,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-11T00:00:00Z
+CUS0385,SHP0385,Under Review,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-10T00:00:00Z
+CUS0386,SHP0386,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-04T00:00:00Z
+CUS0387,SHP0387,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-03T00:00:00Z
+CUS0388,SHP0388,Pending,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-22T00:00:00Z
+CUS0389,SHP0389,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-01T00:00:00Z
+CUS0390,SHP0390,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-07T00:00:00Z
+CUS0391,SHP0391,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-23T00:00:00Z
+CUS0392,SHP0392,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-06T00:00:00Z
+CUS0393,SHP0393,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-20T00:00:00Z
+CUS0394,SHP0394,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-18T00:00:00Z
+CUS0395,SHP0395,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-13T00:00:00Z
+CUS0396,SHP0396,Under Review,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-25T00:00:00Z
+CUS0397,SHP0397,Pending,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-14T00:00:00Z
+CUS0398,SHP0398,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-04T00:00:00Z
+CUS0399,SHP0399,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-10T00:00:00Z
+CUS0400,SHP0400,Pending,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-05T00:00:00Z
+CUS0401,SHP0401,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-23T00:00:00Z
+CUS0402,SHP0402,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-17T00:00:00Z
+CUS0403,SHP0403,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-16T00:00:00Z
+CUS0404,SHP0404,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-06T00:00:00Z
+CUS0405,SHP0405,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-16T00:00:00Z
+CUS0406,SHP0406,Pending,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-13T00:00:00Z
+CUS0407,SHP0407,Pending,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-26T00:00:00Z
+CUS0408,SHP0408,Pending,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-15T00:00:00Z
+CUS0409,SHP0409,Pending,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-11T00:00:00Z
+CUS0410,SHP0410,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-27T00:00:00Z
+CUS0411,SHP0411,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-04T00:00:00Z
+CUS0412,SHP0412,Under Review,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-25T00:00:00Z
+CUS0413,SHP0413,Under Review,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-05T00:00:00Z
+CUS0414,SHP0414,Under Review,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-17T00:00:00Z
+CUS0415,SHP0415,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-13T00:00:00Z
+CUS0416,SHP0416,Pending,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-03T00:00:00Z
+CUS0417,SHP0417,Pending,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-17T00:00:00Z
+CUS0418,SHP0418,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-17T00:00:00Z
+CUS0419,SHP0419,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-12T00:00:00Z
+CUS0420,SHP0420,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-15T00:00:00Z
+CUS0421,SHP0421,Under Review,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-19T00:00:00Z
+CUS0422,SHP0422,Under Review,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-12T00:00:00Z
+CUS0423,SHP0423,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-09T00:00:00Z
+CUS0424,SHP0424,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-24T00:00:00Z
+CUS0425,SHP0425,Pending,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-25T00:00:00Z
+CUS0426,SHP0426,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-12-01T00:00:00Z
+CUS0427,SHP0427,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-03T00:00:00Z
+CUS0428,SHP0428,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-05T00:00:00Z
+CUS0429,SHP0429,Under Review,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-09T00:00:00Z
+CUS0430,SHP0430,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-30T00:00:00Z
+CUS0431,SHP0431,Pending,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-05T00:00:00Z
+CUS0432,SHP0432,Under Review,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-20T00:00:00Z
+CUS0433,SHP0433,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-11T00:00:00Z
+CUS0434,SHP0434,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-10T00:00:00Z
+CUS0435,SHP0435,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-01T00:00:00Z
+CUS0436,SHP0436,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-10T00:00:00Z
+CUS0437,SHP0437,Pending,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-08T00:00:00Z
+CUS0438,SHP0438,Under Review,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-09T00:00:00Z
+CUS0439,SHP0439,Pending,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-28T00:00:00Z
+CUS0440,SHP0440,Pending,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-12T00:00:00Z
+CUS0441,SHP0441,Pending,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-26T00:00:00Z
+CUS0442,SHP0442,Pending,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-22T00:00:00Z
+CUS0443,SHP0443,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-07T00:00:00Z
+CUS0444,SHP0444,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-05T00:00:00Z
+CUS0445,SHP0445,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-30T00:00:00Z
+CUS0446,SHP0446,Under Review,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-02T00:00:00Z
+CUS0447,SHP0447,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-17T00:00:00Z
+CUS0448,SHP0448,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-20T00:00:00Z
+CUS0449,SHP0449,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-10T00:00:00Z
+CUS0450,SHP0450,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-25T00:00:00Z
+CUS0451,SHP0451,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-14T00:00:00Z
+CUS0452,SHP0452,Under Review,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-15T00:00:00Z
+CUS0453,SHP0453,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-06T00:00:00Z
+CUS0454,SHP0454,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-30T00:00:00Z
+CUS0455,SHP0455,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-07T00:00:00Z
+CUS0456,SHP0456,Pending,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-14T00:00:00Z
+CUS0457,SHP0457,Pending,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-30T00:00:00Z
+CUS0458,SHP0458,Under Review,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-12-01T00:00:00Z
+CUS0459,SHP0459,Under Review,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-25T00:00:00Z
+CUS0460,SHP0460,Pending,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-18T00:00:00Z
+CUS0461,SHP0461,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-25T00:00:00Z
+CUS0462,SHP0462,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-20T00:00:00Z
+CUS0463,SHP0463,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-27T00:00:00Z
+CUS0464,SHP0464,Under Review,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-13T00:00:00Z
+CUS0465,SHP0465,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-27T00:00:00Z
+CUS0466,SHP0466,Pending,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-16T00:00:00Z
+CUS0467,SHP0467,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-13T00:00:00Z
+CUS0468,SHP0468,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-01T00:00:00Z
+CUS0469,SHP0469,Under Review,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-26T00:00:00Z
+CUS0470,SHP0470,Under Review,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-05T00:00:00Z
+CUS0471,SHP0471,Pending,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-01T00:00:00Z
+CUS0472,SHP0472,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-12-01T00:00:00Z
+CUS0473,SHP0473,Under Review,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-19T00:00:00Z
+CUS0474,SHP0474,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-12T00:00:00Z
+CUS0475,SHP0475,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-25T00:00:00Z
+CUS0476,SHP0476,Pending,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-03T00:00:00Z
+CUS0477,SHP0477,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-17T00:00:00Z
+CUS0478,SHP0478,Pending,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-08T00:00:00Z
+CUS0479,SHP0479,Pending,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-27T00:00:00Z
+CUS0480,SHP0480,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-20T00:00:00Z
+CUS0481,SHP0481,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-02T00:00:00Z
+CUS0482,SHP0482,Under Review,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-24T00:00:00Z
+CUS0483,SHP0483,Pending,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-15T00:00:00Z
+CUS0484,SHP0484,Pending,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-03T00:00:00Z
+CUS0485,SHP0485,Under Review,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-09T00:00:00Z
+CUS0486,SHP0486,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-27T00:00:00Z
+CUS0487,SHP0487,Under Review,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-19T00:00:00Z
+CUS0488,SHP0488,Under Review,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-13T00:00:00Z
+CUS0489,SHP0489,Pending,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-01T00:00:00Z
+CUS0490,SHP0490,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-27T00:00:00Z
+CUS0491,SHP0491,Under Review,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-07T00:00:00Z
+CUS0492,SHP0492,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-14T00:00:00Z
+CUS0493,SHP0493,Cleared,Cleared,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-18T00:00:00Z
+CUS0494,SHP0494,Under Review,Documentation Review,Invoice verification,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-17T00:00:00Z
+CUS0495,SHP0495,Pending,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-09T00:00:00Z
+CUS0496,SHP0496,Under Review,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-20T00:00:00Z
+CUS0497,SHP0497,Complete,In Transit,None,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-02T00:00:00Z
+CUS0498,SHP0498,Under Review,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-21T00:00:00Z
+CUS0499,SHP0499,Pending,Documentation Review,Certificate pending,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-05T00:00:00Z
+CUS0500,SHP0500,Under Review,Documentation Review,Classification review,Synthetic classroom record; confirm actual requirements with authorised compliance personnel.,2026-11-25T00:00:00Z

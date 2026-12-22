@@ -1,0 +1,16 @@
+.env
+.venv/
+node_modules/
+dist/
+__pycache__/
+.pytest_cache/
+*.sqlite*
+knowledge_base/vector_index/*
+!knowledge_base/vector_index/.gitkeep
+.env.local
+.env.*.local
+firebase-admin*.json
+*.pem
+*.key
+*_backup
+*.sql.bak

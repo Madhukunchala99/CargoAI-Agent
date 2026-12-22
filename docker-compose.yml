@@ -1,0 +1,41 @@
+services:
+  mysql:
+    image: mysql:8.4
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ADMIN_PASSWORD:?Set MYSQL_ADMIN_PASSWORD in .env}
+      MYSQL_DATABASE: ${MYSQL_DATABASE:-cargo_ai}
+      MYSQL_USER: ${MYSQL_USER:-cargo_user}
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD:?Set MYSQL_PASSWORD in .env}
+    volumes:
+      - mysql-data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD-SHELL","mysqladmin ping -h localhost --silent"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+  backend:
+    build: {context: ., dockerfile: backend/Dockerfile}
+    env_file: .env
+    environment:
+      MYSQL_HOST: mysql
+      MYSQL_PORT: 3306
+      GOOGLE_APPLICATION_CREDENTIALS: /run/secrets/firebase-admin.json
+    depends_on:
+      mysql: {condition: service_healthy}
+    volumes:
+      - ./data/processed:/app/data/processed
+      - ./knowledge_base/vector_index:/app/knowledge_base/vector_index
+      - ./reports:/app/reports
+      - type: bind
+        source: ${GOOGLE_APPLICATION_CREDENTIALS:?Set the service-account credential path in .env}
+        target: /run/secrets/firebase-admin.json
+        read_only: true
+    command: ["sh","-c","python -m scripts.setup_database && exec uvicorn backend.app.main:app --host 0.0.0.0 --port 8000 --workers 1"]
+    restart: unless-stopped
+  frontend:
+    build: {context: frontend}
+    ports: ["127.0.0.1:5173:80"]
+    depends_on: [backend]
+    restart: unless-stopped
+volumes:
+  mysql-data:

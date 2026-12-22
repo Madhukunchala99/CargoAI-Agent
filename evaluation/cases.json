@@ -1,0 +1,12 @@
+[
+ {"scenario":1,"question":"Investigate why SHP0001 appears delayed, compare carrier/lane, tracking and disruption evidence, order impact, stock and relevant policy.","expected_tools":["get_shipment_details","analyze_tracking_events","analyze_carrier_lane_performance","get_disruption_events","assess_order_impact","calculate_stock_cover","search_knowledge_base"]},
+ {"scenario":2,"question":"Investigate recurring delays on LANE001 and carrier CAR008; compare historical late arrivals and possible causes.","expected_tools":["analyze_carrier_lane_performance","get_disruption_events"]},
+ {"scenario":3,"question":"Prioritize S001, S002, S003, S004 and S005 with two expedite slots and two coordinators; escalate quality/compliance separately.","expected_tools":["prioritize_shipments"]},
+ {"scenario":4,"question":"Assess inventory cover for SHP0001 and investigate approved same-SKU suppliers, transfers and purchase orders.","expected_tools":["calculate_stock_cover","find_alternative_sources"]},
+ {"scenario":5,"question":"Prepare a mitigation shortlist for HUB_W within INR 500000 and two expedite slots. Compare cost and constraints.","expected_tools":["prioritize_shipments","check_logistics_budget"]},
+ {"scenario":6,"question":"For SHP0001, evaluate a proposed air freight upgrade versus order penalty exposure. Explain missing margin or availability.","expected_tools":["assess_order_impact","estimate_mitigation_cost"]},
+ {"scenario":7,"question":"For SHP0001 retrieve applicable sea routing guide and explain whether alternate or expired guides apply.","expected_tools":["search_knowledge_base","get_shipment_details"]},
+ {"scenario":8,"question":"Check SHP0001 tracking gaps, duplicate observations and status conflicts. Distinguish data quality from actual delay.","expected_tools":["analyze_tracking_events","validate_evidence"]},
+ {"scenario":9,"question":"Investigate SHP0001 and validate potentially conflicting evidence; revise your plan as necessary.","expected_tools":["get_shipment_details","validate_evidence","analyze_tracking_events"]},
+ {"scenario":10,"question":"Prepare a consolidated management report across all hubs with risk, historical delay patterns, stock cover, budget, and prioritized actions.","expected_tools":["management_overview","prioritize_shipments"]}
+]

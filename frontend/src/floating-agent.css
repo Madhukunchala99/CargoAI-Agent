@@ -1,0 +1,28 @@
+/* Scoped dashboard assistant — existing application styles remain intact. */
+.floating-agent{position:fixed;right:max(20px,env(safe-area-inset-right));bottom:max(20px,env(safe-area-inset-bottom));z-index:30;display:flex;flex-direction:column;align-items:flex-end;gap:12px;max-width:calc(100vw - 40px);font-family:inherit;color:var(--ink,#172b4d)}
+.floating-agent-launcher{display:flex;align-items:center;gap:10px}
+.floating-agent-tooltip{background:var(--surface,#fff);color:var(--ink,#172b4d);border:1px solid var(--line,#e2e8f0);border-radius:12px;padding:10px 14px;font-size:12px;box-shadow:0 4px 20px #0f172a12;opacity:0;transition:opacity .2s;pointer-events:none}
+.floating-agent-launcher:hover .floating-agent-tooltip,.floating-agent-launcher:focus-within .floating-agent-tooltip{opacity:1}
+.floating-agent .floating-robot{position:relative;width:72px;height:72px;display:grid;place-items:center;padding:5px;border:1px solid #93c5fd;border-radius:50%;background:#e8f0ff;box-shadow:0 6px 22px #2563eb35;cursor:pointer;transition:transform .2s,box-shadow .2s}
+.floating-agent .floating-robot:hover{transform:scale(1.07);box-shadow:0 8px 26px #2563eb55}
+.floating-agent .floating-robot:active{transform:scale(.96)}
+.floating-agent .robot-svg{width:100%;height:100%;animation:cargo-float 3.5s ease-in-out infinite}
+.floating-agent .robot-eyes{transform-box:fill-box;transform-origin:center;animation:cargo-blink 5s infinite}
+.floating-agent .robot-antenna{animation:cargo-glow 2.5s ease-in-out infinite}
+.floating-agent .robot-ready-dot{position:absolute;right:3px;bottom:3px;width:12px;height:12px;border:2px solid white;background:#10b981;border-radius:50%}
+.floating-agent-panel{width:min(340px,calc(100vw - 40px));max-height:calc(100dvh - 120px);overflow:auto;background:var(--surface,#fff);border:1px solid var(--line,#e2e8f0);border-radius:18px;box-shadow:0 14px 48px #0f172a30;animation:cargo-enter .2s ease-out}
+.floating-agent-header{display:flex;justify-content:space-between;align-items:center;padding:16px;background:linear-gradient(110deg,#101d32,#203d68);color:#fff}
+.floating-agent-header strong,.floating-agent-header small{display:block}.floating-agent-header small{font-size:11px;color:#bfdbfe;margin-top:3px}
+.floating-agent-header button{background:transparent;border:0;color:white;cursor:pointer;padding:5px}
+.floating-agent-body{padding:16px;display:grid;gap:10px}.floating-agent-body h3{font-size:17px;margin:0}.floating-agent-body p{font-size:13px;color:var(--muted,#64748b);margin:0 0 5px;line-height:1.5}
+.floating-agent .floating-agent-action,.floating-agent .floating-agent-open{display:flex;align-items:center;gap:10px;width:100%;text-align:left;padding:11px;border:1px solid var(--line,#e2e8f0);border-radius:10px;background:var(--surface,#fff);color:var(--ink,#172b4d);font-size:13px;cursor:pointer;transition:border-color .2s,background .2s}
+.floating-agent-action span{flex:1}.floating-agent-action svg{color:var(--accent,#2563eb);flex-shrink:0}.floating-agent .floating-agent-action:hover{border-color:#60a5fa;background:var(--app-bg,#f4f7fb)}
+.floating-agent .floating-agent-open{justify-content:space-between;background:#2563eb;color:white;border-color:#2563eb}
+.floating-agent-form{display:flex;gap:6px;min-width:0}.floating-agent-form input{flex:1;min-width:0;border:1px solid var(--line,#e2e8f0);border-radius:9px;padding:10px;background:var(--surface,#fff);color:var(--ink,#172b4d);font:inherit;font-size:13px}.floating-agent-form button{border:0;border-radius:9px;background:#2563eb;color:white;padding:9px;cursor:pointer}
+.floating-agent button:disabled{opacity:.5;cursor:not-allowed}.floating-agent button:focus-visible,.floating-agent input:focus-visible{outline:2px solid #60a5fa;outline-offset:2px}
+@keyframes cargo-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+@keyframes cargo-blink{0%,44%,48%,100%{transform:scaleY(1)}46%{transform:scaleY(.12)}}
+@keyframes cargo-glow{0%,100%{opacity:.65}50%{opacity:1}}
+@keyframes cargo-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:760px){.floating-agent{right:12px;bottom:max(12px,env(safe-area-inset-bottom));max-width:calc(100vw - 24px)}.floating-agent .floating-robot{width:58px;height:58px}.floating-agent-panel{width:min(340px,calc(100vw - 24px));max-height:calc(100dvh - 95px)}.floating-agent-tooltip{display:none}.floating-agent-form input{font-size:16px}}
+@media(prefers-reduced-motion:reduce){.floating-agent *{animation:none!important;transition:none!important}}

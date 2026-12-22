@@ -1,0 +1,16 @@
+carrier_id,carrier_name,modes_served,service_level,on_time_performance_pct,reliability_score,contact_email,active_status
+CAR001,Apex Logistics,"Sea, Air, Road",Standard,82.46,0.919,operations1@example-logistics.test,Active
+CAR002,BlueWave Logistics,"Air, Sea, Road",Standard,78.6,0.779,operations2@example-logistics.test,Active
+CAR003,Continental Logistics,"Air, Sea, Road",Premium,91.0,0.867,operations3@example-logistics.test,Active
+CAR004,Delta Logistics,Road,Premium,83.56,0.955,operations4@example-logistics.test,Active
+CAR005,Evergreen Logistics,Air,Priority,84.81,0.762,operations5@example-logistics.test,Active
+CAR006,Falcon Logistics,"Sea, Air",Priority,79.93,0.949,operations6@example-logistics.test,Active
+CAR007,Global Logistics,"Road, Sea, Air",Premium,80.5,0.969,operations7@example-logistics.test,Active
+CAR008,Horizon Logistics,Air,Priority,94.59,0.887,operations8@example-logistics.test,Active
+CAR009,Indus Logistics,"Air, Sea",Premium,79.39,0.899,operations9@example-logistics.test,Active
+CAR010,Jade Logistics,"Sea, Air",Standard,85.6,0.842,operations10@example-logistics.test,Active
+CAR011,Kestrel Logistics,"Sea, Road",Priority,82.19,0.792,operations11@example-logistics.test,Active
+CAR012,Lion Logistics,"Air, Sea, Road",Premium,92.58,0.764,operations12@example-logistics.test,Active
+CAR013,Meridian Logistics,"Road, Sea",Premium,84.49,0.927,operations13@example-logistics.test,Active
+CAR014,NorthStar Logistics,Sea,Standard,94.1,0.828,operations14@example-logistics.test,Active
+CAR015,Orion Logistics,Sea,Premium,95.53,0.805,operations15@example-logistics.test,Active

@@ -1,0 +1,151 @@
+sku_id,sku_description,product_category,unit_of_measure,unit_cost_inr,handling_requirement,temperature_min_c,temperature_max_c,compatible_sku_ids,active_status
+SKU001,Electronic Components Item 001,Electronic Components,units,7064.63,Fragile,,,,Active
+SKU002,Automotive Parts Item 002,Automotive Parts,units,16080.07,Standard,,,,Active
+SKU003,Industrial Machinery Item 003,Industrial Machinery,units,10064.0,Fragile,,,,Active
+SKU004,Consumer Goods Item 004,Consumer Goods,units,24531.0,Standard,,,,Active
+SKU005,Temperature-Sensitive Item 005,Temperature-Sensitive,units,13461.05,Temperature Controlled,2,8,,Active
+SKU006,Electronic Components Item 006,Electronic Components,units,23488.22,Fragile,,,,Active
+SKU007,Automotive Parts Item 007,Automotive Parts,units,2989.7,Standard,,,SKU008,Active
+SKU008,Industrial Machinery Item 008,Industrial Machinery,units,24263.57,Fragile,,,,Active
+SKU009,Consumer Goods Item 009,Consumer Goods,units,4562.77,Standard,,,,Active
+SKU010,Temperature-Sensitive Item 010,Temperature-Sensitive,units,24067.85,Temperature Controlled,2,8,,Active
+SKU011,Electronic Components Item 011,Electronic Components,units,6724.8,Fragile,,,,Active
+SKU012,Automotive Parts Item 012,Automotive Parts,units,2817.06,Standard,,,,Active
+SKU013,Industrial Machinery Item 013,Industrial Machinery,units,10931.95,Fragile,,,,Active
+SKU014,Consumer Goods Item 014,Consumer Goods,units,18246.2,Standard,,,SKU015,Active
+SKU015,Temperature-Sensitive Item 015,Temperature-Sensitive,units,7924.29,Temperature Controlled,2,8,,Active
+SKU016,Electronic Components Item 016,Electronic Components,units,15202.48,Fragile,,,,Active
+SKU017,Automotive Parts Item 017,Automotive Parts,units,12844.21,Standard,,,,Active
+SKU018,Industrial Machinery Item 018,Industrial Machinery,units,9703.66,Fragile,,,,Active
+SKU019,Consumer Goods Item 019,Consumer Goods,units,14465.51,Standard,,,,Active
+SKU020,Temperature-Sensitive Item 020,Temperature-Sensitive,units,6457.5,Temperature Controlled,2,8,,Active
+SKU021,Electronic Components Item 021,Electronic Components,units,17754.58,Fragile,,,SKU022,Active
+SKU022,Automotive Parts Item 022,Automotive Parts,units,162.08,Standard,,,,Active
+SKU023,Industrial Machinery Item 023,Industrial Machinery,units,23148.31,Fragile,,,,Active
+SKU024,Consumer Goods Item 024,Consumer Goods,units,13516.69,Standard,,,,Active
+SKU025,Temperature-Sensitive Item 025,Temperature-Sensitive,units,18019.42,Temperature Controlled,2,8,,Active
+SKU026,Electronic Components Item 026,Electronic Components,units,18579.72,Fragile,,,,Active
+SKU027,Automotive Parts Item 027,Automotive Parts,units,16805.24,Standard,,,,Active
+SKU028,Industrial Machinery Item 028,Industrial Machinery,units,9181.83,Fragile,,,SKU029,Active
+SKU029,Consumer Goods Item 029,Consumer Goods,units,1860.95,Standard,,,,Active
+SKU030,Temperature-Sensitive Item 030,Temperature-Sensitive,units,16646.23,Temperature Controlled,2,8,,Active
+SKU031,Electronic Components Item 031,Electronic Components,units,8335.38,Fragile,,,,Active
+SKU032,Automotive Parts Item 032,Automotive Parts,units,7930.22,Standard,,,,Active
+SKU033,Industrial Machinery Item 033,Industrial Machinery,units,21218.62,Fragile,,,,Active
+SKU034,Consumer Goods Item 034,Consumer Goods,units,18027.49,Standard,,,,Active
+SKU035,Temperature-Sensitive Item 035,Temperature-Sensitive,units,7592.02,Temperature Controlled,2,8,SKU036,Active
+SKU036,Electronic Components Item 036,Electronic Components,units,7815.0,Fragile,,,,Active
+SKU037,Automotive Parts Item 037,Automotive Parts,units,10280.82,Standard,,,,Active
+SKU038,Industrial Machinery Item 038,Industrial Machinery,units,10131.72,Fragile,,,,Active
+SKU039,Consumer Goods Item 039,Consumer Goods,units,7475.9,Standard,,,,Active
+SKU040,Temperature-Sensitive Item 040,Temperature-Sensitive,units,3286.92,Temperature Controlled,2,8,,Active
+SKU041,Electronic Components Item 041,Electronic Components,units,10580.7,Fragile,,,,Active
+SKU042,Automotive Parts Item 042,Automotive Parts,units,23516.25,Standard,,,SKU043,Active
+SKU043,Industrial Machinery Item 043,Industrial Machinery,units,16971.67,Fragile,,,,Active
+SKU044,Consumer Goods Item 044,Consumer Goods,units,22581.8,Standard,,,,Active
+SKU045,Temperature-Sensitive Item 045,Temperature-Sensitive,units,15434.01,Temperature Controlled,2,8,,Active
+SKU046,Electronic Components Item 046,Electronic Components,units,7607.63,Fragile,,,,Active
+SKU047,Automotive Parts Item 047,Automotive Parts,units,13752.68,Standard,,,,Active
+SKU048,Industrial Machinery Item 048,Industrial Machinery,units,130.1,Fragile,,,,Active
+SKU049,Consumer Goods Item 049,Consumer Goods,units,7258.41,Standard,,,SKU050,Active
+SKU050,Temperature-Sensitive Item 050,Temperature-Sensitive,units,10815.62,Temperature Controlled,2,8,,Active
+SKU051,Electronic Components Item 051,Electronic Components,units,14550.02,Fragile,,,,Active
+SKU052,Automotive Parts Item 052,Automotive Parts,units,16409.08,Standard,,,,Active
+SKU053,Industrial Machinery Item 053,Industrial Machinery,units,11688.91,Fragile,,,,Active
+SKU054,Consumer Goods Item 054,Consumer Goods,units,11120.94,Standard,,,,Active
+SKU055,Temperature-Sensitive Item 055,Temperature-Sensitive,units,5436.89,Temperature Controlled,2,8,,Active
+SKU056,Electronic Components Item 056,Electronic Components,units,11892.87,Fragile,,,SKU057,Active
+SKU057,Automotive Parts Item 057,Automotive Parts,units,22541.38,Standard,,,,Active
+SKU058,Industrial Machinery Item 058,Industrial Machinery,units,19925.1,Fragile,,,,Active
+SKU059,Consumer Goods Item 059,Consumer Goods,units,4341.92,Standard,,,,Active
+SKU060,Temperature-Sensitive Item 060,Temperature-Sensitive,units,2229.71,Temperature Controlled,2,8,,Active
+SKU061,Electronic Components Item 061,Electronic Components,units,12944.45,Fragile,,,,Active
+SKU062,Automotive Parts Item 062,Automotive Parts,units,15867.57,Standard,,,,Active
+SKU063,Industrial Machinery Item 063,Industrial Machinery,units,8459.48,Fragile,,,SKU064,Active
+SKU064,Consumer Goods Item 064,Consumer Goods,units,20482.38,Standard,,,,Active
+SKU065,Temperature-Sensitive Item 065,Temperature-Sensitive,units,18808.32,Temperature Controlled,2,8,,Active
+SKU066,Electronic Components Item 066,Electronic Components,units,16859.16,Fragile,,,,Active
+SKU067,Automotive Parts Item 067,Automotive Parts,units,5709.06,Standard,,,,Active
+SKU068,Industrial Machinery Item 068,Industrial Machinery,units,5074.35,Fragile,,,,Active
+SKU069,Consumer Goods Item 069,Consumer Goods,units,727.7,Standard,,,,Active
+SKU070,Temperature-Sensitive Item 070,Temperature-Sensitive,units,6211.68,Temperature Controlled,2,8,SKU071,Active
+SKU071,Electronic Components Item 071,Electronic Components,units,11941.39,Fragile,,,,Active
+SKU072,Automotive Parts Item 072,Automotive Parts,units,21261.47,Standard,,,,Active
+SKU073,Industrial Machinery Item 073,Industrial Machinery,units,1931.97,Fragile,,,,Active
+SKU074,Consumer Goods Item 074,Consumer Goods,units,10431.29,Standard,,,,Active
+SKU075,Temperature-Sensitive Item 075,Temperature-Sensitive,units,15788.56,Temperature Controlled,2,8,,Active
+SKU076,Electronic Components Item 076,Electronic Components,units,4957.55,Fragile,,,,Active
+SKU077,Automotive Parts Item 077,Automotive Parts,units,17445.29,Standard,,,SKU078,Active
+SKU078,Industrial Machinery Item 078,Industrial Machinery,units,12420.1,Fragile,,,,Active
+SKU079,Consumer Goods Item 079,Consumer Goods,units,6190.33,Standard,,,,Active
+SKU080,Temperature-Sensitive Item 080,Temperature-Sensitive,units,16442.72,Temperature Controlled,2,8,,Active
+SKU081,Electronic Components Item 081,Electronic Components,units,257.96,Fragile,,,,Active
+SKU082,Automotive Parts Item 082,Automotive Parts,units,18804.0,Standard,,,,Active
+SKU083,Industrial Machinery Item 083,Industrial Machinery,units,19278.75,Fragile,,,,Active
+SKU084,Consumer Goods Item 084,Consumer Goods,units,2771.89,Standard,,,SKU085,Active
+SKU085,Temperature-Sensitive Item 085,Temperature-Sensitive,units,10697.64,Temperature Controlled,2,8,,Active
+SKU086,Electronic Components Item 086,Electronic Components,units,4496.06,Fragile,,,,Active
+SKU087,Automotive Parts Item 087,Automotive Parts,units,23954.2,Standard,,,,Active
+SKU088,Industrial Machinery Item 088,Industrial Machinery,units,13006.79,Fragile,,,,Active
+SKU089,Consumer Goods Item 089,Consumer Goods,units,1369.43,Standard,,,,Active
+SKU090,Temperature-Sensitive Item 090,Temperature-Sensitive,units,6320.05,Temperature Controlled,2,8,,Active
+SKU091,Electronic Components Item 091,Electronic Components,units,21226.61,Fragile,,,SKU092,Active
+SKU092,Automotive Parts Item 092,Automotive Parts,units,11476.77,Standard,,,,Active
+SKU093,Industrial Machinery Item 093,Industrial Machinery,units,20059.25,Fragile,,,,Active
+SKU094,Consumer Goods Item 094,Consumer Goods,units,16729.33,Standard,,,,Active
+SKU095,Temperature-Sensitive Item 095,Temperature-Sensitive,units,24698.76,Temperature Controlled,2,8,,Active
+SKU096,Electronic Components Item 096,Electronic Components,units,14934.85,Fragile,,,,Active
+SKU097,Automotive Parts Item 097,Automotive Parts,units,23756.99,Standard,,,,Active
+SKU098,Industrial Machinery Item 098,Industrial Machinery,units,22298.68,Fragile,,,SKU099,Active
+SKU099,Consumer Goods Item 099,Consumer Goods,units,15362.79,Standard,,,,Active
+SKU100,Temperature-Sensitive Item 100,Temperature-Sensitive,units,18015.54,Temperature Controlled,2,8,,Active
+SKU101,Electronic Components Item 101,Electronic Components,units,12678.88,Fragile,,,,Active
+SKU102,Automotive Parts Item 102,Automotive Parts,units,20784.56,Standard,,,,Active
+SKU103,Industrial Machinery Item 103,Industrial Machinery,units,13751.05,Fragile,,,,Active
+SKU104,Consumer Goods Item 104,Consumer Goods,units,22442.54,Standard,,,,Active
+SKU105,Temperature-Sensitive Item 105,Temperature-Sensitive,units,18622.15,Temperature Controlled,2,8,SKU106,Active
+SKU106,Electronic Components Item 106,Electronic Components,units,11929.9,Fragile,,,,Active
+SKU107,Automotive Parts Item 107,Automotive Parts,units,6568.69,Standard,,,,Active
+SKU108,Industrial Machinery Item 108,Industrial Machinery,units,6271.32,Fragile,,,,Active
+SKU109,Consumer Goods Item 109,Consumer Goods,units,15985.02,Standard,,,,Active
+SKU110,Temperature-Sensitive Item 110,Temperature-Sensitive,units,19173.44,Temperature Controlled,2,8,,Active
+SKU111,Electronic Components Item 111,Electronic Components,units,13089.94,Fragile,,,,Active
+SKU112,Automotive Parts Item 112,Automotive Parts,units,15713.5,Standard,,,SKU113,Active
+SKU113,Industrial Machinery Item 113,Industrial Machinery,units,6951.98,Fragile,,,,Active
+SKU114,Consumer Goods Item 114,Consumer Goods,units,2047.79,Standard,,,,Active
+SKU115,Temperature-Sensitive Item 115,Temperature-Sensitive,units,7228.92,Temperature Controlled,2,8,,Active
+SKU116,Electronic Components Item 116,Electronic Components,units,6880.27,Fragile,,,,Active
+SKU117,Automotive Parts Item 117,Automotive Parts,units,8074.37,Standard,,,,Active
+SKU118,Industrial Machinery Item 118,Industrial Machinery,units,13558.99,Fragile,,,,Active
+SKU119,Consumer Goods Item 119,Consumer Goods,units,3562.75,Standard,,,SKU120,Active
+SKU120,Temperature-Sensitive Item 120,Temperature-Sensitive,units,5873.79,Temperature Controlled,2,8,,Active
+SKU121,Electronic Components Item 121,Electronic Components,units,17385.47,Fragile,,,,Active
+SKU122,Automotive Parts Item 122,Automotive Parts,units,17695.71,Standard,,,,Active
+SKU123,Industrial Machinery Item 123,Industrial Machinery,units,1718.01,Fragile,,,,Active
+SKU124,Consumer Goods Item 124,Consumer Goods,units,10261.07,Standard,,,,Active
+SKU125,Temperature-Sensitive Item 125,Temperature-Sensitive,units,13620.17,Temperature Controlled,2,8,,Active
+SKU126,Electronic Components Item 126,Electronic Components,units,10464.46,Fragile,,,SKU127,Active
+SKU127,Automotive Parts Item 127,Automotive Parts,units,5266.04,Standard,,,,Active
+SKU128,Industrial Machinery Item 128,Industrial Machinery,units,10573.17,Fragile,,,,Active
+SKU129,Consumer Goods Item 129,Consumer Goods,units,22632.38,Standard,,,,Active
+SKU130,Temperature-Sensitive Item 130,Temperature-Sensitive,units,14651.9,Temperature Controlled,2,8,,Active
+SKU131,Electronic Components Item 131,Electronic Components,units,17424.61,Fragile,,,,Active
+SKU132,Automotive Parts Item 132,Automotive Parts,units,21435.49,Standard,,,,Active
+SKU133,Industrial Machinery Item 133,Industrial Machinery,units,19167.99,Fragile,,,SKU134,Active
+SKU134,Consumer Goods Item 134,Consumer Goods,units,9583.88,Standard,,,,Active
+SKU135,Temperature-Sensitive Item 135,Temperature-Sensitive,units,266.69,Temperature Controlled,2,8,,Active
+SKU136,Electronic Components Item 136,Electronic Components,units,8871.76,Fragile,,,,Active
+SKU137,Automotive Parts Item 137,Automotive Parts,units,18866.46,Standard,,,,Active
+SKU138,Industrial Machinery Item 138,Industrial Machinery,units,21353.79,Fragile,,,,Active
+SKU139,Consumer Goods Item 139,Consumer Goods,units,23841.35,Standard,,,,Active
+SKU140,Temperature-Sensitive Item 140,Temperature-Sensitive,units,10545.25,Temperature Controlled,2,8,SKU141,Active
+SKU141,Electronic Components Item 141,Electronic Components,units,18718.19,Fragile,,,,Active
+SKU142,Automotive Parts Item 142,Automotive Parts,units,13707.77,Standard,,,,Active
+SKU143,Industrial Machinery Item 143,Industrial Machinery,units,15128.92,Fragile,,,,Active
+SKU144,Consumer Goods Item 144,Consumer Goods,units,5607.0,Standard,,,,Active
+SKU145,Temperature-Sensitive Item 145,Temperature-Sensitive,units,5579.21,Temperature Controlled,2,8,,Active
+SKU146,Electronic Components Item 146,Electronic Components,units,10963.6,Fragile,,,,Active
+SKU147,Automotive Parts Item 147,Automotive Parts,units,842.14,Standard,,,SKU148,Active
+SKU148,Industrial Machinery Item 148,Industrial Machinery,units,8482.9,Fragile,,,,Active
+SKU149,Consumer Goods Item 149,Consumer Goods,units,17017.05,Standard,,,,Active
+SKU150,Temperature-Sensitive Item 150,Temperature-Sensitive,units,10179.4,Temperature Controlled,2,8,,Active

@@ -1,0 +1,51 @@
+lane_id,origin_location,destination_location,origin_port_or_hub,destination_port_or_hub,mode,average_transit_days,average_port_dwell_hours,congestion_indicator,seasonality_notes
+LANE001,Shanghai,Pune,Shanghai,Pune,Sea,18.9,30.9,High,Holiday volume variation
+LANE002,Singapore,Ahmedabad,Singapore,Ahmedabad,Road,5.3,0.0,Low,Peak-season demand
+LANE003,Rotterdam,Mumbai,Rotterdam,Mumbai,Air,21.2,0.0,High,Stable year-round
+LANE004,Hamburg,Delhi NCR,Hamburg,Delhi NCR,Sea,21.3,33.1,High,Holiday volume variation
+LANE005,Jebel Ali,Hyderabad,Jebel Ali,Hyderabad,Road,11.1,0.0,Low,Holiday volume variation
+LANE006,Busan,Singapore,Busan,Singapore,Air,3.9,0.0,Low,Monsoon sensitivity
+LANE007,Colombo,Chennai,Colombo,Chennai,Sea,5.6,14.9,High,Holiday volume variation
+LANE008,Nhava Sheva,Bengaluru,Nhava Sheva,Bengaluru,Road,17.3,0.0,Moderate,Holiday volume variation
+LANE009,Chennai,Kolkata,Chennai,Kolkata,Air,17.3,0.0,Moderate,Stable year-round
+LANE010,Delhi NCR,Mumbai,Delhi NCR,Mumbai,Sea,27.2,62.5,Low,Monsoon sensitivity
+LANE011,Shanghai,Pune,Shanghai,Pune,Road,19.6,0.0,High,Stable year-round
+LANE012,Singapore,Ahmedabad,Singapore,Ahmedabad,Air,21.9,0.0,Moderate,Monsoon sensitivity
+LANE013,Rotterdam,Mumbai,Rotterdam,Mumbai,Sea,9.3,14.8,Low,Stable year-round
+LANE014,Hamburg,Delhi NCR,Hamburg,Delhi NCR,Road,27.3,0.0,Low,Monsoon sensitivity
+LANE015,Jebel Ali,Hyderabad,Jebel Ali,Hyderabad,Air,24.6,0.0,Moderate,Peak-season demand
+LANE016,Busan,Singapore,Busan,Singapore,Sea,5.6,55.9,High,Monsoon sensitivity
+LANE017,Colombo,Chennai,Colombo,Chennai,Road,17.4,0.0,Moderate,Monsoon sensitivity
+LANE018,Nhava Sheva,Bengaluru,Nhava Sheva,Bengaluru,Air,4.5,0.0,Moderate,Stable year-round
+LANE019,Chennai,Kolkata,Chennai,Kolkata,Sea,7.8,20.4,High,Monsoon sensitivity
+LANE020,Delhi NCR,Mumbai,Delhi NCR,Mumbai,Road,3.8,0.0,Moderate,Monsoon sensitivity
+LANE021,Shanghai,Pune,Shanghai,Pune,Air,27.4,0.0,High,Peak-season demand
+LANE022,Singapore,Ahmedabad,Singapore,Ahmedabad,Sea,4.9,36.3,High,Peak-season demand
+LANE023,Rotterdam,Mumbai,Rotterdam,Mumbai,Road,8.5,0.0,High,Holiday volume variation
+LANE024,Hamburg,Delhi NCR,Hamburg,Delhi NCR,Air,27.1,0.0,High,Peak-season demand
+LANE025,Jebel Ali,Hyderabad,Jebel Ali,Hyderabad,Sea,20.4,31.1,High,Stable year-round
+LANE026,Busan,Singapore,Busan,Singapore,Road,13.1,0.0,High,Holiday volume variation
+LANE027,Colombo,Chennai,Colombo,Chennai,Air,4.7,0.0,Low,Monsoon sensitivity
+LANE028,Nhava Sheva,Bengaluru,Nhava Sheva,Bengaluru,Sea,10.5,44.0,Low,Peak-season demand
+LANE029,Chennai,Kolkata,Chennai,Kolkata,Road,1.7,0.0,High,Monsoon sensitivity
+LANE030,Delhi NCR,Mumbai,Delhi NCR,Mumbai,Air,7.6,0.0,Low,Stable year-round
+LANE031,Shanghai,Pune,Shanghai,Pune,Sea,3.4,20.2,High,Holiday volume variation
+LANE032,Singapore,Ahmedabad,Singapore,Ahmedabad,Road,7.2,0.0,Low,Holiday volume variation
+LANE033,Rotterdam,Mumbai,Rotterdam,Mumbai,Air,7.9,0.0,Moderate,Holiday volume variation
+LANE034,Hamburg,Delhi NCR,Hamburg,Delhi NCR,Sea,6.5,10.6,Moderate,Stable year-round
+LANE035,Jebel Ali,Hyderabad,Jebel Ali,Hyderabad,Road,12.7,0.0,Moderate,Monsoon sensitivity
+LANE036,Busan,Singapore,Busan,Singapore,Air,19.3,0.0,High,Monsoon sensitivity
+LANE037,Colombo,Chennai,Colombo,Chennai,Sea,3.1,53.5,Low,Peak-season demand
+LANE038,Nhava Sheva,Bengaluru,Nhava Sheva,Bengaluru,Road,6.6,0.0,High,Holiday volume variation
+LANE039,Chennai,Kolkata,Chennai,Kolkata,Air,5.2,0.0,Low,Stable year-round
+LANE040,Delhi NCR,Mumbai,Delhi NCR,Mumbai,Sea,13.8,63.5,Low,Holiday volume variation
+LANE041,Shanghai,Pune,Shanghai,Pune,Road,22.9,0.0,High,Monsoon sensitivity
+LANE042,Singapore,Ahmedabad,Singapore,Ahmedabad,Air,2.8,0.0,High,Monsoon sensitivity
+LANE043,Rotterdam,Mumbai,Rotterdam,Mumbai,Sea,27.2,67.0,Low,Peak-season demand
+LANE044,Hamburg,Delhi NCR,Hamburg,Delhi NCR,Road,12.3,0.0,Moderate,Peak-season demand
+LANE045,Jebel Ali,Hyderabad,Jebel Ali,Hyderabad,Air,24.4,0.0,Low,Peak-season demand
+LANE046,Busan,Singapore,Busan,Singapore,Sea,11.5,71.0,Moderate,Holiday volume variation
+LANE047,Colombo,Chennai,Colombo,Chennai,Road,9.1,0.0,High,Holiday volume variation
+LANE048,Nhava Sheva,Bengaluru,Nhava Sheva,Bengaluru,Air,5.6,0.0,Moderate,Peak-season demand
+LANE049,Chennai,Kolkata,Chennai,Kolkata,Sea,27.2,43.4,High,Monsoon sensitivity
+LANE050,Delhi NCR,Mumbai,Delhi NCR,Mumbai,Road,21.3,0.0,Low,Monsoon sensitivity

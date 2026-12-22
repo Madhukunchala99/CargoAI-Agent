@@ -1,0 +1,501 @@
+shipment_id,carrier_id,lane_id,origin,destination,mode,container_or_vehicle_type,planned_departure_utc,planned_arrival_utc,actual_arrival_utc,sku_id,quantity,product_category,handling_requirement,origin_hub_id,destination_hub_id,current_status
+SHP0001,CAR008,LANE001,Shanghai,Pune,Sea,20ft Container,2026-06-26T21:00:00Z,2026-07-15T18:35:59Z,,SKU012,1328,Automotive Parts,Standard,HUB_S,HUB_N,Delayed
+SHP0002,CAR015,LANE002,Singapore,Ahmedabad,Road,Truck,2026-06-07T19:00:00Z,2026-06-13T02:11:59Z,,SKU023,999,Industrial Machinery,Fragile,HUB_W,HUB_W,In Transit
+SHP0003,CAR007,LANE003,Rotterdam,Mumbai,Air,Air Cargo,2026-07-21T23:00:00Z,2026-08-12T03:47:59Z,,SKU034,1457,Consumer Goods,Standard,HUB_N,HUB_S,Delayed
+SHP0004,CAR014,LANE004,Hamburg,Delhi NCR,Sea,20ft Container,2026-07-30T17:00:00Z,2026-08-21T00:12:00Z,,SKU045,1096,Temperature-Sensitive,Temperature Controlled,HUB_S,HUB_N,In Transit
+SHP0005,CAR006,LANE005,Jebel Ali,Hyderabad,Road,Truck,2026-08-28T22:00:00Z,2026-09-09T00:23:59Z,2026-09-10T10:23:59Z,SKU056,249,Electronic Components,Fragile,HUB_W,HUB_N,Delivered
+SHP0006,CAR013,LANE006,Busan,Singapore,Air,Air Cargo,2026-09-07T16:00:00Z,2026-09-11T13:36:00Z,,SKU067,326,Automotive Parts,Standard,HUB_W,HUB_N,At Destination
+SHP0007,CAR005,LANE007,Colombo,Chennai,Sea,20ft Container,2026-05-17T16:00:00Z,2026-05-23T06:23:59Z,2026-05-25T02:23:59Z,SKU078,1488,Industrial Machinery,Fragile,HUB_N,HUB_N,Delivered
+SHP0008,CAR012,LANE008,Nhava Sheva,Bengaluru,Road,Truck,2026-08-08T02:00:00Z,2026-08-25T09:12:00Z,,SKU089,948,Consumer Goods,Standard,HUB_W,HUB_W,At Origin
+SHP0009,CAR004,LANE009,Chennai,Kolkata,Air,Air Cargo,2026-08-20T13:00:00Z,2026-09-06T20:12:00Z,,SKU100,1164,Temperature-Sensitive,Temperature Controlled,HUB_S,HUB_W,At Destination
+SHP0010,CAR011,LANE010,Delhi NCR,Mumbai,Sea,20ft Container,2026-11-10T09:00:00Z,2026-12-07T13:48:00Z,,SKU111,466,Electronic Components,Fragile,HUB_N,HUB_S,At Origin
+SHP0011,CAR003,LANE011,Shanghai,Pune,Road,Truck,2026-01-07T01:00:00Z,2026-01-26T15:24:00Z,,SKU122,150,Automotive Parts,Standard,HUB_N,HUB_N,Delayed
+SHP0012,CAR010,LANE012,Singapore,Ahmedabad,Air,Air Cargo,2025-12-31T02:00:00Z,2026-01-21T23:35:59Z,2026-01-23T23:35:59Z,SKU133,857,Industrial Machinery,Fragile,HUB_W,HUB_S,Delivered
+SHP0013,CAR002,LANE013,Rotterdam,Mumbai,Sea,40ft Container,2026-02-08T20:00:00Z,2026-02-18T03:12:00Z,,SKU144,938,Consumer Goods,Standard,HUB_S,HUB_S,At Origin
+SHP0014,CAR009,LANE014,Hamburg,Delhi NCR,Road,Truck,2026-06-11T02:00:00Z,2026-07-08T09:12:00Z,,SKU005,1358,Temperature-Sensitive,Temperature Controlled,HUB_S,HUB_W,At Destination
+SHP0015,CAR001,LANE015,Jebel Ali,Hyderabad,Air,Air Cargo,2026-01-30T05:00:00Z,2026-02-23T19:24:00Z,,SKU016,280,Electronic Components,Fragile,HUB_N,HUB_N,At Origin
+SHP0016,CAR008,LANE016,Busan,Singapore,Sea,40ft Container,2026-03-25T00:00:00Z,2026-03-30T14:23:59Z,,SKU027,1109,Automotive Parts,Standard,HUB_S,HUB_S,Delayed
+SHP0017,CAR015,LANE017,Colombo,Chennai,Road,Truck,2026-03-28T07:00:00Z,2026-04-14T16:35:59Z,,SKU038,584,Industrial Machinery,Fragile,HUB_W,HUB_W,Delayed
+SHP0018,CAR007,LANE018,Nhava Sheva,Bengaluru,Air,Air Cargo,2026-01-27T01:00:00Z,2026-01-31T13:00:00Z,,SKU049,52,Consumer Goods,Standard,HUB_W,HUB_N,At Origin
+SHP0019,CAR014,LANE019,Chennai,Kolkata,Sea,40ft Container,2026-03-16T02:00:00Z,2026-03-23T21:12:00Z,,SKU060,1244,Temperature-Sensitive,Temperature Controlled,HUB_N,HUB_W,At Destination
+SHP0020,CAR006,LANE020,Delhi NCR,Mumbai,Road,Truck,2025-12-25T07:00:00Z,2025-12-29T02:11:59Z,,SKU071,499,Electronic Components,Fragile,HUB_N,HUB_S,At Origin
+SHP0021,CAR013,LANE021,Shanghai,Pune,Air,Air Cargo,2026-03-22T01:00:00Z,2026-04-18T10:35:59Z,,SKU082,499,Automotive Parts,Standard,HUB_N,HUB_S,At Destination
+SHP0022,CAR005,LANE022,Singapore,Ahmedabad,Sea,40ft Container,2026-09-21T10:00:00Z,2026-09-26T07:36:00Z,,SKU093,505,Industrial Machinery,Fragile,HUB_S,HUB_N,At Destination
+SHP0023,CAR012,LANE023,Rotterdam,Mumbai,Road,Truck,2026-02-12T21:00:00Z,2026-02-21T09:00:00Z,,SKU104,635,Consumer Goods,Standard,HUB_S,HUB_S,In Transit
+SHP0024,CAR004,LANE024,Hamburg,Delhi NCR,Air,Air Cargo,2026-01-01T17:00:00Z,2026-01-28T19:24:00Z,,SKU115,1410,Temperature-Sensitive,Temperature Controlled,HUB_S,HUB_N,In Transit
+SHP0025,CAR011,LANE025,Jebel Ali,Hyderabad,Sea,40ft Container,2026-09-11T15:00:00Z,2026-10-02T00:35:59Z,,SKU126,1094,Electronic Components,Fragile,HUB_S,HUB_N,Delayed
+SHP0026,CAR003,LANE026,Busan,Singapore,Road,Truck,2026-07-02T13:00:00Z,2026-07-15T15:24:00Z,,SKU137,396,Automotive Parts,Standard,HUB_N,HUB_S,Delayed
+SHP0027,CAR010,LANE027,Colombo,Chennai,Air,Air Cargo,2026-07-31T07:00:00Z,2026-08-04T23:48:00Z,,SKU148,315,Industrial Machinery,Fragile,HUB_S,HUB_N,Delayed
+SHP0028,CAR002,LANE028,Nhava Sheva,Bengaluru,Sea,20ft Container,2025-12-30T17:00:00Z,2026-01-10T05:00:00Z,,SKU009,815,Consumer Goods,Standard,HUB_W,HUB_N,At Origin
+SHP0029,CAR009,LANE029,Chennai,Kolkata,Road,Truck,2026-04-10T06:00:00Z,2026-04-11T22:48:00Z,2026-04-13T04:48:00Z,SKU020,779,Temperature-Sensitive,Temperature Controlled,HUB_W,HUB_S,Delivered
+SHP0030,CAR001,LANE030,Delhi NCR,Mumbai,Air,Air Cargo,2026-09-01T23:00:00Z,2026-09-09T13:23:59Z,2026-09-10T01:23:59Z,SKU031,792,Electronic Components,Fragile,HUB_N,HUB_S,Delivered
+SHP0031,CAR008,LANE031,Shanghai,Pune,Sea,20ft Container,2026-10-06T19:00:00Z,2026-10-10T04:36:00Z,2026-10-09T21:36:00Z,SKU042,1001,Automotive Parts,Standard,HUB_W,HUB_W,Delivered
+SHP0032,CAR015,LANE032,Singapore,Ahmedabad,Road,Truck,2026-05-20T09:00:00Z,2026-05-27T13:48:00Z,,SKU053,260,Industrial Machinery,Fragile,HUB_N,HUB_W,In Transit
+SHP0033,CAR007,LANE033,Rotterdam,Mumbai,Air,Air Cargo,2026-08-03T07:00:00Z,2026-08-11T04:36:00Z,,SKU064,510,Consumer Goods,Standard,HUB_N,HUB_S,In Transit
+SHP0034,CAR014,LANE034,Hamburg,Delhi NCR,Sea,40ft Container,2026-05-14T09:00:00Z,2026-05-20T21:00:00Z,,SKU075,651,Temperature-Sensitive,Temperature Controlled,HUB_S,HUB_N,At Origin
+SHP0035,CAR006,LANE035,Jebel Ali,Hyderabad,Road,Truck,2026-06-03T16:00:00Z,2026-06-16T08:47:59Z,,SKU086,1499,Electronic Components,Fragile,HUB_S,HUB_W,At Origin
+SHP0036,CAR013,LANE036,Busan,Singapore,Air,Air Cargo,2026-05-13T06:00:00Z,2026-06-01T13:12:00Z,,SKU097,113,Automotive Parts,Standard,HUB_N,HUB_S,Delayed
+SHP0037,CAR005,LANE037,Colombo,Chennai,Sea,40ft Container,2026-03-24T23:00:00Z,2026-03-28T01:24:00Z,2026-03-28T07:24:00Z,SKU108,624,Industrial Machinery,Fragile,HUB_W,HUB_S,Delivered
+SHP0038,CAR012,LANE038,Nhava Sheva,Bengaluru,Road,Truck,2026-03-11T10:00:00Z,2026-03-18T00:23:59Z,,SKU119,523,Consumer Goods,Standard,HUB_S,HUB_N,At Origin
+SHP0039,CAR004,LANE039,Chennai,Kolkata,Air,Air Cargo,2026-09-08T20:00:00Z,2026-09-14T00:48:00Z,,SKU130,1334,Temperature-Sensitive,Temperature Controlled,HUB_N,HUB_S,Delayed
+SHP0040,CAR011,LANE040,Delhi NCR,Mumbai,Sea,20ft Container,2026-08-09T14:00:00Z,2026-08-23T09:12:00Z,,SKU141,1495,Electronic Components,Fragile,HUB_N,HUB_W,Delayed
+SHP0041,CAR003,LANE041,Shanghai,Pune,Road,Truck,2026-08-08T05:00:00Z,2026-08-31T02:35:59Z,2026-09-02T11:35:59Z,SKU002,89,Automotive Parts,Standard,HUB_W,HUB_N,Delivered
+SHP0042,CAR010,LANE042,Singapore,Ahmedabad,Air,Air Cargo,2026-11-08T01:00:00Z,2026-11-10T20:11:59Z,,SKU013,1311,Industrial Machinery,Fragile,HUB_W,HUB_W,At Origin
+SHP0043,CAR002,LANE043,Rotterdam,Mumbai,Sea,40ft Container,2026-01-04T22:00:00Z,2026-02-01T02:48:00Z,2026-02-01T09:48:00Z,SKU024,784,Consumer Goods,Standard,HUB_W,HUB_W,Delivered
+SHP0044,CAR009,LANE044,Hamburg,Delhi NCR,Road,Truck,2026-10-13T20:00:00Z,2026-10-26T03:12:00Z,,SKU035,1019,Temperature-Sensitive,Temperature Controlled,HUB_W,HUB_N,At Origin
+SHP0045,CAR001,LANE045,Jebel Ali,Hyderabad,Air,Air Cargo,2025-12-04T17:00:00Z,2025-12-29T02:35:59Z,,SKU046,54,Electronic Components,Fragile,HUB_N,HUB_W,At Origin
+SHP0046,CAR008,LANE046,Busan,Singapore,Sea,40ft Container,2026-04-20T17:00:00Z,2026-05-02T05:00:00Z,2026-05-03T05:00:00Z,SKU057,387,Automotive Parts,Standard,HUB_W,HUB_N,Delivered
+SHP0047,CAR015,LANE047,Colombo,Chennai,Road,Truck,2026-01-19T16:00:00Z,2026-01-28T18:23:59Z,,SKU068,1289,Industrial Machinery,Fragile,HUB_N,HUB_W,In Transit
+SHP0048,CAR007,LANE048,Nhava Sheva,Bengaluru,Air,Air Cargo,2026-04-09T11:00:00Z,2026-04-15T01:23:59Z,,SKU079,784,Consumer Goods,Standard,HUB_S,HUB_W,At Origin
+SHP0049,CAR014,LANE049,Chennai,Kolkata,Sea,20ft Container,2026-07-24T18:00:00Z,2026-08-20T22:48:00Z,,SKU090,1358,Temperature-Sensitive,Temperature Controlled,HUB_N,HUB_S,In Transit
+SHP0050,CAR006,LANE050,Delhi NCR,Mumbai,Road,Truck,2025-12-17T02:00:00Z,2026-01-07T09:12:00Z,,SKU101,1151,Electronic Components,Fragile,HUB_S,HUB_S,At Origin
+SHP0051,CAR013,LANE001,Shanghai,Pune,Sea,40ft Container,2025-12-29T20:00:00Z,2026-01-17T17:35:59Z,,SKU112,908,Automotive Parts,Standard,HUB_N,HUB_W,In Transit
+SHP0052,CAR005,LANE002,Singapore,Ahmedabad,Road,Truck,2026-05-19T18:00:00Z,2026-05-25T01:11:59Z,,SKU123,490,Industrial Machinery,Fragile,HUB_W,HUB_W,At Destination
+SHP0053,CAR012,LANE003,Rotterdam,Mumbai,Air,Air Cargo,2026-09-17T15:00:00Z,2026-10-08T19:47:59Z,2026-10-09T17:47:59Z,SKU134,1421,Consumer Goods,Standard,HUB_S,HUB_W,Delivered
+SHP0054,CAR004,LANE004,Hamburg,Delhi NCR,Sea,40ft Container,2026-09-05T18:00:00Z,2026-09-27T01:12:00Z,2026-09-30T01:12:00Z,SKU145,52,Temperature-Sensitive,Temperature Controlled,HUB_W,HUB_W,Delivered
+SHP0055,CAR011,LANE005,Jebel Ali,Hyderabad,Road,Truck,2026-09-27T04:00:00Z,2026-10-08T06:23:59Z,2026-10-09T20:23:59Z,SKU006,352,Electronic Components,Fragile,HUB_N,HUB_S,Delivered
+SHP0056,CAR003,LANE006,Busan,Singapore,Air,Air Cargo,2026-04-03T18:00:00Z,2026-04-07T15:36:00Z,,SKU017,806,Automotive Parts,Standard,HUB_N,HUB_S,At Destination
+SHP0057,CAR010,LANE007,Colombo,Chennai,Sea,40ft Container,2026-02-10T22:00:00Z,2026-02-16T12:23:59Z,,SKU028,129,Industrial Machinery,Fragile,HUB_W,HUB_N,At Destination
+SHP0058,CAR002,LANE008,Nhava Sheva,Bengaluru,Road,Truck,2026-07-12T07:00:00Z,2026-07-29T14:12:00Z,,SKU039,1277,Consumer Goods,Standard,HUB_N,HUB_N,Delayed
+SHP0059,CAR009,LANE009,Chennai,Kolkata,Air,Air Cargo,2026-06-22T10:00:00Z,2026-07-09T17:12:00Z,,SKU050,1024,Temperature-Sensitive,Temperature Controlled,HUB_W,HUB_S,Delayed
+SHP0060,CAR001,LANE010,Delhi NCR,Mumbai,Sea,40ft Container,2026-06-01T17:00:00Z,2026-06-28T21:48:00Z,,SKU061,195,Electronic Components,Fragile,HUB_N,HUB_W,At Origin
+SHP0061,CAR008,LANE011,Shanghai,Pune,Road,Truck,2026-05-01T07:00:00Z,2026-05-20T21:24:00Z,2026-05-20T18:24:00Z,SKU072,335,Automotive Parts,Standard,HUB_S,HUB_S,Delivered
+SHP0062,CAR015,LANE012,Singapore,Ahmedabad,Air,Air Cargo,2026-10-21T04:00:00Z,2026-11-12T01:35:59Z,,SKU083,238,Industrial Machinery,Fragile,HUB_W,HUB_S,Delayed
+SHP0063,CAR007,LANE013,Rotterdam,Mumbai,Sea,20ft Container,2025-12-03T09:00:00Z,2025-12-12T16:12:00Z,,SKU094,291,Consumer Goods,Standard,HUB_W,HUB_S,Delayed
+SHP0064,CAR014,LANE014,Hamburg,Delhi NCR,Road,Truck,2026-03-06T13:00:00Z,2026-04-02T20:12:00Z,,SKU105,1069,Temperature-Sensitive,Temperature Controlled,HUB_S,HUB_N,At Destination
+SHP0065,CAR006,LANE015,Jebel Ali,Hyderabad,Air,Air Cargo,2026-01-22T00:00:00Z,2026-02-15T14:24:00Z,,SKU116,210,Electronic Components,Fragile,HUB_N,HUB_N,Delayed
+SHP0066,CAR013,LANE016,Busan,Singapore,Sea,40ft Container,2026-10-03T10:00:00Z,2026-10-09T00:23:59Z,2026-10-10T13:23:59Z,SKU127,814,Automotive Parts,Standard,HUB_W,HUB_S,Delivered
+SHP0067,CAR005,LANE017,Colombo,Chennai,Road,Truck,2026-09-13T07:00:00Z,2026-09-30T16:35:59Z,,SKU138,1423,Industrial Machinery,Fragile,HUB_S,HUB_W,At Destination
+SHP0068,CAR012,LANE018,Nhava Sheva,Bengaluru,Air,Air Cargo,2026-02-25T04:00:00Z,2026-03-01T16:00:00Z,,SKU149,1029,Consumer Goods,Standard,HUB_W,HUB_S,Delayed
+SHP0069,CAR004,LANE019,Chennai,Kolkata,Sea,40ft Container,2026-01-02T05:00:00Z,2026-01-10T00:12:00Z,,SKU010,1011,Temperature-Sensitive,Temperature Controlled,HUB_W,HUB_S,Delayed
+SHP0070,CAR011,LANE020,Delhi NCR,Mumbai,Road,Truck,2026-06-03T08:00:00Z,2026-06-07T03:11:59Z,,SKU021,1282,Electronic Components,Fragile,HUB_W,HUB_N,At Origin
+SHP0071,CAR003,LANE021,Shanghai,Pune,Air,Air Cargo,2026-07-23T03:00:00Z,2026-08-19T12:35:59Z,,SKU032,830,Automotive Parts,Standard,HUB_S,HUB_W,Delayed
+SHP0072,CAR010,LANE022,Singapore,Ahmedabad,Sea,40ft Container,2026-10-14T12:00:00Z,2026-10-19T09:36:00Z,,SKU043,1353,Industrial Machinery,Fragile,HUB_N,HUB_S,At Origin
+SHP0073,CAR002,LANE023,Rotterdam,Mumbai,Road,Truck,2026-02-08T09:00:00Z,2026-02-16T21:00:00Z,,SKU054,431,Consumer Goods,Standard,HUB_S,HUB_N,At Destination
+SHP0074,CAR009,LANE024,Hamburg,Delhi NCR,Air,Air Cargo,2026-05-10T05:00:00Z,2026-06-06T07:24:00Z,,SKU065,1443,Temperature-Sensitive,Temperature Controlled,HUB_N,HUB_S,Delayed
+SHP0075,CAR001,LANE025,Jebel Ali,Hyderabad,Sea,40ft Container,2026-08-09T18:00:00Z,2026-08-30T03:35:59Z,,SKU076,824,Electronic Components,Fragile,HUB_S,HUB_S,Delayed
+SHP0076,CAR008,LANE026,Busan,Singapore,Road,Truck,2026-01-28T18:00:00Z,2026-02-10T20:24:00Z,,SKU087,388,Automotive Parts,Standard,HUB_N,HUB_N,At Destination
+SHP0077,CAR015,LANE027,Colombo,Chennai,Air,Air Cargo,2026-09-08T00:00:00Z,2026-09-12T16:48:00Z,,SKU098,616,Industrial Machinery,Fragile,HUB_N,HUB_S,In Transit
+SHP0078,CAR007,LANE028,Nhava Sheva,Bengaluru,Sea,40ft Container,2026-01-05T13:00:00Z,2026-01-16T01:00:00Z,,SKU109,515,Consumer Goods,Standard,HUB_S,HUB_N,In Transit
+SHP0079,CAR014,LANE029,Chennai,Kolkata,Road,Truck,2026-11-03T04:00:00Z,2026-11-04T20:48:00Z,,SKU120,939,Temperature-Sensitive,Temperature Controlled,HUB_N,HUB_W,At Origin
+SHP0080,CAR006,LANE030,Delhi NCR,Mumbai,Air,Air Cargo,2026-08-03T18:00:00Z,2026-08-11T08:23:59Z,,SKU131,1436,Electronic Components,Fragile,HUB_S,HUB_N,At Destination
+SHP0081,CAR013,LANE031,Shanghai,Pune,Sea,20ft Container,2026-09-05T01:00:00Z,2026-09-08T10:36:00Z,,SKU142,243,Automotive Parts,Standard,HUB_W,HUB_N,At Destination
+SHP0082,CAR005,LANE032,Singapore,Ahmedabad,Road,Truck,2026-11-02T21:00:00Z,2026-11-10T01:48:00Z,,SKU003,1274,Industrial Machinery,Fragile,HUB_W,HUB_N,In Transit
+SHP0083,CAR012,LANE033,Rotterdam,Mumbai,Air,Air Cargo,2026-09-15T20:00:00Z,2026-09-23T17:36:00Z,,SKU014,901,Consumer Goods,Standard,HUB_W,HUB_S,At Origin
+SHP0084,CAR004,LANE034,Hamburg,Delhi NCR,Sea,20ft Container,2025-12-06T03:00:00Z,2025-12-12T15:00:00Z,,SKU025,932,Temperature-Sensitive,Temperature Controlled,HUB_S,HUB_N,In Transit
+SHP0085,CAR011,LANE035,Jebel Ali,Hyderabad,Road,Truck,2026-06-19T14:00:00Z,2026-07-02T06:47:59Z,,SKU036,726,Electronic Components,Fragile,HUB_W,HUB_W,At Destination
+SHP0086,CAR003,LANE036,Busan,Singapore,Air,Air Cargo,2026-08-05T03:00:00Z,2026-08-24T10:12:00Z,,SKU047,257,Automotive Parts,Standard,HUB_N,HUB_W,At Origin
+SHP0087,CAR010,LANE037,Colombo,Chennai,Sea,20ft Container,2026-02-11T11:00:00Z,2026-02-14T13:24:00Z,,SKU058,1087,Industrial Machinery,Fragile,HUB_S,HUB_S,Delayed
+SHP0088,CAR002,LANE038,Nhava Sheva,Bengaluru,Road,Truck,2026-05-28T15:00:00Z,2026-06-04T05:23:59Z,,SKU069,1446,Consumer Goods,Standard,HUB_S,HUB_N,At Origin
+SHP0089,CAR009,LANE039,Chennai,Kolkata,Air,Air Cargo,2026-05-13T02:00:00Z,2026-05-18T06:48:00Z,2026-05-19T08:48:00Z,SKU080,255,Temperature-Sensitive,Temperature Controlled,HUB_W,HUB_N,Delivered
+SHP0090,CAR001,LANE040,Delhi NCR,Mumbai,Sea,20ft Container,2026-05-25T20:00:00Z,2026-06-08T15:12:00Z,,SKU091,1076,Electronic Components,Fragile,HUB_W,HUB_N,In Transit
+SHP0091,CAR008,LANE041,Shanghai,Pune,Road,Truck,2026-09-09T05:00:00Z,2026-10-02T02:35:59Z,,SKU102,966,Automotive Parts,Standard,HUB_W,HUB_S,At Destination
+SHP0092,CAR015,LANE042,Singapore,Ahmedabad,Air,Air Cargo,2026-06-26T20:00:00Z,2026-06-29T15:11:59Z,,SKU113,1366,Industrial Machinery,Fragile,HUB_S,HUB_N,In Transit
+SHP0093,CAR007,LANE043,Rotterdam,Mumbai,Sea,40ft Container,2026-06-21T00:00:00Z,2026-07-18T04:48:00Z,,SKU124,816,Consumer Goods,Standard,HUB_W,HUB_S,In Transit
+SHP0094,CAR014,LANE044,Hamburg,Delhi NCR,Road,Truck,2026-03-20T06:00:00Z,2026-04-01T13:12:00Z,2026-04-02T12:12:00Z,SKU135,228,Temperature-Sensitive,Temperature Controlled,HUB_N,HUB_N,Delivered
+SHP0095,CAR006,LANE045,Jebel Ali,Hyderabad,Air,Air Cargo,2026-03-06T11:00:00Z,2026-03-30T20:35:59Z,,SKU146,253,Electronic Components,Fragile,HUB_S,HUB_S,In Transit
+SHP0096,CAR013,LANE046,Busan,Singapore,Sea,40ft Container,2026-11-09T15:00:00Z,2026-11-21T03:00:00Z,,SKU007,1271,Automotive Parts,Standard,HUB_S,HUB_N,Delayed
+SHP0097,CAR005,LANE047,Colombo,Chennai,Road,Truck,2026-09-27T03:00:00Z,2026-10-06T05:23:59Z,,SKU018,1284,Industrial Machinery,Fragile,HUB_W,HUB_S,Delayed
+SHP0098,CAR012,LANE048,Nhava Sheva,Bengaluru,Air,Air Cargo,2026-11-10T22:00:00Z,2026-11-16T12:23:59Z,,SKU029,193,Consumer Goods,Standard,HUB_N,HUB_N,At Destination
+SHP0099,CAR004,LANE049,Chennai,Kolkata,Sea,20ft Container,2026-02-07T10:00:00Z,2026-03-06T14:48:00Z,,SKU040,394,Temperature-Sensitive,Temperature Controlled,HUB_S,HUB_S,In Transit
+SHP0100,CAR011,LANE050,Delhi NCR,Mumbai,Road,Truck,2026-02-11T16:00:00Z,2026-03-04T23:12:00Z,,SKU051,302,Electronic Components,Fragile,HUB_N,HUB_N,At Origin
+SHP0101,CAR003,LANE001,Shanghai,Pune,Sea,20ft Container,2026-06-15T13:00:00Z,2026-07-04T10:35:59Z,,SKU062,1156,Automotive Parts,Standard,HUB_W,HUB_N,At Origin
+SHP0102,CAR010,LANE002,Singapore,Ahmedabad,Road,Truck,2026-08-08T09:00:00Z,2026-08-13T16:11:59Z,,SKU073,943,Industrial Machinery,Fragile,HUB_N,HUB_S,In Transit
+SHP0103,CAR002,LANE003,Rotterdam,Mumbai,Air,Air Cargo,2025-12-28T11:00:00Z,2026-01-18T15:47:59Z,,SKU084,419,Consumer Goods,Standard,HUB_S,HUB_W,At Origin
+SHP0104,CAR009,LANE004,Hamburg,Delhi NCR,Sea,40ft Container,2026-09-14T16:00:00Z,2026-10-05T23:12:00Z,,SKU095,871,Temperature-Sensitive,Temperature Controlled,HUB_N,HUB_S,At Origin
+SHP0105,CAR001,LANE005,Jebel Ali,Hyderabad,Road,Truck,2026-07-16T15:00:00Z,2026-07-27T17:23:59Z,2026-07-28T02:23:59Z,SKU106,83,Electronic Components,Fragile,HUB_W,HUB_N,Delivered
+SHP0106,CAR008,LANE006,Busan,Singapore,Air,Air Cargo,2026-04-29T01:00:00Z,2026-05-02T22:36:00Z,,SKU117,611,Automotive Parts,Standard,HUB_W,HUB_N,In Transit
+SHP0107,CAR015,LANE007,Colombo,Chennai,Sea,20ft Container,2026-07-23T18:00:00Z,2026-07-29T08:23:59Z,,SKU128,1192,Industrial Machinery,Fragile,HUB_W,HUB_N,At Destination
+SHP0108,CAR007,LANE008,Nhava Sheva,Bengaluru,Road,Truck,2026-04-17T17:00:00Z,2026-05-05T00:12:00Z,,SKU139,1492,Consumer Goods,Standard,HUB_S,HUB_W,At Destination
+SHP0109,CAR014,LANE009,Chennai,Kolkata,Air,Air Cargo,2026-09-06T06:00:00Z,2026-09-23T13:12:00Z,2026-09-25T07:12:00Z,SKU150,1358,Temperature-Sensitive,Temperature Controlled,HUB_W,HUB_N,Delivered
+SHP0110,CAR006,LANE010,Delhi NCR,Mumbai,Sea,20ft Container,2026-05-02T01:00:00Z,2026-05-29T05:48:00Z,,SKU011,919,Electronic Components,Fragile,HUB_W,HUB_S,Delayed
+SHP0111,CAR013,LANE011,Shanghai,Pune,Road,Truck,2026-04-01T06:00:00Z,2026-04-20T20:24:00Z,,SKU022,1269,Automotive Parts,Standard,HUB_N,HUB_N,Delayed
+SHP0112,CAR005,LANE012,Singapore,Ahmedabad,Air,Air Cargo,2026-07-08T05:00:00Z,2026-07-30T02:35:59Z,,SKU033,443,Industrial Machinery,Fragile,HUB_W,HUB_W,In Transit
+SHP0113,CAR012,LANE013,Rotterdam,Mumbai,Sea,20ft Container,2026-09-18T11:00:00Z,2026-09-27T18:12:00Z,,SKU044,682,Consumer Goods,Standard,HUB_N,HUB_N,Delayed
+SHP0114,CAR004,LANE014,Hamburg,Delhi NCR,Road,Truck,2026-04-29T09:00:00Z,2026-05-26T16:12:00Z,,SKU055,1411,Temperature-Sensitive,Temperature Controlled,HUB_W,HUB_N,Delayed
+SHP0115,CAR011,LANE015,Jebel Ali,Hyderabad,Air,Air Cargo,2026-02-08T13:00:00Z,2026-03-05T03:24:00Z,,SKU066,279,Electronic Components,Fragile,HUB_N,HUB_N,Delayed
+SHP0116,CAR003,LANE016,Busan,Singapore,Sea,40ft Container,2026-02-06T07:00:00Z,2026-02-11T21:23:59Z,,SKU077,1022,Automotive Parts,Standard,HUB_W,HUB_W,Delayed
+SHP0117,CAR010,LANE017,Colombo,Chennai,Road,Truck,2026-09-22T20:00:00Z,2026-10-10T05:35:59Z,,SKU088,945,Industrial Machinery,Fragile,HUB_W,HUB_S,At Origin
+SHP0118,CAR002,LANE018,Nhava Sheva,Bengaluru,Air,Air Cargo,2026-10-21T02:00:00Z,2026-10-25T14:00:00Z,,SKU099,589,Consumer Goods,Standard,HUB_N,HUB_N,At Destination
+SHP0119,CAR009,LANE019,Chennai,Kolkata,Sea,20ft Container,2026-06-07T14:00:00Z,2026-06-15T09:12:00Z,,SKU110,210,Temperature-Sensitive,Temperature Controlled,HUB_N,HUB_N,Delayed
+SHP0120,CAR001,LANE020,Delhi NCR,Mumbai,Road,Truck,2026-07-23T20:00:00Z,2026-07-27T15:11:59Z,2026-07-29T00:11:59Z,SKU121,834,Electronic Components,Fragile,HUB_W,HUB_N,Delivered
+SHP0121,CAR008,LANE021,Shanghai,Pune,Air,Air Cargo,2026-07-08T06:00:00Z,2026-08-04T15:35:59Z,,SKU132,600,Automotive Parts,Standard,HUB_S,HUB_S,Delayed
+SHP0122,CAR015,LANE022,Singapore,Ahmedabad,Sea,40ft Container,2026-09-07T18:00:00Z,2026-09-12T15:36:00Z,,SKU143,1417,Industrial Machinery,Fragile,HUB_W,HUB_S,At Destination
+SHP0123,CAR007,LANE023,Rotterdam,Mumbai,Road,Truck,2025-12-24T03:00:00Z,2026-01-01T15:00:00Z,,SKU004,274,Consumer Goods,Standard,HUB_W,HUB_W,At Origin
+SHP0124,CAR014,LANE024,Hamburg,Delhi NCR,Air,Air Cargo,2026-07-14T14:00:00Z,2026-08-10T16:24:00Z,,SKU015,1430,Temperature-Sensitive,Temperature Controlled,HUB_W,HUB_W,At Origin
+SHP0125,CAR006,LANE025,Jebel Ali,Hyderabad,Sea,40ft Container,2026-10-29T09:00:00Z,2026-11-18T18:35:59Z,,SKU026,532,Electronic Components,Fragile,HUB_W,HUB_W,Delayed
+SHP0126,CAR013,LANE026,Busan,Singapore,Road,Truck,2026-06-09T21:00:00Z,2026-06-22T23:24:00Z,,SKU037,831,Automotive Parts,Standard,HUB_N,HUB_W,In Transit
+SHP0127,CAR005,LANE027,Colombo,Chennai,Air,Air Cargo,2026-05-06T23:00:00Z,2026-05-11T15:48:00Z,,SKU048,206,Industrial Machinery,Fragile,HUB_N,HUB_N,At Origin
+SHP0128,CAR012,LANE028,Nhava Sheva,Bengaluru,Sea,20ft Container,2026-01-18T00:00:00Z,2026-01-28T12:00:00Z,,SKU059,1235,Consumer Goods,Standard,HUB_W,HUB_W,At Origin
+SHP0129,CAR004,LANE029,Chennai,Kolkata,Road,Truck,2026-08-23T21:00:00Z,2026-08-25T13:48:00Z,2026-08-27T09:48:00Z,SKU070,1444,Temperature-Sensitive,Temperature Controlled,HUB_S,HUB_W,Delivered
+SHP0130,CAR011,LANE030,Delhi NCR,Mumbai,Air,Air Cargo,2026-01-31T13:00:00Z,2026-02-08T03:23:59Z,,SKU081,488,Electronic Components,Fragile,HUB_S,HUB_W,At Origin
+SHP0131,CAR003,LANE031,Shanghai,Pune,Sea,40ft Container,2026-01-15T23:00:00Z,2026-01-19T08:36:00Z,2026-01-19T09:36:00Z,SKU092,632,Automotive Parts,Standard,HUB_W,HUB_S,Delivered
+SHP0132,CAR010,LANE032,Singapore,Ahmedabad,Road,Truck,2026-06-14T04:00:00Z,2026-06-21T08:48:00Z,,SKU103,1106,Industrial Machinery,Fragile,HUB_N,HUB_W,In Transit
+SHP0133,CAR002,LANE033,Rotterdam,Mumbai,Air,Air Cargo,2025-12-05T19:00:00Z,2025-12-13T16:36:00Z,,SKU114,739,Consumer Goods,Standard,HUB_N,HUB_S,In Transit
+SHP0134,CAR009,LANE034,Hamburg,Delhi NCR,Sea,40ft Container,2026-03-20T20:00:00Z,2026-03-27T08:00:00Z,,SKU125,464,Temperature-Sensitive,Temperature Controlled,HUB_W,HUB_N,At Origin
+SHP0135,CAR001,LANE035,Jebel Ali,Hyderabad,Road,Truck,2026-01-21T04:00:00Z,2026-02-02T20:47:59Z,,SKU136,806,Electronic Components,Fragile,HUB_S,HUB_N,At Destination
+SHP0136,CAR008,LANE036,Busan,Singapore,Air,Air Cargo,2026-07-08T10:00:00Z,2026-07-27T17:12:00Z,,SKU147,1340,Automotive Parts,Standard,HUB_W,HUB_S,In Transit
+SHP0137,CAR015,LANE037,Colombo,Chennai,Sea,40ft Container,2026-04-07T17:00:00Z,2026-04-10T19:24:00Z,,SKU008,1434,Industrial Machinery,Fragile,HUB_W,HUB_N,At Destination
+SHP0138,CAR007,LANE038,Nhava Sheva,Bengaluru,Road,Truck,2026-11-03T09:00:00Z,2026-11-09T23:23:59Z,,SKU019,1063,Consumer Goods,Standard,HUB_W,HUB_N,At Destination
+SHP0139,CAR014,LANE039,Chennai,Kolkata,Air,Air Cargo,2026-06-19T09:00:00Z,2026-06-24T13:48:00Z,2026-06-27T11:48:00Z,SKU030,1033,Temperature-Sensitive,Temperature Controlled,HUB_S,HUB_W,Delivered
+SHP0140,CAR006,LANE040,Delhi NCR,Mumbai,Sea,20ft Container,2026-01-27T07:00:00Z,2026-02-10T02:12:00Z,,SKU041,759,Electronic Components,Fragile,HUB_S,HUB_W,At Destination
+SHP0141,CAR013,LANE041,Shanghai,Pune,Road,Truck,2026-02-06T12:00:00Z,2026-03-01T09:35:59Z,,SKU052,1138,Automotive Parts,Standard,HUB_N,HUB_S,At Origin
+SHP0142,CAR005,LANE042,Singapore,Ahmedabad,Air,Air Cargo,2026-02-27T15:00:00Z,2026-03-02T10:11:59Z,2026-03-02T07:11:59Z,SKU063,158,Industrial Machinery,Fragile,HUB_W,HUB_N,Delivered
+SHP0143,CAR012,LANE043,Rotterdam,Mumbai,Sea,40ft Container,2026-04-14T06:00:00Z,2026-05-11T10:48:00Z,2026-05-11T03:48:00Z,SKU074,1307,Consumer Goods,Standard,HUB_N,HUB_S,Delivered
+SHP0144,CAR004,LANE044,Hamburg,Delhi NCR,Road,Truck,2026-08-14T13:00:00Z,2026-08-26T20:12:00Z,,SKU085,1331,Temperature-Sensitive,Temperature Controlled,HUB_N,HUB_W,At Origin
+SHP0145,CAR011,LANE045,Jebel Ali,Hyderabad,Air,Air Cargo,2026-09-02T19:00:00Z,2026-09-27T04:35:59Z,,SKU096,654,Electronic Components,Fragile,HUB_W,HUB_W,Delayed
+SHP0146,CAR003,LANE046,Busan,Singapore,Sea,40ft Container,2026-08-19T06:00:00Z,2026-08-30T18:00:00Z,,SKU107,1221,Automotive Parts,Standard,HUB_N,HUB_S,At Destination
+SHP0147,CAR010,LANE047,Colombo,Chennai,Road,Truck,2026-10-29T21:00:00Z,2026-11-07T23:23:59Z,2026-11-10T21:23:59Z,SKU118,1450,Industrial Machinery,Fragile,HUB_S,HUB_S,Delivered
+SHP0148,CAR002,LANE048,Nhava Sheva,Bengaluru,Air,Air Cargo,2026-04-02T01:00:00Z,2026-04-07T15:23:59Z,2026-04-08T10:23:59Z,SKU129,257,Consumer Goods,Standard,HUB_S,HUB_S,Delivered
+SHP0149,CAR009,LANE049,Chennai,Kolkata,Sea,20ft Container,2026-10-10T19:00:00Z,2026-11-06T23:48:00Z,,SKU140,264,Temperature-Sensitive,Temperature Controlled,HUB_W,HUB_N,Delayed
+SHP0150,CAR001,LANE050,Delhi NCR,Mumbai,Road,Truck,2026-02-09T22:00:00Z,2026-03-03T05:12:00Z,,SKU001,730,Electronic Components,Fragile,HUB_N,HUB_S,In Transit
+SHP0151,CAR008,LANE001,Shanghai,Pune,Sea,20ft Container,2026-08-22T23:00:00Z,2026-09-10T20:35:59Z,,SKU012,570,Automotive Parts,Standard,HUB_N,HUB_S,In Transit
+SHP0152,CAR015,LANE002,Singapore,Ahmedabad,Road,Truck,2026-01-30T00:00:00Z,2026-02-04T07:11:59Z,,SKU023,1092,Industrial Machinery,Fragile,HUB_W,HUB_S,At Origin
+SHP0153,CAR007,LANE003,Rotterdam,Mumbai,Air,Air Cargo,2026-04-14T22:00:00Z,2026-05-06T02:47:59Z,2026-05-08T15:47:59Z,SKU034,952,Consumer Goods,Standard,HUB_N,HUB_S,Delivered
+SHP0154,CAR014,LANE004,Hamburg,Delhi NCR,Sea,40ft Container,2026-06-03T01:00:00Z,2026-06-24T08:12:00Z,,SKU045,342,Temperature-Sensitive,Temperature Controlled,HUB_S,HUB_W,At Destination
+SHP0155,CAR006,LANE005,Jebel Ali,Hyderabad,Road,Truck,2026-01-22T18:00:00Z,2026-02-02T20:23:59Z,,SKU056,1062,Electronic Components,Fragile,HUB_W,HUB_N,In Transit
+SHP0156,CAR013,LANE006,Busan,Singapore,Air,Air Cargo,2025-12-23T00:00:00Z,2025-12-26T21:36:00Z,2025-12-27T16:36:00Z,SKU067,765,Automotive Parts,Standard,HUB_S,HUB_S,Delivered
+SHP0157,CAR005,LANE007,Colombo,Chennai,Sea,40ft Container,2026-02-15T05:00:00Z,2026-02-20T19:23:59Z,,SKU078,479,Industrial Machinery,Fragile,HUB_S,HUB_N,At Destination
+SHP0158,CAR012,LANE008,Nhava Sheva,Bengaluru,Road,Truck,2026-04-07T13:00:00Z,2026-04-24T20:12:00Z,,SKU089,1190,Consumer Goods,Standard,HUB_S,HUB_W,Delayed
+SHP0159,CAR004,LANE009,Chennai,Kolkata,Air,Air Cargo,2026-01-31T16:00:00Z,2026-02-17T23:12:00Z,,SKU100,1076,Temperature-Sensitive,Temperature Controlled,HUB_W,HUB_W,In Transit
+SHP0160,CAR011,LANE010,Delhi NCR,Mumbai,Sea,40ft Container,2026-06-24T02:00:00Z,2026-07-21T06:48:00Z,,SKU111,196,Electronic Components,Fragile,HUB_N,HUB_S,Delayed
+SHP0161,CAR003,LANE011,Shanghai,Pune,Road,Truck,2026-07-22T00:00:00Z,2026-08-10T14:24:00Z,,SKU122,1174,Automotive Parts,Standard,HUB_S,HUB_S,In Transit
+SHP0162,CAR010,LANE012,Singapore,Ahmedabad,Air,Air Cargo,2026-10-15T07:00:00Z,2026-11-06T04:35:59Z,,SKU133,1030,Industrial Machinery,Fragile,HUB_W,HUB_N,Delayed
+SHP0163,CAR002,LANE013,Rotterdam,Mumbai,Sea,20ft Container,2026-09-06T07:00:00Z,2026-09-15T14:12:00Z,2026-09-15T21:12:00Z,SKU144,497,Consumer Goods,Standard,HUB_N,HUB_S,Delivered
+SHP0164,CAR009,LANE014,Hamburg,Delhi NCR,Road,Truck,2026-05-27T20:00:00Z,2026-06-24T03:12:00Z,,SKU005,1366,Temperature-Sensitive,Temperature Controlled,HUB_S,HUB_W,Delayed
+SHP0165,CAR001,LANE015,Jebel Ali,Hyderabad,Air,Air Cargo,2026-05-07T03:00:00Z,2026-05-31T17:24:00Z,,SKU016,879,Electronic Components,Fragile,HUB_S,HUB_W,At Destination
+SHP0166,CAR008,LANE016,Busan,Singapore,Sea,20ft Container,2025-12-31T04:00:00Z,2026-01-05T18:23:59Z,2026-01-06T17:23:59Z,SKU027,1084,Automotive Parts,Standard,HUB_S,HUB_W,Delivered
+SHP0167,CAR015,LANE017,Colombo,Chennai,Road,Truck,2026-06-09T14:00:00Z,2026-06-26T23:35:59Z,,SKU038,1055,Industrial Machinery,Fragile,HUB_W,HUB_W,At Destination
+SHP0168,CAR007,LANE018,Nhava Sheva,Bengaluru,Air,Air Cargo,2026-10-23T12:00:00Z,2026-10-28T00:00:00Z,,SKU049,147,Consumer Goods,Standard,HUB_S,HUB_N,At Destination
+SHP0169,CAR014,LANE019,Chennai,Kolkata,Sea,40ft Container,2026-11-05T04:00:00Z,2026-11-12T23:12:00Z,,SKU060,824,Temperature-Sensitive,Temperature Controlled,HUB_N,HUB_S,Delayed
+SHP0170,CAR006,LANE020,Delhi NCR,Mumbai,Road,Truck,2026-05-17T10:00:00Z,2026-05-21T05:11:59Z,,SKU071,172,Electronic Components,Fragile,HUB_W,HUB_W,Delayed
+SHP0171,CAR013,LANE021,Shanghai,Pune,Air,Air Cargo,2026-02-08T18:00:00Z,2026-03-08T03:35:59Z,,SKU082,356,Automotive Parts,Standard,HUB_S,HUB_W,In Transit
+SHP0172,CAR005,LANE022,Singapore,Ahmedabad,Sea,40ft Container,2026-07-27T10:00:00Z,2026-08-01T07:36:00Z,2026-08-02T23:36:00Z,SKU093,445,Industrial Machinery,Fragile,HUB_S,HUB_N,Delivered
+SHP0173,CAR012,LANE023,Rotterdam,Mumbai,Road,Truck,2026-05-07T14:00:00Z,2026-05-16T02:00:00Z,2026-05-16T23:00:00Z,SKU104,342,Consumer Goods,Standard,HUB_N,HUB_W,Delivered
+SHP0174,CAR004,LANE024,Hamburg,Delhi NCR,Air,Air Cargo,2026-05-05T22:00:00Z,2026-06-02T00:24:00Z,2026-06-04T17:24:00Z,SKU115,691,Temperature-Sensitive,Temperature Controlled,HUB_W,HUB_W,Delivered
+SHP0175,CAR011,LANE025,Jebel Ali,Hyderabad,Sea,20ft Container,2026-01-16T22:00:00Z,2026-02-06T07:35:59Z,,SKU126,1406,Electronic Components,Fragile,HUB_S,HUB_S,Delayed
+SHP0176,CAR003,LANE026,Busan,Singapore,Road,Truck,2026-04-13T05:00:00Z,2026-04-26T07:24:00Z,,SKU137,1158,Automotive Parts,Standard,HUB_N,HUB_S,At Origin
+SHP0177,CAR010,LANE027,Colombo,Chennai,Air,Air Cargo,2026-09-08T07:00:00Z,2026-09-12T23:48:00Z,,SKU148,306,Industrial Machinery,Fragile,HUB_W,HUB_W,At Origin
+SHP0178,CAR002,LANE028,Nhava Sheva,Bengaluru,Sea,40ft Container,2025-12-07T01:00:00Z,2025-12-17T13:00:00Z,,SKU009,782,Consumer Goods,Standard,HUB_N,HUB_W,In Transit
+SHP0179,CAR009,LANE029,Chennai,Kolkata,Road,Truck,2026-10-19T20:00:00Z,2026-10-21T12:48:00Z,,SKU020,550,Temperature-Sensitive,Temperature Controlled,HUB_W,HUB_N,At Destination
+SHP0180,CAR001,LANE030,Delhi NCR,Mumbai,Air,Air Cargo,2025-12-12T02:00:00Z,2025-12-19T16:23:59Z,,SKU031,208,Electronic Components,Fragile,HUB_S,HUB_W,At Origin
+SHP0181,CAR008,LANE031,Shanghai,Pune,Sea,40ft Container,2026-02-01T01:00:00Z,2026-02-04T10:36:00Z,2026-02-06T09:36:00Z,SKU042,828,Automotive Parts,Standard,HUB_S,HUB_W,Delivered
+SHP0182,CAR015,LANE032,Singapore,Ahmedabad,Road,Truck,2025-12-16T12:00:00Z,2025-12-23T16:48:00Z,,SKU053,459,Industrial Machinery,Fragile,HUB_W,HUB_S,In Transit
+SHP0183,CAR007,LANE033,Rotterdam,Mumbai,Air,Air Cargo,2026-04-20T08:00:00Z,2026-04-28T05:36:00Z,,SKU064,1277,Consumer Goods,Standard,HUB_N,HUB_W,In Transit
+SHP0184,CAR014,LANE034,Hamburg,Delhi NCR,Sea,40ft Container,2026-10-12T07:00:00Z,2026-10-18T19:00:00Z,,SKU075,1147,Temperature-Sensitive,Temperature Controlled,HUB_S,HUB_S,Delayed
+SHP0185,CAR006,LANE035,Jebel Ali,Hyderabad,Road,Truck,2026-01-01T02:00:00Z,2026-01-13T18:47:59Z,,SKU086,878,Electronic Components,Fragile,HUB_W,HUB_W,At Origin
+SHP0186,CAR013,LANE036,Busan,Singapore,Air,Air Cargo,2026-10-26T16:00:00Z,2026-11-14T23:12:00Z,,SKU097,803,Automotive Parts,Standard,HUB_N,HUB_W,At Destination
+SHP0187,CAR005,LANE037,Colombo,Chennai,Sea,40ft Container,2026-06-02T15:00:00Z,2026-06-05T17:24:00Z,,SKU108,815,Industrial Machinery,Fragile,HUB_S,HUB_S,At Origin
+SHP0188,CAR012,LANE038,Nhava Sheva,Bengaluru,Road,Truck,2026-03-03T00:00:00Z,2026-03-09T14:23:59Z,,SKU119,80,Consumer Goods,Standard,HUB_S,HUB_W,At Destination
+SHP0189,CAR004,LANE039,Chennai,Kolkata,Air,Air Cargo,2025-12-30T15:00:00Z,2026-01-04T19:48:00Z,,SKU130,496,Temperature-Sensitive,Temperature Controlled,HUB_W,HUB_N,Delayed
+SHP0190,CAR011,LANE040,Delhi NCR,Mumbai,Sea,20ft Container,2026-01-21T07:00:00Z,2026-02-04T02:12:00Z,,SKU141,469,Electronic Components,Fragile,HUB_N,HUB_S,In Transit
+SHP0191,CAR003,LANE041,Shanghai,Pune,Road,Truck,2026-06-17T11:00:00Z,2026-07-10T08:35:59Z,,SKU002,1233,Automotive Parts,Standard,HUB_S,HUB_W,In Transit
+SHP0192,CAR010,LANE042,Singapore,Ahmedabad,Air,Air Cargo,2026-06-02T18:00:00Z,2026-06-05T13:11:59Z,,SKU013,1174,Industrial Machinery,Fragile,HUB_W,HUB_N,Delayed
+SHP0193,CAR002,LANE043,Rotterdam,Mumbai,Sea,20ft Container,2026-09-15T06:00:00Z,2026-10-12T10:48:00Z,,SKU024,1024,Consumer Goods,Standard,HUB_W,HUB_S,At Destination
+SHP0194,CAR009,LANE044,Hamburg,Delhi NCR,Road,Truck,2026-01-16T01:00:00Z,2026-01-28T08:12:00Z,,SKU035,60,Temperature-Sensitive,Temperature Controlled,HUB_N,HUB_W,At Destination
+SHP0195,CAR001,LANE045,Jebel Ali,Hyderabad,Air,Air Cargo,2026-08-02T00:00:00Z,2026-08-26T09:35:59Z,,SKU046,287,Electronic Components,Fragile,HUB_S,HUB_W,At Destination
+SHP0196,CAR008,LANE046,Busan,Singapore,Sea,20ft Container,2026-03-01T10:00:00Z,2026-03-12T22:00:00Z,2026-03-12T17:00:00Z,SKU057,247,Automotive Parts,Standard,HUB_N,HUB_W,Delivered
+SHP0197,CAR015,LANE047,Colombo,Chennai,Road,Truck,2026-06-05T02:00:00Z,2026-06-14T04:23:59Z,,SKU068,226,Industrial Machinery,Fragile,HUB_S,HUB_N,At Origin
+SHP0198,CAR007,LANE048,Nhava Sheva,Bengaluru,Air,Air Cargo,2026-05-04T10:00:00Z,2026-05-10T00:23:59Z,,SKU079,914,Consumer Goods,Standard,HUB_N,HUB_N,In Transit
+SHP0199,CAR014,LANE049,Chennai,Kolkata,Sea,40ft Container,2026-08-07T20:00:00Z,2026-09-04T00:48:00Z,,SKU090,477,Temperature-Sensitive,Temperature Controlled,HUB_N,HUB_N,In Transit
+SHP0200,CAR006,LANE050,Delhi NCR,Mumbai,Road,Truck,2026-09-28T05:00:00Z,2026-10-19T12:12:00Z,,SKU101,1430,Electronic Components,Fragile,HUB_S,HUB_N,Delayed
+SHP0201,CAR013,LANE001,Shanghai,Pune,Sea,20ft Container,2026-02-04T05:00:00Z,2026-02-23T02:35:59Z,,SKU112,392,Automotive Parts,Standard,HUB_N,HUB_S,At Destination
+SHP0202,CAR005,LANE002,Singapore,Ahmedabad,Road,Truck,2026-05-12T19:00:00Z,2026-05-18T02:11:59Z,,SKU123,1036,Industrial Machinery,Fragile,HUB_W,HUB_W,At Destination
+SHP0203,CAR012,LANE003,Rotterdam,Mumbai,Air,Air Cargo,2026-05-19T23:00:00Z,2026-06-10T03:47:59Z,,SKU134,674,Consumer Goods,Standard,HUB_W,HUB_S,In Transit
+SHP0204,CAR004,LANE004,Hamburg,Delhi NCR,Sea,20ft Container,2026-10-22T02:00:00Z,2026-11-12T09:12:00Z,,SKU145,563,Temperature-Sensitive,Temperature Controlled,HUB_W,HUB_S,Delayed
+SHP0205,CAR011,LANE005,Jebel Ali,Hyderabad,Road,Truck,2026-04-07T22:00:00Z,2026-04-19T00:23:59Z,,SKU006,241,Electronic Components,Fragile,HUB_N,HUB_S,Delayed
+SHP0206,CAR003,LANE006,Busan,Singapore,Air,Air Cargo,2025-12-01T01:00:00Z,2025-12-04T22:36:00Z,,SKU017,879,Automotive Parts,Standard,HUB_W,HUB_N,At Origin
+SHP0207,CAR010,LANE007,Colombo,Chennai,Sea,40ft Container,2026-06-30T15:00:00Z,2026-07-06T05:23:59Z,,SKU028,227,Industrial Machinery,Fragile,HUB_S,HUB_N,Delayed
+SHP0208,CAR002,LANE008,Nhava Sheva,Bengaluru,Road,Truck,2026-09-22T20:00:00Z,2026-10-10T03:12:00Z,,SKU039,170,Consumer Goods,Standard,HUB_W,HUB_S,In Transit
+SHP0209,CAR009,LANE009,Chennai,Kolkata,Air,Air Cargo,2026-04-30T00:00:00Z,2026-05-17T07:12:00Z,,SKU050,171,Temperature-Sensitive,Temperature Controlled,HUB_S,HUB_W,Delayed
+SHP0210,CAR001,LANE010,Delhi NCR,Mumbai,Sea,20ft Container,2026-02-26T12:00:00Z,2026-03-25T16:48:00Z,2026-03-26T00:48:00Z,SKU061,712,Electronic Components,Fragile,HUB_N,HUB_N,Delivered
+SHP0211,CAR008,LANE011,Shanghai,Pune,Road,Truck,2026-10-11T15:00:00Z,2026-10-31T05:24:00Z,,SKU072,357,Automotive Parts,Standard,HUB_N,HUB_N,At Origin
+SHP0212,CAR015,LANE012,Singapore,Ahmedabad,Air,Air Cargo,2026-07-11T05:00:00Z,2026-08-02T02:35:59Z,2026-08-01T20:35:59Z,SKU083,440,Industrial Machinery,Fragile,HUB_W,HUB_S,Delivered
+SHP0213,CAR007,LANE013,Rotterdam,Mumbai,Sea,40ft Container,2026-06-28T22:00:00Z,2026-07-08T05:12:00Z,,SKU094,629,Consumer Goods,Standard,HUB_W,HUB_S,At Destination
+SHP0214,CAR014,LANE014,Hamburg,Delhi NCR,Road,Truck,2026-01-19T01:00:00Z,2026-02-15T08:12:00Z,,SKU105,1025,Temperature-Sensitive,Temperature Controlled,HUB_W,HUB_N,At Destination
+SHP0215,CAR006,LANE015,Jebel Ali,Hyderabad,Air,Air Cargo,2025-12-28T11:00:00Z,2026-01-22T01:24:00Z,,SKU116,623,Electronic Components,Fragile,HUB_N,HUB_W,At Origin
+SHP0216,CAR013,LANE016,Busan,Singapore,Sea,20ft Container,2026-10-17T19:00:00Z,2026-10-23T09:23:59Z,,SKU127,443,Automotive Parts,Standard,HUB_W,HUB_W,In Transit
+SHP0217,CAR005,LANE017,Colombo,Chennai,Road,Truck,2026-10-23T09:00:00Z,2026-11-09T18:35:59Z,,SKU138,651,Industrial Machinery,Fragile,HUB_S,HUB_W,At Origin
+SHP0218,CAR012,LANE018,Nhava Sheva,Bengaluru,Air,Air Cargo,2026-07-30T15:00:00Z,2026-08-04T03:00:00Z,,SKU149,1334,Consumer Goods,Standard,HUB_N,HUB_W,Delayed
+SHP0219,CAR004,LANE019,Chennai,Kolkata,Sea,20ft Container,2026-06-17T05:00:00Z,2026-06-25T00:12:00Z,,SKU010,932,Temperature-Sensitive,Temperature Controlled,HUB_W,HUB_S,At Origin
+SHP0220,CAR011,LANE020,Delhi NCR,Mumbai,Road,Truck,2026-04-14T14:00:00Z,2026-04-18T09:11:59Z,,SKU021,570,Electronic Components,Fragile,HUB_N,HUB_W,Delayed
+SHP0221,CAR003,LANE021,Shanghai,Pune,Air,Air Cargo,2026-01-01T04:00:00Z,2026-01-28T13:35:59Z,2026-01-28T13:35:59Z,SKU032,724,Automotive Parts,Standard,HUB_N,HUB_N,Delivered
+SHP0222,CAR010,LANE022,Singapore,Ahmedabad,Sea,40ft Container,2026-06-30T18:00:00Z,2026-07-05T15:36:00Z,,SKU043,1090,Industrial Machinery,Fragile,HUB_S,HUB_W,At Destination
+SHP0223,CAR002,LANE023,Rotterdam,Mumbai,Road,Truck,2026-09-01T21:00:00Z,2026-09-10T09:00:00Z,,SKU054,995,Consumer Goods,Standard,HUB_S,HUB_W,At Destination
+SHP0224,CAR009,LANE024,Hamburg,Delhi NCR,Air,Air Cargo,2026-01-10T12:00:00Z,2026-02-06T14:24:00Z,,SKU065,1078,Temperature-Sensitive,Temperature Controlled,HUB_N,HUB_N,At Destination
+SHP0225,CAR001,LANE025,Jebel Ali,Hyderabad,Sea,20ft Container,2026-11-12T19:00:00Z,2026-12-03T04:35:59Z,2026-12-03T10:35:59Z,SKU076,362,Electronic Components,Fragile,HUB_W,HUB_S,Delivered
+SHP0226,CAR008,LANE026,Busan,Singapore,Road,Truck,2026-03-09T04:00:00Z,2026-03-22T06:24:00Z,,SKU087,1419,Automotive Parts,Standard,HUB_S,HUB_W,At Origin
+SHP0227,CAR015,LANE027,Colombo,Chennai,Air,Air Cargo,2026-03-14T20:00:00Z,2026-03-19T12:48:00Z,,SKU098,674,Industrial Machinery,Fragile,HUB_N,HUB_S,At Destination
+SHP0228,CAR007,LANE028,Nhava Sheva,Bengaluru,Sea,40ft Container,2026-01-04T02:00:00Z,2026-01-14T14:00:00Z,,SKU109,585,Consumer Goods,Standard,HUB_N,HUB_S,At Destination
+SHP0229,CAR014,LANE029,Chennai,Kolkata,Road,Truck,2026-07-23T00:00:00Z,2026-07-24T16:48:00Z,,SKU120,879,Temperature-Sensitive,Temperature Controlled,HUB_W,HUB_N,At Destination
+SHP0230,CAR006,LANE030,Delhi NCR,Mumbai,Air,Air Cargo,2026-07-01T04:00:00Z,2026-07-08T18:23:59Z,,SKU131,1213,Electronic Components,Fragile,HUB_W,HUB_N,At Destination
+SHP0231,CAR013,LANE031,Shanghai,Pune,Sea,40ft Container,2026-01-24T18:00:00Z,2026-01-28T03:36:00Z,,SKU142,861,Automotive Parts,Standard,HUB_S,HUB_N,Delayed
+SHP0232,CAR005,LANE032,Singapore,Ahmedabad,Road,Truck,2026-06-15T20:00:00Z,2026-06-23T00:48:00Z,,SKU003,988,Industrial Machinery,Fragile,HUB_W,HUB_N,At Destination
+SHP0233,CAR012,LANE033,Rotterdam,Mumbai,Air,Air Cargo,2026-02-27T08:00:00Z,2026-03-07T05:36:00Z,,SKU014,1266,Consumer Goods,Standard,HUB_N,HUB_N,In Transit
+SHP0234,CAR004,LANE034,Hamburg,Delhi NCR,Sea,20ft Container,2026-06-24T01:00:00Z,2026-06-30T13:00:00Z,,SKU025,120,Temperature-Sensitive,Temperature Controlled,HUB_N,HUB_N,Delayed
+SHP0235,CAR011,LANE035,Jebel Ali,Hyderabad,Road,Truck,2026-08-01T08:00:00Z,2026-08-14T00:47:59Z,2026-08-15T11:47:59Z,SKU036,640,Electronic Components,Fragile,HUB_S,HUB_S,Delivered
+SHP0236,CAR003,LANE036,Busan,Singapore,Air,Air Cargo,2026-04-23T15:00:00Z,2026-05-12T22:12:00Z,,SKU047,635,Automotive Parts,Standard,HUB_N,HUB_W,In Transit
+SHP0237,CAR010,LANE037,Colombo,Chennai,Sea,20ft Container,2026-07-15T10:00:00Z,2026-07-18T12:24:00Z,,SKU058,404,Industrial Machinery,Fragile,HUB_S,HUB_N,At Origin
+SHP0238,CAR002,LANE038,Nhava Sheva,Bengaluru,Road,Truck,2026-03-19T13:00:00Z,2026-03-26T03:23:59Z,,SKU069,135,Consumer Goods,Standard,HUB_N,HUB_S,At Destination
+SHP0239,CAR009,LANE039,Chennai,Kolkata,Air,Air Cargo,2026-02-20T02:00:00Z,2026-02-25T06:48:00Z,,SKU080,297,Temperature-Sensitive,Temperature Controlled,HUB_N,HUB_S,At Destination
+SHP0240,CAR001,LANE040,Delhi NCR,Mumbai,Sea,20ft Container,2026-09-18T00:00:00Z,2026-10-01T19:12:00Z,,SKU091,530,Electronic Components,Fragile,HUB_W,HUB_W,In Transit
+SHP0241,CAR008,LANE041,Shanghai,Pune,Road,Truck,2026-07-22T01:00:00Z,2026-08-13T22:35:59Z,,SKU102,774,Automotive Parts,Standard,HUB_S,HUB_S,In Transit
+SHP0242,CAR015,LANE042,Singapore,Ahmedabad,Air,Air Cargo,2026-08-16T12:00:00Z,2026-08-19T07:11:59Z,2026-08-22T04:11:59Z,SKU113,82,Industrial Machinery,Fragile,HUB_W,HUB_N,Delivered
+SHP0243,CAR007,LANE043,Rotterdam,Mumbai,Sea,40ft Container,2026-06-09T15:00:00Z,2026-07-06T19:48:00Z,,SKU124,1221,Consumer Goods,Standard,HUB_N,HUB_W,At Origin
+SHP0244,CAR014,LANE044,Hamburg,Delhi NCR,Road,Truck,2026-05-29T11:00:00Z,2026-06-10T18:12:00Z,,SKU135,1430,Temperature-Sensitive,Temperature Controlled,HUB_W,HUB_N,Delayed
+SHP0245,CAR006,LANE045,Jebel Ali,Hyderabad,Air,Air Cargo,2026-04-25T00:00:00Z,2026-05-19T09:35:59Z,2026-05-20T22:35:59Z,SKU146,1191,Electronic Components,Fragile,HUB_W,HUB_W,Delivered
+SHP0246,CAR013,LANE046,Busan,Singapore,Sea,40ft Container,2026-03-24T20:00:00Z,2026-04-05T08:00:00Z,,SKU007,1071,Automotive Parts,Standard,HUB_W,HUB_S,In Transit
+SHP0247,CAR005,LANE047,Colombo,Chennai,Road,Truck,2026-11-15T00:00:00Z,2026-11-24T02:23:59Z,,SKU018,374,Industrial Machinery,Fragile,HUB_N,HUB_N,In Transit
+SHP0248,CAR012,LANE048,Nhava Sheva,Bengaluru,Air,Air Cargo,2025-12-05T07:00:00Z,2025-12-10T21:23:59Z,,SKU029,1479,Consumer Goods,Standard,HUB_N,HUB_S,At Destination
+SHP0249,CAR004,LANE049,Chennai,Kolkata,Sea,40ft Container,2026-10-26T08:00:00Z,2026-11-22T12:48:00Z,,SKU040,536,Temperature-Sensitive,Temperature Controlled,HUB_W,HUB_S,At Origin
+SHP0250,CAR011,LANE050,Delhi NCR,Mumbai,Road,Truck,2026-07-27T09:00:00Z,2026-08-17T16:12:00Z,,SKU051,1217,Electronic Components,Fragile,HUB_W,HUB_S,At Destination
+SHP0251,CAR003,LANE001,Shanghai,Pune,Sea,40ft Container,2025-12-04T16:00:00Z,2025-12-23T13:35:59Z,,SKU062,631,Automotive Parts,Standard,HUB_N,HUB_N,Delayed
+SHP0252,CAR010,LANE002,Singapore,Ahmedabad,Road,Truck,2026-01-25T15:00:00Z,2026-01-30T22:11:59Z,,SKU073,1331,Industrial Machinery,Fragile,HUB_S,HUB_S,Delayed
+SHP0253,CAR002,LANE003,Rotterdam,Mumbai,Air,Air Cargo,2026-04-21T08:00:00Z,2026-05-12T12:47:59Z,,SKU084,327,Consumer Goods,Standard,HUB_N,HUB_W,Delayed
+SHP0254,CAR009,LANE004,Hamburg,Delhi NCR,Sea,40ft Container,2026-04-03T01:00:00Z,2026-04-24T08:12:00Z,,SKU095,1414,Temperature-Sensitive,Temperature Controlled,HUB_W,HUB_N,At Origin
+SHP0255,CAR001,LANE005,Jebel Ali,Hyderabad,Road,Truck,2025-12-14T20:00:00Z,2025-12-25T22:23:59Z,,SKU106,877,Electronic Components,Fragile,HUB_S,HUB_S,Delayed
+SHP0256,CAR008,LANE006,Busan,Singapore,Air,Air Cargo,2026-06-17T23:00:00Z,2026-06-21T20:36:00Z,,SKU117,1191,Automotive Parts,Standard,HUB_W,HUB_N,At Destination
+SHP0257,CAR015,LANE007,Colombo,Chennai,Sea,40ft Container,2026-05-25T23:00:00Z,2026-05-31T13:23:59Z,,SKU128,1395,Industrial Machinery,Fragile,HUB_S,HUB_N,At Destination
+SHP0258,CAR007,LANE008,Nhava Sheva,Bengaluru,Road,Truck,2026-08-17T09:00:00Z,2026-09-03T16:12:00Z,,SKU139,621,Consumer Goods,Standard,HUB_W,HUB_W,At Destination
+SHP0259,CAR014,LANE009,Chennai,Kolkata,Air,Air Cargo,2026-07-30T04:00:00Z,2026-08-16T11:12:00Z,,SKU150,1412,Temperature-Sensitive,Temperature Controlled,HUB_S,HUB_W,At Destination
+SHP0260,CAR006,LANE010,Delhi NCR,Mumbai,Sea,40ft Container,2026-11-01T02:00:00Z,2026-11-28T06:48:00Z,,SKU011,881,Electronic Components,Fragile,HUB_S,HUB_W,Delayed
+SHP0261,CAR013,LANE011,Shanghai,Pune,Road,Truck,2026-06-09T08:00:00Z,2026-06-28T22:24:00Z,,SKU022,261,Automotive Parts,Standard,HUB_S,HUB_S,Delayed
+SHP0262,CAR005,LANE012,Singapore,Ahmedabad,Air,Air Cargo,2025-12-28T20:00:00Z,2026-01-19T17:35:59Z,,SKU033,165,Industrial Machinery,Fragile,HUB_S,HUB_N,At Destination
+SHP0263,CAR012,LANE013,Rotterdam,Mumbai,Sea,40ft Container,2026-03-10T16:00:00Z,2026-03-19T23:12:00Z,,SKU044,866,Consumer Goods,Standard,HUB_W,HUB_N,At Origin
+SHP0264,CAR004,LANE014,Hamburg,Delhi NCR,Road,Truck,2026-02-16T04:00:00Z,2026-03-15T11:12:00Z,,SKU055,1186,Temperature-Sensitive,Temperature Controlled,HUB_S,HUB_S,Delayed
+SHP0265,CAR011,LANE015,Jebel Ali,Hyderabad,Air,Air Cargo,2026-02-12T10:00:00Z,2026-03-09T00:24:00Z,2026-03-09T11:24:00Z,SKU066,701,Electronic Components,Fragile,HUB_N,HUB_S,Delivered
+SHP0266,CAR003,LANE016,Busan,Singapore,Sea,40ft Container,2026-03-01T10:00:00Z,2026-03-07T00:23:59Z,2026-03-09T21:23:59Z,SKU077,580,Automotive Parts,Standard,HUB_W,HUB_W,Delivered
+SHP0267,CAR010,LANE017,Colombo,Chennai,Road,Truck,2026-02-25T18:00:00Z,2026-03-15T03:35:59Z,,SKU088,285,Industrial Machinery,Fragile,HUB_N,HUB_W,At Origin
+SHP0268,CAR002,LANE018,Nhava Sheva,Bengaluru,Air,Air Cargo,2026-07-11T20:00:00Z,2026-07-16T08:00:00Z,,SKU099,997,Consumer Goods,Standard,HUB_S,HUB_S,At Origin
+SHP0269,CAR009,LANE019,Chennai,Kolkata,Sea,40ft Container,2025-12-03T01:00:00Z,2025-12-10T20:12:00Z,,SKU110,48,Temperature-Sensitive,Temperature Controlled,HUB_S,HUB_N,In Transit
+SHP0270,CAR001,LANE020,Delhi NCR,Mumbai,Road,Truck,2026-08-29T06:00:00Z,2026-09-02T01:11:59Z,2026-09-01T15:11:59Z,SKU121,529,Electronic Components,Fragile,HUB_W,HUB_N,Delivered
+SHP0271,CAR008,LANE021,Shanghai,Pune,Air,Air Cargo,2026-05-26T09:00:00Z,2026-06-22T18:35:59Z,2026-06-22T22:35:59Z,SKU132,1050,Automotive Parts,Standard,HUB_N,HUB_S,Delivered
+SHP0272,CAR015,LANE022,Singapore,Ahmedabad,Sea,40ft Container,2026-05-06T05:00:00Z,2026-05-11T02:36:00Z,2026-05-10T22:36:00Z,SKU143,953,Industrial Machinery,Fragile,HUB_N,HUB_S,Delivered
+SHP0273,CAR007,LANE023,Rotterdam,Mumbai,Road,Truck,2026-08-24T19:00:00Z,2026-09-02T07:00:00Z,,SKU004,1426,Consumer Goods,Standard,HUB_W,HUB_S,Delayed
+SHP0274,CAR014,LANE024,Hamburg,Delhi NCR,Air,Air Cargo,2026-05-25T15:00:00Z,2026-06-21T17:24:00Z,,SKU015,846,Temperature-Sensitive,Temperature Controlled,HUB_W,HUB_W,In Transit
+SHP0275,CAR006,LANE025,Jebel Ali,Hyderabad,Sea,20ft Container,2026-03-27T07:00:00Z,2026-04-16T16:35:59Z,,SKU026,1227,Electronic Components,Fragile,HUB_N,HUB_N,In Transit
+SHP0276,CAR013,LANE026,Busan,Singapore,Road,Truck,2026-02-25T03:00:00Z,2026-03-10T05:24:00Z,2026-03-11T15:24:00Z,SKU037,1331,Automotive Parts,Standard,HUB_S,HUB_S,Delivered
+SHP0277,CAR005,LANE027,Colombo,Chennai,Air,Air Cargo,2026-08-31T19:00:00Z,2026-09-05T11:48:00Z,,SKU048,1375,Industrial Machinery,Fragile,HUB_W,HUB_W,At Destination
+SHP0278,CAR012,LANE028,Nhava Sheva,Bengaluru,Sea,40ft Container,2026-10-31T00:00:00Z,2026-11-10T12:00:00Z,2026-11-10T06:00:00Z,SKU059,798,Consumer Goods,Standard,HUB_W,HUB_S,Delivered
+SHP0279,CAR004,LANE029,Chennai,Kolkata,Road,Truck,2026-09-07T08:00:00Z,2026-09-09T00:48:00Z,,SKU070,1443,Temperature-Sensitive,Temperature Controlled,HUB_N,HUB_W,In Transit
+SHP0280,CAR011,LANE030,Delhi NCR,Mumbai,Air,Air Cargo,2026-10-19T00:00:00Z,2026-10-26T14:23:59Z,,SKU081,226,Electronic Components,Fragile,HUB_N,HUB_N,At Origin
+SHP0281,CAR003,LANE031,Shanghai,Pune,Sea,20ft Container,2026-08-24T08:00:00Z,2026-08-27T17:36:00Z,,SKU092,877,Automotive Parts,Standard,HUB_W,HUB_N,At Destination
+SHP0282,CAR010,LANE032,Singapore,Ahmedabad,Road,Truck,2026-08-19T23:00:00Z,2026-08-27T03:48:00Z,2026-08-29T22:48:00Z,SKU103,253,Industrial Machinery,Fragile,HUB_W,HUB_S,Delivered
+SHP0283,CAR002,LANE033,Rotterdam,Mumbai,Air,Air Cargo,2026-08-12T06:00:00Z,2026-08-20T03:36:00Z,,SKU114,1091,Consumer Goods,Standard,HUB_W,HUB_S,In Transit
+SHP0284,CAR009,LANE034,Hamburg,Delhi NCR,Sea,20ft Container,2026-06-02T22:00:00Z,2026-06-09T10:00:00Z,,SKU125,1142,Temperature-Sensitive,Temperature Controlled,HUB_S,HUB_W,Delayed
+SHP0285,CAR001,LANE035,Jebel Ali,Hyderabad,Road,Truck,2026-03-17T22:00:00Z,2026-03-30T14:47:59Z,,SKU136,25,Electronic Components,Fragile,HUB_W,HUB_W,Delayed
+SHP0286,CAR008,LANE036,Busan,Singapore,Air,Air Cargo,2026-11-09T02:00:00Z,2026-11-28T09:12:00Z,,SKU147,1031,Automotive Parts,Standard,HUB_W,HUB_N,At Destination
+SHP0287,CAR015,LANE037,Colombo,Chennai,Sea,20ft Container,2026-01-16T16:00:00Z,2026-01-19T18:24:00Z,2026-01-19T15:24:00Z,SKU008,955,Industrial Machinery,Fragile,HUB_S,HUB_S,Delivered
+SHP0288,CAR007,LANE038,Nhava Sheva,Bengaluru,Road,Truck,2026-04-15T14:00:00Z,2026-04-22T04:23:59Z,2026-04-21T22:23:59Z,SKU019,100,Consumer Goods,Standard,HUB_S,HUB_W,Delivered
+SHP0289,CAR014,LANE039,Chennai,Kolkata,Air,Air Cargo,2026-06-03T21:00:00Z,2026-06-09T01:48:00Z,,SKU030,257,Temperature-Sensitive,Temperature Controlled,HUB_W,HUB_N,At Origin
+SHP0290,CAR006,LANE040,Delhi NCR,Mumbai,Sea,40ft Container,2025-12-24T00:00:00Z,2026-01-06T19:12:00Z,,SKU041,916,Electronic Components,Fragile,HUB_N,HUB_S,In Transit
+SHP0291,CAR013,LANE041,Shanghai,Pune,Road,Truck,2026-04-17T23:00:00Z,2026-05-10T20:35:59Z,,SKU052,394,Automotive Parts,Standard,HUB_W,HUB_S,Delayed
+SHP0292,CAR005,LANE042,Singapore,Ahmedabad,Air,Air Cargo,2026-06-24T12:00:00Z,2026-06-27T07:11:59Z,,SKU063,1432,Industrial Machinery,Fragile,HUB_S,HUB_S,Delayed
+SHP0293,CAR012,LANE043,Rotterdam,Mumbai,Sea,20ft Container,2026-07-04T20:00:00Z,2026-08-01T00:48:00Z,2026-08-01T09:48:00Z,SKU074,346,Consumer Goods,Standard,HUB_W,HUB_W,Delivered
+SHP0294,CAR004,LANE044,Hamburg,Delhi NCR,Road,Truck,2026-07-02T18:00:00Z,2026-07-15T01:12:00Z,,SKU085,917,Temperature-Sensitive,Temperature Controlled,HUB_W,HUB_N,At Destination
+SHP0295,CAR011,LANE045,Jebel Ali,Hyderabad,Air,Air Cargo,2026-10-09T12:00:00Z,2026-11-02T21:35:59Z,,SKU096,1421,Electronic Components,Fragile,HUB_N,HUB_W,At Destination
+SHP0296,CAR003,LANE046,Busan,Singapore,Sea,40ft Container,2026-02-05T15:00:00Z,2026-02-17T03:00:00Z,2026-02-19T05:00:00Z,SKU107,114,Automotive Parts,Standard,HUB_W,HUB_S,Delivered
+SHP0297,CAR010,LANE047,Colombo,Chennai,Road,Truck,2026-04-13T20:00:00Z,2026-04-22T22:23:59Z,2026-04-24T02:23:59Z,SKU118,1408,Industrial Machinery,Fragile,HUB_N,HUB_N,Delivered
+SHP0298,CAR002,LANE048,Nhava Sheva,Bengaluru,Air,Air Cargo,2026-09-22T23:00:00Z,2026-09-28T13:23:59Z,,SKU129,712,Consumer Goods,Standard,HUB_N,HUB_N,In Transit
+SHP0299,CAR009,LANE049,Chennai,Kolkata,Sea,20ft Container,2026-08-25T22:00:00Z,2026-09-22T02:48:00Z,2026-09-24T21:48:00Z,SKU140,1006,Temperature-Sensitive,Temperature Controlled,HUB_S,HUB_S,Delivered
+SHP0300,CAR001,LANE050,Delhi NCR,Mumbai,Road,Truck,2026-11-05T21:00:00Z,2026-11-27T04:12:00Z,,SKU001,1163,Electronic Components,Fragile,HUB_N,HUB_W,At Origin
+SHP0301,CAR008,LANE001,Shanghai,Pune,Sea,40ft Container,2025-12-28T00:00:00Z,2026-01-15T21:35:59Z,,SKU012,1035,Automotive Parts,Standard,HUB_W,HUB_N,In Transit
+SHP0302,CAR015,LANE002,Singapore,Ahmedabad,Road,Truck,2026-01-08T15:00:00Z,2026-01-13T22:11:59Z,,SKU023,589,Industrial Machinery,Fragile,HUB_W,HUB_S,In Transit
+SHP0303,CAR007,LANE003,Rotterdam,Mumbai,Air,Air Cargo,2026-08-17T07:00:00Z,2026-09-07T11:47:59Z,,SKU034,501,Consumer Goods,Standard,HUB_W,HUB_S,At Origin
+SHP0304,CAR014,LANE004,Hamburg,Delhi NCR,Sea,40ft Container,2026-07-24T14:00:00Z,2026-08-14T21:12:00Z,,SKU045,935,Temperature-Sensitive,Temperature Controlled,HUB_S,HUB_W,At Origin
+SHP0305,CAR006,LANE005,Jebel Ali,Hyderabad,Road,Truck,2026-01-30T15:00:00Z,2026-02-10T17:23:59Z,2026-02-13T16:23:59Z,SKU056,846,Electronic Components,Fragile,HUB_S,HUB_W,Delivered
+SHP0306,CAR013,LANE006,Busan,Singapore,Air,Air Cargo,2025-12-19T17:00:00Z,2025-12-23T14:36:00Z,2025-12-26T00:36:00Z,SKU067,1257,Automotive Parts,Standard,HUB_N,HUB_W,Delivered
+SHP0307,CAR005,LANE007,Colombo,Chennai,Sea,40ft Container,2026-10-23T09:00:00Z,2026-10-28T23:23:59Z,,SKU078,718,Industrial Machinery,Fragile,HUB_S,HUB_W,At Destination
+SHP0308,CAR012,LANE008,Nhava Sheva,Bengaluru,Road,Truck,2025-12-28T07:00:00Z,2026-01-14T14:12:00Z,,SKU089,1289,Consumer Goods,Standard,HUB_N,HUB_N,Delayed
+SHP0309,CAR004,LANE009,Chennai,Kolkata,Air,Air Cargo,2026-07-31T22:00:00Z,2026-08-18T05:12:00Z,,SKU100,946,Temperature-Sensitive,Temperature Controlled,HUB_W,HUB_N,Delayed
+SHP0310,CAR011,LANE010,Delhi NCR,Mumbai,Sea,40ft Container,2026-01-19T21:00:00Z,2026-02-16T01:48:00Z,2026-02-16T17:48:00Z,SKU111,1317,Electronic Components,Fragile,HUB_S,HUB_S,Delivered
+SHP0311,CAR003,LANE011,Shanghai,Pune,Road,Truck,2026-09-07T16:00:00Z,2026-09-27T06:24:00Z,2026-09-28T17:24:00Z,SKU122,356,Automotive Parts,Standard,HUB_S,HUB_W,Delivered
+SHP0312,CAR010,LANE012,Singapore,Ahmedabad,Air,Air Cargo,2026-02-10T22:00:00Z,2026-03-04T19:35:59Z,2026-03-06T11:35:59Z,SKU133,1271,Industrial Machinery,Fragile,HUB_W,HUB_S,Delivered
+SHP0313,CAR002,LANE013,Rotterdam,Mumbai,Sea,20ft Container,2026-03-07T03:00:00Z,2026-03-16T10:12:00Z,,SKU144,1487,Consumer Goods,Standard,HUB_S,HUB_S,In Transit
+SHP0314,CAR009,LANE014,Hamburg,Delhi NCR,Road,Truck,2026-01-25T13:00:00Z,2026-02-21T20:12:00Z,,SKU005,942,Temperature-Sensitive,Temperature Controlled,HUB_S,HUB_W,At Destination
+SHP0315,CAR001,LANE015,Jebel Ali,Hyderabad,Air,Air Cargo,2026-11-03T18:00:00Z,2026-11-28T08:24:00Z,,SKU016,28,Electronic Components,Fragile,HUB_N,HUB_S,In Transit
+SHP0316,CAR008,LANE016,Busan,Singapore,Sea,20ft Container,2025-12-25T17:00:00Z,2025-12-31T07:23:59Z,,SKU027,1436,Automotive Parts,Standard,HUB_N,HUB_S,At Destination
+SHP0317,CAR015,LANE017,Colombo,Chennai,Road,Truck,2026-02-27T23:00:00Z,2026-03-17T08:35:59Z,2026-03-17T12:35:59Z,SKU038,1366,Industrial Machinery,Fragile,HUB_N,HUB_S,Delivered
+SHP0318,CAR007,LANE018,Nhava Sheva,Bengaluru,Air,Air Cargo,2026-10-07T10:00:00Z,2026-10-11T22:00:00Z,,SKU049,1267,Consumer Goods,Standard,HUB_N,HUB_S,At Origin
+SHP0319,CAR014,LANE019,Chennai,Kolkata,Sea,40ft Container,2026-04-07T08:00:00Z,2026-04-15T03:12:00Z,,SKU060,293,Temperature-Sensitive,Temperature Controlled,HUB_W,HUB_S,Delayed
+SHP0320,CAR006,LANE020,Delhi NCR,Mumbai,Road,Truck,2026-06-30T19:00:00Z,2026-07-04T14:11:59Z,,SKU071,1141,Electronic Components,Fragile,HUB_S,HUB_N,Delayed
+SHP0321,CAR013,LANE021,Shanghai,Pune,Air,Air Cargo,2026-09-10T20:00:00Z,2026-10-08T05:35:59Z,,SKU082,1298,Automotive Parts,Standard,HUB_N,HUB_W,In Transit
+SHP0322,CAR005,LANE022,Singapore,Ahmedabad,Sea,20ft Container,2026-04-28T21:00:00Z,2026-05-03T18:36:00Z,,SKU093,1051,Industrial Machinery,Fragile,HUB_N,HUB_N,In Transit
+SHP0323,CAR012,LANE023,Rotterdam,Mumbai,Road,Truck,2026-10-23T10:00:00Z,2026-10-31T22:00:00Z,,SKU104,1003,Consumer Goods,Standard,HUB_N,HUB_N,Delayed
+SHP0324,CAR004,LANE024,Hamburg,Delhi NCR,Air,Air Cargo,2026-09-19T21:00:00Z,2026-10-16T23:24:00Z,,SKU115,885,Temperature-Sensitive,Temperature Controlled,HUB_W,HUB_S,At Destination
+SHP0325,CAR011,LANE025,Jebel Ali,Hyderabad,Sea,20ft Container,2026-08-25T03:00:00Z,2026-09-14T12:35:59Z,,SKU126,1392,Electronic Components,Fragile,HUB_W,HUB_W,At Origin
+SHP0326,CAR003,LANE026,Busan,Singapore,Road,Truck,2026-03-13T08:00:00Z,2026-03-26T10:24:00Z,,SKU137,533,Automotive Parts,Standard,HUB_W,HUB_N,Delayed
+SHP0327,CAR010,LANE027,Colombo,Chennai,Air,Air Cargo,2026-01-01T22:00:00Z,2026-01-06T14:48:00Z,,SKU148,86,Industrial Machinery,Fragile,HUB_S,HUB_N,In Transit
+SHP0328,CAR002,LANE028,Nhava Sheva,Bengaluru,Sea,40ft Container,2026-07-20T03:00:00Z,2026-07-30T15:00:00Z,,SKU009,506,Consumer Goods,Standard,HUB_N,HUB_W,At Destination
+SHP0329,CAR009,LANE029,Chennai,Kolkata,Road,Truck,2026-04-27T22:00:00Z,2026-04-29T14:48:00Z,,SKU020,873,Temperature-Sensitive,Temperature Controlled,HUB_N,HUB_S,At Origin
+SHP0330,CAR001,LANE030,Delhi NCR,Mumbai,Air,Air Cargo,2026-05-10T17:00:00Z,2026-05-18T07:23:59Z,2026-05-18T01:23:59Z,SKU031,534,Electronic Components,Fragile,HUB_W,HUB_N,Delivered
+SHP0331,CAR008,LANE031,Shanghai,Pune,Sea,20ft Container,2026-10-14T14:00:00Z,2026-10-17T23:36:00Z,,SKU042,416,Automotive Parts,Standard,HUB_S,HUB_N,Delayed
+SHP0332,CAR015,LANE032,Singapore,Ahmedabad,Road,Truck,2026-07-18T05:00:00Z,2026-07-25T09:48:00Z,,SKU053,1072,Industrial Machinery,Fragile,HUB_W,HUB_W,In Transit
+SHP0333,CAR007,LANE033,Rotterdam,Mumbai,Air,Air Cargo,2026-06-12T01:00:00Z,2026-06-19T22:36:00Z,,SKU064,561,Consumer Goods,Standard,HUB_W,HUB_N,Delayed
+SHP0334,CAR014,LANE034,Hamburg,Delhi NCR,Sea,40ft Container,2026-02-21T18:00:00Z,2026-02-28T06:00:00Z,2026-03-01T02:00:00Z,SKU075,1473,Temperature-Sensitive,Temperature Controlled,HUB_W,HUB_S,Delivered
+SHP0335,CAR006,LANE035,Jebel Ali,Hyderabad,Road,Truck,2025-12-21T04:00:00Z,2026-01-02T20:47:59Z,,SKU086,1300,Electronic Components,Fragile,HUB_N,HUB_W,At Destination
+SHP0336,CAR013,LANE036,Busan,Singapore,Air,Air Cargo,2026-11-04T09:00:00Z,2026-11-23T16:12:00Z,,SKU097,753,Automotive Parts,Standard,HUB_W,HUB_N,At Destination
+SHP0337,CAR005,LANE037,Colombo,Chennai,Sea,20ft Container,2026-05-12T16:00:00Z,2026-05-15T18:24:00Z,,SKU108,1054,Industrial Machinery,Fragile,HUB_W,HUB_N,In Transit
+SHP0338,CAR012,LANE038,Nhava Sheva,Bengaluru,Road,Truck,2026-07-01T17:00:00Z,2026-07-08T07:23:59Z,,SKU119,735,Consumer Goods,Standard,HUB_W,HUB_W,At Origin
+SHP0339,CAR004,LANE039,Chennai,Kolkata,Air,Air Cargo,2026-03-20T21:00:00Z,2026-03-26T01:48:00Z,,SKU130,621,Temperature-Sensitive,Temperature Controlled,HUB_W,HUB_S,Delayed
+SHP0340,CAR011,LANE040,Delhi NCR,Mumbai,Sea,20ft Container,2026-10-13T16:00:00Z,2026-10-27T11:12:00Z,,SKU141,254,Electronic Components,Fragile,HUB_N,HUB_N,At Destination
+SHP0341,CAR003,LANE041,Shanghai,Pune,Road,Truck,2026-05-27T14:00:00Z,2026-06-19T11:35:59Z,,SKU002,519,Automotive Parts,Standard,HUB_W,HUB_N,At Destination
+SHP0342,CAR010,LANE042,Singapore,Ahmedabad,Air,Air Cargo,2026-11-15T10:00:00Z,2026-11-18T05:11:59Z,2026-11-19T17:11:59Z,SKU013,545,Industrial Machinery,Fragile,HUB_N,HUB_S,Delivered
+SHP0343,CAR002,LANE043,Rotterdam,Mumbai,Sea,40ft Container,2026-04-24T00:00:00Z,2026-05-21T04:48:00Z,,SKU024,1016,Consumer Goods,Standard,HUB_W,HUB_N,Delayed
+SHP0344,CAR009,LANE044,Hamburg,Delhi NCR,Road,Truck,2026-05-01T20:00:00Z,2026-05-14T03:12:00Z,,SKU035,188,Temperature-Sensitive,Temperature Controlled,HUB_W,HUB_N,Delayed
+SHP0345,CAR001,LANE045,Jebel Ali,Hyderabad,Air,Air Cargo,2026-02-24T17:00:00Z,2026-03-21T02:35:59Z,2026-03-23T10:35:59Z,SKU046,154,Electronic Components,Fragile,HUB_W,HUB_N,Delivered
+SHP0346,CAR008,LANE046,Busan,Singapore,Sea,20ft Container,2026-11-09T20:00:00Z,2026-11-21T08:00:00Z,,SKU057,1121,Automotive Parts,Standard,HUB_N,HUB_W,At Origin
+SHP0347,CAR015,LANE047,Colombo,Chennai,Road,Truck,2026-07-11T20:00:00Z,2026-07-20T22:23:59Z,,SKU068,960,Industrial Machinery,Fragile,HUB_N,HUB_W,In Transit
+SHP0348,CAR007,LANE048,Nhava Sheva,Bengaluru,Air,Air Cargo,2026-05-19T01:00:00Z,2026-05-24T15:23:59Z,2026-05-24T14:23:59Z,SKU079,384,Consumer Goods,Standard,HUB_S,HUB_W,Delivered
+SHP0349,CAR014,LANE049,Chennai,Kolkata,Sea,40ft Container,2026-09-12T02:00:00Z,2026-10-09T06:48:00Z,,SKU090,814,Temperature-Sensitive,Temperature Controlled,HUB_S,HUB_S,In Transit
+SHP0350,CAR006,LANE050,Delhi NCR,Mumbai,Road,Truck,2026-10-19T12:00:00Z,2026-11-09T19:12:00Z,,SKU101,817,Electronic Components,Fragile,HUB_N,HUB_W,Delayed
+SHP0351,CAR013,LANE001,Shanghai,Pune,Sea,20ft Container,2026-01-30T17:00:00Z,2026-02-18T14:35:59Z,,SKU112,1455,Automotive Parts,Standard,HUB_W,HUB_W,At Destination
+SHP0352,CAR005,LANE002,Singapore,Ahmedabad,Road,Truck,2026-06-02T16:00:00Z,2026-06-07T23:11:59Z,,SKU123,637,Industrial Machinery,Fragile,HUB_N,HUB_N,Delayed
+SHP0353,CAR012,LANE003,Rotterdam,Mumbai,Air,Air Cargo,2026-01-14T09:00:00Z,2026-02-04T13:47:59Z,,SKU134,1373,Consumer Goods,Standard,HUB_W,HUB_S,At Origin
+SHP0354,CAR004,LANE004,Hamburg,Delhi NCR,Sea,40ft Container,2026-07-31T05:00:00Z,2026-08-21T12:12:00Z,,SKU145,1137,Temperature-Sensitive,Temperature Controlled,HUB_S,HUB_W,In Transit
+SHP0355,CAR011,LANE005,Jebel Ali,Hyderabad,Road,Truck,2026-10-21T04:00:00Z,2026-11-01T06:23:59Z,,SKU006,1153,Electronic Components,Fragile,HUB_N,HUB_W,Delayed
+SHP0356,CAR003,LANE006,Busan,Singapore,Air,Air Cargo,2026-02-11T03:00:00Z,2026-02-15T00:36:00Z,2026-02-14T17:36:00Z,SKU017,1241,Automotive Parts,Standard,HUB_S,HUB_N,Delivered
+SHP0357,CAR010,LANE007,Colombo,Chennai,Sea,40ft Container,2026-09-02T17:00:00Z,2026-09-08T07:23:59Z,,SKU028,453,Industrial Machinery,Fragile,HUB_S,HUB_W,Delayed
+SHP0358,CAR002,LANE008,Nhava Sheva,Bengaluru,Road,Truck,2026-10-27T16:00:00Z,2026-11-13T23:12:00Z,,SKU039,472,Consumer Goods,Standard,HUB_N,HUB_W,In Transit
+SHP0359,CAR009,LANE009,Chennai,Kolkata,Air,Air Cargo,2026-04-09T06:00:00Z,2026-04-26T13:12:00Z,,SKU050,1181,Temperature-Sensitive,Temperature Controlled,HUB_W,HUB_N,In Transit
+SHP0360,CAR001,LANE010,Delhi NCR,Mumbai,Sea,40ft Container,2026-09-08T14:00:00Z,2026-10-05T18:48:00Z,,SKU061,1395,Electronic Components,Fragile,HUB_W,HUB_W,At Destination
+SHP0361,CAR008,LANE011,Shanghai,Pune,Road,Truck,2026-04-08T03:00:00Z,2026-04-27T17:24:00Z,,SKU072,697,Automotive Parts,Standard,HUB_S,HUB_S,At Destination
+SHP0362,CAR015,LANE012,Singapore,Ahmedabad,Air,Air Cargo,2026-02-04T21:00:00Z,2026-02-26T18:35:59Z,,SKU083,603,Industrial Machinery,Fragile,HUB_N,HUB_W,In Transit
+SHP0363,CAR007,LANE013,Rotterdam,Mumbai,Sea,40ft Container,2026-01-05T06:00:00Z,2026-01-14T13:12:00Z,,SKU094,1282,Consumer Goods,Standard,HUB_N,HUB_S,At Origin
+SHP0364,CAR014,LANE014,Hamburg,Delhi NCR,Road,Truck,2026-05-06T22:00:00Z,2026-06-03T05:12:00Z,,SKU105,1180,Temperature-Sensitive,Temperature Controlled,HUB_S,HUB_N,In Transit
+SHP0365,CAR006,LANE015,Jebel Ali,Hyderabad,Air,Air Cargo,2026-05-11T13:00:00Z,2026-06-05T03:24:00Z,2026-06-05T12:24:00Z,SKU116,524,Electronic Components,Fragile,HUB_W,HUB_S,Delivered
+SHP0366,CAR013,LANE016,Busan,Singapore,Sea,40ft Container,2026-10-25T13:00:00Z,2026-10-31T03:23:59Z,,SKU127,1002,Automotive Parts,Standard,HUB_S,HUB_W,Delayed
+SHP0367,CAR005,LANE017,Colombo,Chennai,Road,Truck,2026-07-17T11:00:00Z,2026-08-03T20:35:59Z,,SKU138,242,Industrial Machinery,Fragile,HUB_W,HUB_N,At Origin
+SHP0368,CAR012,LANE018,Nhava Sheva,Bengaluru,Air,Air Cargo,2026-10-27T19:00:00Z,2026-11-01T07:00:00Z,,SKU149,1123,Consumer Goods,Standard,HUB_W,HUB_W,Delayed
+SHP0369,CAR004,LANE019,Chennai,Kolkata,Sea,20ft Container,2026-04-14T23:00:00Z,2026-04-22T18:12:00Z,2026-04-25T14:12:00Z,SKU010,58,Temperature-Sensitive,Temperature Controlled,HUB_N,HUB_N,Delivered
+SHP0370,CAR011,LANE020,Delhi NCR,Mumbai,Road,Truck,2026-10-20T00:00:00Z,2026-10-23T19:11:59Z,,SKU021,1228,Electronic Components,Fragile,HUB_W,HUB_S,At Destination
+SHP0371,CAR003,LANE021,Shanghai,Pune,Air,Air Cargo,2025-12-19T17:00:00Z,2026-01-16T02:35:59Z,,SKU032,986,Automotive Parts,Standard,HUB_N,HUB_N,At Destination
+SHP0372,CAR010,LANE022,Singapore,Ahmedabad,Sea,40ft Container,2026-02-15T11:00:00Z,2026-02-20T08:36:00Z,,SKU043,294,Industrial Machinery,Fragile,HUB_S,HUB_N,In Transit
+SHP0373,CAR002,LANE023,Rotterdam,Mumbai,Road,Truck,2026-08-14T16:00:00Z,2026-08-23T04:00:00Z,,SKU054,1048,Consumer Goods,Standard,HUB_W,HUB_S,At Origin
+SHP0374,CAR009,LANE024,Hamburg,Delhi NCR,Air,Air Cargo,2026-11-05T07:00:00Z,2026-12-02T09:24:00Z,,SKU065,307,Temperature-Sensitive,Temperature Controlled,HUB_S,HUB_N,In Transit
+SHP0375,CAR001,LANE025,Jebel Ali,Hyderabad,Sea,20ft Container,2026-02-20T05:00:00Z,2026-03-12T14:35:59Z,,SKU076,1010,Electronic Components,Fragile,HUB_S,HUB_N,At Destination
+SHP0376,CAR008,LANE026,Busan,Singapore,Road,Truck,2025-12-21T07:00:00Z,2026-01-03T09:24:00Z,,SKU087,561,Automotive Parts,Standard,HUB_S,HUB_W,In Transit
+SHP0377,CAR015,LANE027,Colombo,Chennai,Air,Air Cargo,2026-03-30T01:00:00Z,2026-04-03T17:48:00Z,,SKU098,814,Industrial Machinery,Fragile,HUB_S,HUB_S,At Destination
+SHP0378,CAR007,LANE028,Nhava Sheva,Bengaluru,Sea,40ft Container,2026-07-21T01:00:00Z,2026-07-31T13:00:00Z,,SKU109,559,Consumer Goods,Standard,HUB_N,HUB_W,Delayed
+SHP0379,CAR014,LANE029,Chennai,Kolkata,Road,Truck,2026-09-05T18:00:00Z,2026-09-07T10:48:00Z,,SKU120,795,Temperature-Sensitive,Temperature Controlled,HUB_S,HUB_N,At Origin
+SHP0380,CAR006,LANE030,Delhi NCR,Mumbai,Air,Air Cargo,2026-09-27T20:00:00Z,2026-10-05T10:23:59Z,,SKU131,790,Electronic Components,Fragile,HUB_W,HUB_S,At Destination
+SHP0381,CAR013,LANE031,Shanghai,Pune,Sea,40ft Container,2026-08-22T12:00:00Z,2026-08-25T21:36:00Z,,SKU142,1257,Automotive Parts,Standard,HUB_W,HUB_S,Delayed
+SHP0382,CAR005,LANE032,Singapore,Ahmedabad,Road,Truck,2026-08-14T04:00:00Z,2026-08-21T08:48:00Z,,SKU003,177,Industrial Machinery,Fragile,HUB_N,HUB_W,In Transit
+SHP0383,CAR012,LANE033,Rotterdam,Mumbai,Air,Air Cargo,2026-10-26T08:00:00Z,2026-11-03T05:36:00Z,,SKU014,342,Consumer Goods,Standard,HUB_S,HUB_W,In Transit
+SHP0384,CAR004,LANE034,Hamburg,Delhi NCR,Sea,40ft Container,2026-10-05T22:00:00Z,2026-10-12T10:00:00Z,,SKU025,1495,Temperature-Sensitive,Temperature Controlled,HUB_W,HUB_S,In Transit
+SHP0385,CAR011,LANE035,Jebel Ali,Hyderabad,Road,Truck,2026-08-04T21:00:00Z,2026-08-17T13:47:59Z,,SKU036,1229,Electronic Components,Fragile,HUB_W,HUB_W,At Origin
+SHP0386,CAR003,LANE036,Busan,Singapore,Air,Air Cargo,2026-10-28T13:00:00Z,2026-11-16T20:12:00Z,,SKU047,281,Automotive Parts,Standard,HUB_N,HUB_W,In Transit
+SHP0387,CAR010,LANE037,Colombo,Chennai,Sea,20ft Container,2026-09-30T05:00:00Z,2026-10-03T07:24:00Z,,SKU058,134,Industrial Machinery,Fragile,HUB_W,HUB_W,At Destination
+SHP0388,CAR002,LANE038,Nhava Sheva,Bengaluru,Road,Truck,2026-04-12T05:00:00Z,2026-04-18T19:23:59Z,,SKU069,1174,Consumer Goods,Standard,HUB_N,HUB_N,At Origin
+SHP0389,CAR009,LANE039,Chennai,Kolkata,Air,Air Cargo,2025-12-10T23:00:00Z,2025-12-16T03:48:00Z,,SKU080,463,Temperature-Sensitive,Temperature Controlled,HUB_S,HUB_W,Delayed
+SHP0390,CAR001,LANE040,Delhi NCR,Mumbai,Sea,40ft Container,2026-10-07T15:00:00Z,2026-10-21T10:12:00Z,,SKU091,1250,Electronic Components,Fragile,HUB_W,HUB_W,In Transit
+SHP0391,CAR008,LANE041,Shanghai,Pune,Road,Truck,2026-09-25T05:00:00Z,2026-10-18T02:35:59Z,,SKU102,363,Automotive Parts,Standard,HUB_N,HUB_S,At Destination
+SHP0392,CAR015,LANE042,Singapore,Ahmedabad,Air,Air Cargo,2026-05-25T14:00:00Z,2026-05-28T09:11:59Z,,SKU113,490,Industrial Machinery,Fragile,HUB_S,HUB_W,At Destination
+SHP0393,CAR007,LANE043,Rotterdam,Mumbai,Sea,40ft Container,2026-06-16T04:00:00Z,2026-07-13T08:48:00Z,2026-07-13T09:48:00Z,SKU124,326,Consumer Goods,Standard,HUB_N,HUB_W,Delivered
+SHP0394,CAR014,LANE044,Hamburg,Delhi NCR,Road,Truck,2026-01-19T05:00:00Z,2026-01-31T12:12:00Z,,SKU135,99,Temperature-Sensitive,Temperature Controlled,HUB_N,HUB_N,At Destination
+SHP0395,CAR006,LANE045,Jebel Ali,Hyderabad,Air,Air Cargo,2026-08-15T03:00:00Z,2026-09-08T12:35:59Z,,SKU146,286,Electronic Components,Fragile,HUB_N,HUB_N,At Origin
+SHP0396,CAR013,LANE046,Busan,Singapore,Sea,40ft Container,2026-09-03T00:00:00Z,2026-09-14T12:00:00Z,,SKU007,778,Automotive Parts,Standard,HUB_W,HUB_N,At Origin
+SHP0397,CAR005,LANE047,Colombo,Chennai,Road,Truck,2026-08-29T13:00:00Z,2026-09-07T15:23:59Z,,SKU018,737,Industrial Machinery,Fragile,HUB_N,HUB_S,At Origin
+SHP0398,CAR012,LANE048,Nhava Sheva,Bengaluru,Air,Air Cargo,2026-09-21T03:00:00Z,2026-09-26T17:23:59Z,,SKU029,997,Consumer Goods,Standard,HUB_W,HUB_S,In Transit
+SHP0399,CAR004,LANE049,Chennai,Kolkata,Sea,40ft Container,2026-01-12T09:00:00Z,2026-02-08T13:48:00Z,,SKU040,407,Temperature-Sensitive,Temperature Controlled,HUB_W,HUB_S,At Destination
+SHP0400,CAR011,LANE050,Delhi NCR,Mumbai,Road,Truck,2025-12-04T18:00:00Z,2025-12-26T01:12:00Z,2025-12-28T07:12:00Z,SKU051,34,Electronic Components,Fragile,HUB_S,HUB_N,Delivered
+SHP0401,CAR003,LANE001,Shanghai,Pune,Sea,20ft Container,2026-11-01T06:00:00Z,2026-11-20T03:35:59Z,,SKU062,336,Automotive Parts,Standard,HUB_S,HUB_S,At Origin
+SHP0402,CAR010,LANE002,Singapore,Ahmedabad,Road,Truck,2026-10-30T18:00:00Z,2026-11-05T01:11:59Z,,SKU073,887,Industrial Machinery,Fragile,HUB_N,HUB_N,Delayed
+SHP0403,CAR002,LANE003,Rotterdam,Mumbai,Air,Air Cargo,2026-06-06T19:00:00Z,2026-06-27T23:47:59Z,,SKU084,866,Consumer Goods,Standard,HUB_N,HUB_W,At Origin
+SHP0404,CAR009,LANE004,Hamburg,Delhi NCR,Sea,40ft Container,2026-09-12T15:00:00Z,2026-10-03T22:12:00Z,,SKU095,539,Temperature-Sensitive,Temperature Controlled,HUB_S,HUB_N,Delayed
+SHP0405,CAR001,LANE005,Jebel Ali,Hyderabad,Road,Truck,2026-09-22T11:00:00Z,2026-10-03T13:23:59Z,,SKU106,263,Electronic Components,Fragile,HUB_N,HUB_N,In Transit
+SHP0406,CAR008,LANE006,Busan,Singapore,Air,Air Cargo,2026-03-28T14:00:00Z,2026-04-01T11:36:00Z,2026-04-01T19:36:00Z,SKU117,1061,Automotive Parts,Standard,HUB_S,HUB_W,Delivered
+SHP0407,CAR015,LANE007,Colombo,Chennai,Sea,40ft Container,2026-05-23T17:00:00Z,2026-05-29T07:23:59Z,2026-06-01T01:23:59Z,SKU128,1322,Industrial Machinery,Fragile,HUB_W,HUB_W,Delivered
+SHP0408,CAR007,LANE008,Nhava Sheva,Bengaluru,Road,Truck,2026-01-16T04:00:00Z,2026-02-02T11:12:00Z,,SKU139,200,Consumer Goods,Standard,HUB_W,HUB_S,At Destination
+SHP0409,CAR014,LANE009,Chennai,Kolkata,Air,Air Cargo,2026-04-14T07:00:00Z,2026-05-01T14:12:00Z,2026-05-03T01:12:00Z,SKU150,97,Temperature-Sensitive,Temperature Controlled,HUB_N,HUB_N,Delivered
+SHP0410,CAR006,LANE010,Delhi NCR,Mumbai,Sea,20ft Container,2026-06-15T12:00:00Z,2026-07-12T16:48:00Z,,SKU011,378,Electronic Components,Fragile,HUB_N,HUB_S,At Destination
+SHP0411,CAR013,LANE011,Shanghai,Pune,Road,Truck,2026-08-11T14:00:00Z,2026-08-31T04:24:00Z,,SKU022,1081,Automotive Parts,Standard,HUB_S,HUB_N,In Transit
+SHP0412,CAR005,LANE012,Singapore,Ahmedabad,Air,Air Cargo,2026-03-10T01:00:00Z,2026-03-31T22:35:59Z,,SKU033,1450,Industrial Machinery,Fragile,HUB_W,HUB_N,At Destination
+SHP0413,CAR012,LANE013,Rotterdam,Mumbai,Sea,20ft Container,2026-10-11T05:00:00Z,2026-10-20T12:12:00Z,,SKU044,342,Consumer Goods,Standard,HUB_W,HUB_W,Delayed
+SHP0414,CAR004,LANE014,Hamburg,Delhi NCR,Road,Truck,2026-04-21T12:00:00Z,2026-05-18T19:12:00Z,,SKU055,1220,Temperature-Sensitive,Temperature Controlled,HUB_W,HUB_S,At Origin
+SHP0415,CAR011,LANE015,Jebel Ali,Hyderabad,Air,Air Cargo,2026-08-23T00:00:00Z,2026-09-16T14:24:00Z,2026-09-16T10:24:00Z,SKU066,602,Electronic Components,Fragile,HUB_N,HUB_N,Delivered
+SHP0416,CAR003,LANE016,Busan,Singapore,Sea,20ft Container,2026-09-13T18:00:00Z,2026-09-19T08:23:59Z,,SKU077,1261,Automotive Parts,Standard,HUB_W,HUB_S,Delayed
+SHP0417,CAR010,LANE017,Colombo,Chennai,Road,Truck,2026-07-21T12:00:00Z,2026-08-07T21:35:59Z,2026-08-10T10:35:59Z,SKU088,378,Industrial Machinery,Fragile,HUB_S,HUB_S,Delivered
+SHP0418,CAR002,LANE018,Nhava Sheva,Bengaluru,Air,Air Cargo,2026-08-17T03:00:00Z,2026-08-21T15:00:00Z,2026-08-24T02:00:00Z,SKU099,622,Consumer Goods,Standard,HUB_S,HUB_N,Delivered
+SHP0419,CAR009,LANE019,Chennai,Kolkata,Sea,40ft Container,2026-01-29T16:00:00Z,2026-02-06T11:12:00Z,,SKU110,1441,Temperature-Sensitive,Temperature Controlled,HUB_S,HUB_N,At Destination
+SHP0420,CAR001,LANE020,Delhi NCR,Mumbai,Road,Truck,2026-06-12T18:00:00Z,2026-06-16T13:11:59Z,,SKU121,959,Electronic Components,Fragile,HUB_N,HUB_S,In Transit
+SHP0421,CAR008,LANE021,Shanghai,Pune,Air,Air Cargo,2026-07-24T18:00:00Z,2026-08-21T03:35:59Z,,SKU132,548,Automotive Parts,Standard,HUB_W,HUB_W,At Origin
+SHP0422,CAR015,LANE022,Singapore,Ahmedabad,Sea,40ft Container,2026-06-14T20:00:00Z,2026-06-19T17:36:00Z,,SKU143,743,Industrial Machinery,Fragile,HUB_N,HUB_S,In Transit
+SHP0423,CAR007,LANE023,Rotterdam,Mumbai,Road,Truck,2026-09-01T00:00:00Z,2026-09-09T12:00:00Z,,SKU004,210,Consumer Goods,Standard,HUB_S,HUB_S,In Transit
+SHP0424,CAR014,LANE024,Hamburg,Delhi NCR,Air,Air Cargo,2026-11-10T23:00:00Z,2026-12-08T01:24:00Z,2026-12-09T08:24:00Z,SKU015,385,Temperature-Sensitive,Temperature Controlled,HUB_S,HUB_N,Delivered
+SHP0425,CAR006,LANE025,Jebel Ali,Hyderabad,Sea,20ft Container,2026-05-10T11:00:00Z,2026-05-30T20:35:59Z,,SKU026,1419,Electronic Components,Fragile,HUB_W,HUB_S,At Destination
+SHP0426,CAR013,LANE026,Busan,Singapore,Road,Truck,2026-08-13T23:00:00Z,2026-08-27T01:24:00Z,,SKU037,515,Automotive Parts,Standard,HUB_S,HUB_N,In Transit
+SHP0427,CAR005,LANE027,Colombo,Chennai,Air,Air Cargo,2026-03-16T07:00:00Z,2026-03-20T23:48:00Z,,SKU048,749,Industrial Machinery,Fragile,HUB_W,HUB_N,In Transit
+SHP0428,CAR012,LANE028,Nhava Sheva,Bengaluru,Sea,20ft Container,2026-01-24T03:00:00Z,2026-02-03T15:00:00Z,,SKU059,1128,Consumer Goods,Standard,HUB_W,HUB_N,At Origin
+SHP0429,CAR004,LANE029,Chennai,Kolkata,Road,Truck,2026-08-04T11:00:00Z,2026-08-06T03:48:00Z,,SKU070,1196,Temperature-Sensitive,Temperature Controlled,HUB_S,HUB_S,Delayed
+SHP0430,CAR011,LANE030,Delhi NCR,Mumbai,Air,Air Cargo,2026-08-09T05:00:00Z,2026-08-16T19:23:59Z,,SKU081,474,Electronic Components,Fragile,HUB_N,HUB_S,Delayed
+SHP0431,CAR003,LANE031,Shanghai,Pune,Sea,20ft Container,2026-02-04T01:00:00Z,2026-02-07T10:36:00Z,,SKU092,1049,Automotive Parts,Standard,HUB_S,HUB_S,At Origin
+SHP0432,CAR010,LANE032,Singapore,Ahmedabad,Road,Truck,2026-06-20T21:00:00Z,2026-06-28T01:48:00Z,,SKU103,1450,Industrial Machinery,Fragile,HUB_N,HUB_W,At Origin
+SHP0433,CAR002,LANE033,Rotterdam,Mumbai,Air,Air Cargo,2026-07-24T10:00:00Z,2026-08-01T07:36:00Z,2026-07-31T20:36:00Z,SKU114,451,Consumer Goods,Standard,HUB_S,HUB_N,Delivered
+SHP0434,CAR009,LANE034,Hamburg,Delhi NCR,Sea,40ft Container,2026-09-24T03:00:00Z,2026-09-30T15:00:00Z,,SKU125,403,Temperature-Sensitive,Temperature Controlled,HUB_N,HUB_N,Delayed
+SHP0435,CAR001,LANE035,Jebel Ali,Hyderabad,Road,Truck,2026-04-14T07:00:00Z,2026-04-26T23:47:59Z,,SKU136,722,Electronic Components,Fragile,HUB_S,HUB_N,At Origin
+SHP0436,CAR008,LANE036,Busan,Singapore,Air,Air Cargo,2026-03-05T15:00:00Z,2026-03-24T22:12:00Z,,SKU147,1455,Automotive Parts,Standard,HUB_S,HUB_S,In Transit
+SHP0437,CAR015,LANE037,Colombo,Chennai,Sea,20ft Container,2026-06-05T12:00:00Z,2026-06-08T14:24:00Z,,SKU008,1199,Industrial Machinery,Fragile,HUB_N,HUB_W,At Origin
+SHP0438,CAR007,LANE038,Nhava Sheva,Bengaluru,Road,Truck,2026-03-28T03:00:00Z,2026-04-03T17:23:59Z,,SKU019,905,Consumer Goods,Standard,HUB_S,HUB_N,In Transit
+SHP0439,CAR014,LANE039,Chennai,Kolkata,Air,Air Cargo,2026-03-11T04:00:00Z,2026-03-16T08:48:00Z,,SKU030,381,Temperature-Sensitive,Temperature Controlled,HUB_S,HUB_W,At Origin
+SHP0440,CAR006,LANE040,Delhi NCR,Mumbai,Sea,40ft Container,2026-08-13T04:00:00Z,2026-08-26T23:12:00Z,,SKU041,1016,Electronic Components,Fragile,HUB_S,HUB_N,At Destination
+SHP0441,CAR013,LANE041,Shanghai,Pune,Road,Truck,2026-04-08T17:00:00Z,2026-05-01T14:35:59Z,2026-05-04T02:35:59Z,SKU052,222,Automotive Parts,Standard,HUB_N,HUB_S,Delivered
+SHP0442,CAR005,LANE042,Singapore,Ahmedabad,Air,Air Cargo,2026-02-22T01:00:00Z,2026-02-24T20:11:59Z,,SKU063,1309,Industrial Machinery,Fragile,HUB_W,HUB_S,Delayed
+SHP0443,CAR012,LANE043,Rotterdam,Mumbai,Sea,40ft Container,2026-07-19T23:00:00Z,2026-08-16T03:48:00Z,,SKU074,1167,Consumer Goods,Standard,HUB_N,HUB_S,Delayed
+SHP0444,CAR004,LANE044,Hamburg,Delhi NCR,Road,Truck,2026-04-11T11:00:00Z,2026-04-23T18:12:00Z,,SKU085,739,Temperature-Sensitive,Temperature Controlled,HUB_N,HUB_W,At Origin
+SHP0445,CAR011,LANE045,Jebel Ali,Hyderabad,Air,Air Cargo,2026-10-07T06:00:00Z,2026-10-31T15:35:59Z,,SKU096,1349,Electronic Components,Fragile,HUB_N,HUB_N,At Destination
+SHP0446,CAR003,LANE046,Busan,Singapore,Sea,40ft Container,2026-02-28T09:00:00Z,2026-03-11T21:00:00Z,,SKU107,935,Automotive Parts,Standard,HUB_W,HUB_N,Delayed
+SHP0447,CAR010,LANE047,Colombo,Chennai,Road,Truck,2026-06-14T19:00:00Z,2026-06-23T21:23:59Z,,SKU118,316,Industrial Machinery,Fragile,HUB_W,HUB_N,At Origin
+SHP0448,CAR002,LANE048,Nhava Sheva,Bengaluru,Air,Air Cargo,2026-10-24T10:00:00Z,2026-10-30T00:23:59Z,,SKU129,848,Consumer Goods,Standard,HUB_W,HUB_N,At Destination
+SHP0449,CAR009,LANE049,Chennai,Kolkata,Sea,40ft Container,2026-01-10T05:00:00Z,2026-02-06T09:48:00Z,,SKU140,1357,Temperature-Sensitive,Temperature Controlled,HUB_S,HUB_S,In Transit
+SHP0450,CAR001,LANE050,Delhi NCR,Mumbai,Road,Truck,2026-04-16T19:00:00Z,2026-05-08T02:12:00Z,,SKU001,931,Electronic Components,Fragile,HUB_S,HUB_S,At Origin
+SHP0451,CAR008,LANE001,Shanghai,Pune,Sea,20ft Container,2026-09-27T16:00:00Z,2026-10-16T13:35:59Z,,SKU012,67,Automotive Parts,Standard,HUB_W,HUB_W,At Origin
+SHP0452,CAR015,LANE002,Singapore,Ahmedabad,Road,Truck,2026-03-31T21:00:00Z,2026-04-06T04:11:59Z,2026-04-07T00:11:59Z,SKU023,361,Industrial Machinery,Fragile,HUB_S,HUB_W,Delivered
+SHP0453,CAR007,LANE003,Rotterdam,Mumbai,Air,Air Cargo,2026-01-22T03:00:00Z,2026-02-12T07:47:59Z,,SKU034,130,Consumer Goods,Standard,HUB_W,HUB_N,At Origin
+SHP0454,CAR014,LANE004,Hamburg,Delhi NCR,Sea,20ft Container,2026-06-22T16:00:00Z,2026-07-13T23:12:00Z,2026-07-13T21:12:00Z,SKU045,192,Temperature-Sensitive,Temperature Controlled,HUB_N,HUB_S,Delivered
+SHP0455,CAR006,LANE005,Jebel Ali,Hyderabad,Road,Truck,2026-06-18T09:00:00Z,2026-06-29T11:23:59Z,,SKU056,601,Electronic Components,Fragile,HUB_S,HUB_N,In Transit
+SHP0456,CAR013,LANE006,Busan,Singapore,Air,Air Cargo,2026-10-17T04:00:00Z,2026-10-21T01:36:00Z,,SKU067,78,Automotive Parts,Standard,HUB_W,HUB_W,At Destination
+SHP0457,CAR005,LANE007,Colombo,Chennai,Sea,40ft Container,2026-11-05T11:00:00Z,2026-11-11T01:23:59Z,,SKU078,1143,Industrial Machinery,Fragile,HUB_S,HUB_S,At Origin
+SHP0458,CAR012,LANE008,Nhava Sheva,Bengaluru,Road,Truck,2026-02-08T22:00:00Z,2026-02-26T05:12:00Z,,SKU089,1243,Consumer Goods,Standard,HUB_S,HUB_N,In Transit
+SHP0459,CAR004,LANE009,Chennai,Kolkata,Air,Air Cargo,2026-10-20T23:00:00Z,2026-11-07T06:12:00Z,,SKU100,1092,Temperature-Sensitive,Temperature Controlled,HUB_N,HUB_S,At Destination
+SHP0460,CAR011,LANE010,Delhi NCR,Mumbai,Sea,20ft Container,2026-10-24T17:00:00Z,2026-11-20T21:48:00Z,,SKU111,203,Electronic Components,Fragile,HUB_S,HUB_S,Delayed
+SHP0461,CAR003,LANE011,Shanghai,Pune,Road,Truck,2026-05-07T11:00:00Z,2026-05-27T01:24:00Z,,SKU122,641,Automotive Parts,Standard,HUB_W,HUB_W,Delayed
+SHP0462,CAR010,LANE012,Singapore,Ahmedabad,Air,Air Cargo,2025-12-01T16:00:00Z,2025-12-23T13:35:59Z,,SKU133,980,Industrial Machinery,Fragile,HUB_N,HUB_S,Delayed
+SHP0463,CAR002,LANE013,Rotterdam,Mumbai,Sea,20ft Container,2025-12-05T22:00:00Z,2025-12-15T05:12:00Z,,SKU144,901,Consumer Goods,Standard,HUB_S,HUB_S,At Origin
+SHP0464,CAR009,LANE014,Hamburg,Delhi NCR,Road,Truck,2026-10-02T07:00:00Z,2026-10-29T14:12:00Z,,SKU005,406,Temperature-Sensitive,Temperature Controlled,HUB_S,HUB_S,At Destination
+SHP0465,CAR001,LANE015,Jebel Ali,Hyderabad,Air,Air Cargo,2026-09-14T13:00:00Z,2026-10-09T03:24:00Z,,SKU016,1484,Electronic Components,Fragile,HUB_N,HUB_W,In Transit
+SHP0466,CAR008,LANE016,Busan,Singapore,Sea,20ft Container,2026-10-27T12:00:00Z,2026-11-02T02:23:59Z,,SKU027,884,Automotive Parts,Standard,HUB_N,HUB_S,In Transit
+SHP0467,CAR015,LANE017,Colombo,Chennai,Road,Truck,2026-04-02T16:00:00Z,2026-04-20T01:35:59Z,,SKU038,1348,Industrial Machinery,Fragile,HUB_N,HUB_S,Delayed
+SHP0468,CAR007,LANE018,Nhava Sheva,Bengaluru,Air,Air Cargo,2026-08-30T08:00:00Z,2026-09-03T20:00:00Z,,SKU049,393,Consumer Goods,Standard,HUB_W,HUB_W,In Transit
+SHP0469,CAR014,LANE019,Chennai,Kolkata,Sea,40ft Container,2026-04-28T03:00:00Z,2026-05-05T22:12:00Z,,SKU060,577,Temperature-Sensitive,Temperature Controlled,HUB_N,HUB_N,At Origin
+SHP0470,CAR006,LANE020,Delhi NCR,Mumbai,Road,Truck,2026-10-15T15:00:00Z,2026-10-19T10:11:59Z,,SKU071,331,Electronic Components,Fragile,HUB_W,HUB_W,Delayed
+SHP0471,CAR013,LANE021,Shanghai,Pune,Air,Air Cargo,2026-08-31T00:00:00Z,2026-09-27T09:35:59Z,2026-09-27T20:35:59Z,SKU082,571,Automotive Parts,Standard,HUB_W,HUB_S,Delivered
+SHP0472,CAR005,LANE022,Singapore,Ahmedabad,Sea,20ft Container,2026-07-13T23:00:00Z,2026-07-18T20:36:00Z,,SKU093,50,Industrial Machinery,Fragile,HUB_S,HUB_W,In Transit
+SHP0473,CAR012,LANE023,Rotterdam,Mumbai,Road,Truck,2026-03-22T10:00:00Z,2026-03-30T22:00:00Z,,SKU104,780,Consumer Goods,Standard,HUB_S,HUB_S,Delayed
+SHP0474,CAR004,LANE024,Hamburg,Delhi NCR,Air,Air Cargo,2025-12-17T10:00:00Z,2026-01-13T12:24:00Z,,SKU115,565,Temperature-Sensitive,Temperature Controlled,HUB_S,HUB_W,In Transit
+SHP0475,CAR011,LANE025,Jebel Ali,Hyderabad,Sea,40ft Container,2026-01-06T17:00:00Z,2026-01-27T02:35:59Z,,SKU126,801,Electronic Components,Fragile,HUB_W,HUB_W,In Transit
+SHP0476,CAR003,LANE026,Busan,Singapore,Road,Truck,2026-02-01T22:00:00Z,2026-02-15T00:24:00Z,,SKU137,526,Automotive Parts,Standard,HUB_N,HUB_S,At Origin
+SHP0477,CAR010,LANE027,Colombo,Chennai,Air,Air Cargo,2025-12-18T06:00:00Z,2025-12-22T22:48:00Z,2025-12-24T20:48:00Z,SKU148,1383,Industrial Machinery,Fragile,HUB_W,HUB_N,Delivered
+SHP0478,CAR002,LANE028,Nhava Sheva,Bengaluru,Sea,20ft Container,2026-07-31T12:00:00Z,2026-08-11T00:00:00Z,,SKU009,1145,Consumer Goods,Standard,HUB_N,HUB_W,Delayed
+SHP0479,CAR009,LANE029,Chennai,Kolkata,Road,Truck,2026-02-01T08:00:00Z,2026-02-03T00:48:00Z,,SKU020,758,Temperature-Sensitive,Temperature Controlled,HUB_W,HUB_W,Delayed
+SHP0480,CAR001,LANE030,Delhi NCR,Mumbai,Air,Air Cargo,2026-11-07T06:00:00Z,2026-11-14T20:23:59Z,,SKU031,909,Electronic Components,Fragile,HUB_S,HUB_N,In Transit
+SHP0481,CAR008,LANE031,Shanghai,Pune,Sea,40ft Container,2025-12-08T05:00:00Z,2025-12-11T14:36:00Z,,SKU042,517,Automotive Parts,Standard,HUB_W,HUB_W,At Destination
+SHP0482,CAR015,LANE032,Singapore,Ahmedabad,Road,Truck,2025-12-22T18:00:00Z,2025-12-29T22:48:00Z,,SKU053,780,Industrial Machinery,Fragile,HUB_W,HUB_W,At Destination
+SHP0483,CAR007,LANE033,Rotterdam,Mumbai,Air,Air Cargo,2026-04-07T05:00:00Z,2026-04-15T02:36:00Z,2026-04-17T05:36:00Z,SKU064,1286,Consumer Goods,Standard,HUB_S,HUB_N,Delivered
+SHP0484,CAR014,LANE034,Hamburg,Delhi NCR,Sea,20ft Container,2026-10-17T01:00:00Z,2026-10-23T13:00:00Z,,SKU075,1456,Temperature-Sensitive,Temperature Controlled,HUB_N,HUB_N,Delayed
+SHP0485,CAR006,LANE035,Jebel Ali,Hyderabad,Road,Truck,2026-01-24T04:00:00Z,2026-02-05T20:47:59Z,,SKU086,1163,Electronic Components,Fragile,HUB_N,HUB_S,In Transit
+SHP0486,CAR013,LANE036,Busan,Singapore,Air,Air Cargo,2026-05-27T14:00:00Z,2026-06-15T21:12:00Z,2026-06-16T09:12:00Z,SKU097,793,Automotive Parts,Standard,HUB_S,HUB_N,Delivered
+SHP0487,CAR005,LANE037,Colombo,Chennai,Sea,40ft Container,2026-02-07T08:00:00Z,2026-02-10T10:24:00Z,,SKU108,1164,Industrial Machinery,Fragile,HUB_S,HUB_N,At Origin
+SHP0488,CAR012,LANE038,Nhava Sheva,Bengaluru,Road,Truck,2026-09-04T22:00:00Z,2026-09-11T12:23:59Z,,SKU119,402,Consumer Goods,Standard,HUB_N,HUB_N,In Transit
+SHP0489,CAR004,LANE039,Chennai,Kolkata,Air,Air Cargo,2026-05-28T10:00:00Z,2026-06-02T14:48:00Z,,SKU130,1155,Temperature-Sensitive,Temperature Controlled,HUB_W,HUB_N,Delayed
+SHP0490,CAR011,LANE040,Delhi NCR,Mumbai,Sea,40ft Container,2026-01-05T16:00:00Z,2026-01-19T11:12:00Z,,SKU141,1129,Electronic Components,Fragile,HUB_S,HUB_S,At Origin
+SHP0491,CAR003,LANE041,Shanghai,Pune,Road,Truck,2026-07-21T00:00:00Z,2026-08-12T21:35:59Z,,SKU002,399,Automotive Parts,Standard,HUB_W,HUB_S,At Destination
+SHP0492,CAR010,LANE042,Singapore,Ahmedabad,Air,Air Cargo,2026-10-14T11:00:00Z,2026-10-17T06:11:59Z,,SKU013,1496,Industrial Machinery,Fragile,HUB_W,HUB_S,In Transit
+SHP0493,CAR002,LANE043,Rotterdam,Mumbai,Sea,40ft Container,2026-11-03T17:00:00Z,2026-11-30T21:48:00Z,,SKU024,1149,Consumer Goods,Standard,HUB_W,HUB_N,In Transit
+SHP0494,CAR009,LANE044,Hamburg,Delhi NCR,Road,Truck,2026-10-10T09:00:00Z,2026-10-22T16:12:00Z,,SKU035,679,Temperature-Sensitive,Temperature Controlled,HUB_W,HUB_N,At Origin
+SHP0495,CAR001,LANE045,Jebel Ali,Hyderabad,Air,Air Cargo,2026-01-19T16:00:00Z,2026-02-13T01:35:59Z,2026-02-16T01:35:59Z,SKU046,285,Electronic Components,Fragile,HUB_W,HUB_W,Delivered
+SHP0496,CAR008,LANE046,Busan,Singapore,Sea,20ft Container,2025-12-17T06:00:00Z,2025-12-28T18:00:00Z,,SKU057,85,Automotive Parts,Standard,HUB_N,HUB_W,At Origin
+SHP0497,CAR015,LANE047,Colombo,Chennai,Road,Truck,2026-10-25T12:00:00Z,2026-11-03T14:23:59Z,,SKU068,1297,Industrial Machinery,Fragile,HUB_N,HUB_N,At Origin
+SHP0498,CAR007,LANE048,Nhava Sheva,Bengaluru,Air,Air Cargo,2026-09-29T08:00:00Z,2026-10-04T22:23:59Z,,SKU079,1260,Consumer Goods,Standard,HUB_N,HUB_W,Delayed
+SHP0499,CAR014,LANE049,Chennai,Kolkata,Sea,40ft Container,2026-01-06T00:00:00Z,2026-02-02T04:48:00Z,,SKU090,1328,Temperature-Sensitive,Temperature Controlled,HUB_W,HUB_W,At Origin
+SHP0500,CAR006,LANE050,Delhi NCR,Mumbai,Road,Truck,2026-06-03T17:00:00Z,2026-06-25T00:12:00Z,,SKU101,139,Electronic Components,Fragile,HUB_N,HUB_N,Delayed
