@@ -2,6 +2,8 @@
 
 A Firebase-authenticated supply-chain decision-support application. React + TypeScript and FastAPI; MySQL operational storage, Gemini via LangChain, dependency-aware LangGraph orchestration, FAISS policy retrieval, optional LangSmith tracing. All supplied operational records are a **synthetic snapshot at 2026-12-08**, not live tracking. Planner decisions are simulated; the application never books freight, releases goods or makes payments.
 
+check it out: https://cargo-ai-agent.vercel.app/
+
 ## Upgrade your existing working Windows installation (recommended)
 
 1. Extract this ZIP into a **new folder**, e.g. `Cargo_AI_2_Complete\Cargo-AI`. Keep the original project and the database backup.
