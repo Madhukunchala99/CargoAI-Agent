@@ -1113,3 +1113,208 @@ td {
     transparent
   ) !important;
 }
+/* Premium header background */
+
+.main > header {
+  background: linear-gradient(
+    110deg,
+    #dbeafe 0%,
+    #e0f2fe 50%,
+    #ccfbf1 100%
+  ) !important;
+
+  border-bottom: 1px solid #bfdbfe !important;
+}
+
+.main > header h1 {
+  color: #1e40af !important;
+  font-weight: 750;
+}
+
+/* Remove previous accent line */
+
+.main > header::after {
+  display: none !important;
+}
+
+/* Dark mode */
+
+[data-theme="dark"] .main > header {
+  background: linear-gradient(
+    110deg,
+    #172554,
+    #172b4d,
+    #134e4a
+  ) !important;
+
+  border-bottom-color: #334155 !important;
+}
+
+[data-theme="dark"] .main > header h1 {
+  color: #bfdbfe !important;
+}
+/* Premium enterprise header */
+
+.main > header {
+  background: linear-gradient(
+    110deg,
+    #172b4d,
+    #1e40af,
+    #155e75
+  ) !important;
+
+  color: #ffffff !important;
+  border-bottom: 1px solid #60a5fa !important;
+  box-shadow: 0 3px 12px #172b4d20;
+}
+
+.main > header h1 {
+  color: #ffffff !important;
+  background: none !important;
+  -webkit-text-fill-color: #ffffff !important;
+  font-weight: 750 !important;
+  text-shadow: 0 1px 5px #00000020;
+}
+
+.main > header .snapshot,
+.main > header .header-meta {
+  color: #e0f2fe !important;
+  font-weight: 500;
+}
+
+.main > header .status,
+.main > header .gemini-tag {
+  background: #ffffff18 !important;
+  color: #ffffff !important;
+  border: 1px solid #ffffff30 !important;
+  font-weight: 600;
+}
+
+.main > header svg {
+  color: #dbeafe !important;
+}
+
+.main > header::after {
+  display: none !important;
+}
+
+[data-theme="dark"] .main > header {
+  background: linear-gradient(
+    110deg,
+    #101d32,
+    #1e3a8a,
+    #164e63
+  ) !important;
+}
+/* Premium slate-violet header */
+
+.main > header,
+[data-theme="dark"] .main > header {
+  background: linear-gradient(
+    110deg,
+    #353b59 0%,
+    #51486c 55%,
+    #46536d 100%
+  ) !important;
+
+  border-bottom: 1px solid #ffffff20 !important;
+  color: #ffffff !important;
+}
+
+/* Modern heading typography */
+
+.main > header h1,
+[data-theme="dark"] .main > header h1 {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  font-size: 19px !important;
+  font-weight: 650 !important;
+  letter-spacing: 0.3px;
+  text-shadow: none !important;
+}
+
+/* Subtitle beneath heading */
+
+.main > header h1::after {
+  content: "INTELLIGENT OPERATIONS";
+  display: block;
+  font-size: 9px;
+  font-weight: 500;
+  letter-spacing: 1.7px;
+  color: #d8d5e8;
+  -webkit-text-fill-color: #d8d5e8;
+  margin-top: 3px;
+}
+
+/* Header status information */
+
+.main > header .header-meta,
+.main > header .snapshot,
+.main > header svg {
+  color: #e2e8f0 !important;
+}
+
+.main > header .status {
+  background: #ffffff12 !important;
+  border: 1px solid #ffffff25 !important;
+  color: #ffffff !important;
+  border-radius: 20px;
+  font-size: 11px;
+  letter-spacing: 0.6px;
+}
+
+.main > header .gemini-tag,
+[data-theme="dark"] .main > header .gemini-tag {
+  background: #34d39918 !important;
+  border: 1px solid #34d39930 !important;
+  color: #a7f3d0 !important;
+  border-radius: 20px;
+  padding: 7px 12px;
+  font-weight: 500 !important;
+}
+
+/* Mobile responsiveness */
+
+@media (max-width: 760px) {
+  .main > header h1 {
+    font-size: 16px !important;
+  }
+
+  .main > header h1::after {
+    display: none;
+  }
+
+  .main > header .gemini-tag {
+    padding: 5px 8px;
+  }
+}
+/* Floating premium header */
+
+.main > header {
+  margin: 10px 14px 6px !important;
+  width: auto !important;
+  border-radius: 18px !important;
+  border: 1px solid #ffffff25 !important;
+  box-shadow: 0 5px 18px #353b5925 !important;
+  flex-shrink: 0;
+  transition: box-shadow 0.25s ease;
+}
+
+.main > header:hover {
+  box-shadow: 0 7px 22px #353b5935 !important;
+}
+
+/* Responsive floating header */
+
+@media (max-width: 760px) {
+  .main > header {
+    margin: 6px 8px 4px !important;
+    border-radius: 12px !important;
+  }
+}
+
+/* Dark mode */
+
+[data-theme="dark"] .main > header {
+  box-shadow: 0 5px 18px #00000030 !important;
+}
