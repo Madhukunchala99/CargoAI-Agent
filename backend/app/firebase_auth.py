@@ -1,3 +1,5 @@
+
+import json
 import os
 from functools import lru_cache
 
@@ -19,29 +21,30 @@ security = HTTPBearer(auto_error=False)
 @lru_cache(maxsize=1)
 def initialize_firebase():
     project_id = os.getenv("FIREBASE_PROJECT_ID")
-    credential_path = os.getenv(
-        "GOOGLE_APPLICATION_CREDENTIALS"
-    )
+    credential_path = os.getenv("GOOGLE_APPLICATION_CREDENTIALS")
+    credential_json = os.getenv("FIREBASE_CREDENTIALS_JSON")
 
     if not project_id:
         raise RuntimeError("FIREBASE_PROJECT_ID is missing.")
 
-    if not credential_path or not os.path.isfile(credential_path):
-        raise RuntimeError(
-            "Firebase credentials file not found."
-        )
-
     try:
         return firebase_admin.get_app()
     except ValueError:
-        credential = credentials.Certificate(
-            credential_path
-        )
+        pass
 
-        return firebase_admin.initialize_app(
-            credential,
-            {"projectId": project_id},
+    if credential_json:
+        credential = credentials.Certificate(
+            json.loads(credential_json)
         )
+    elif credential_path and os.path.isfile(credential_path):
+        credential = credentials.Certificate(credential_path)
+    else:
+        raise RuntimeError("Firebase credentials not configured.")
+
+    return firebase_admin.initialize_app(
+        credential,
+        {"projectId": project_id},
+    )
 
 
 def get_current_user(
