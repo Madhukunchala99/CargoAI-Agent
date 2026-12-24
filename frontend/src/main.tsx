@@ -13,6 +13,7 @@ import {api,stream,download} from './api'
 import './style.css'
 import './operations.css'
 import './floating-agent.css'
+import './cargo-gold-theme.css'
 type Profile = {
   uid: string
   email: string
@@ -75,8 +76,8 @@ function App(){
   },[page,isAdmin])
 
   const bottom=useRef<HTMLDivElement>(null),scroll=useRef<HTMLDivElement>(null),follow=useRef(true)
-  const [atBottom,setAtBottom]=useState(true),[collapsed,setCollapsed]=useState(false),[theme,setTheme]=useState(localStorage.getItem('cargo-theme')||'dark'),[historySearch,setHistorySearch]=useState(''),[showArchive,setShowArchive]=useState(false),[menuThread,setMenuThread]=useState<string>(),[accountOpen,setAccountOpen]=useState(false)
-  useEffect(()=>{document.documentElement.dataset.theme=theme;localStorage.setItem('cargo-theme',theme)},[theme])
+  const [atBottom,setAtBottom]=useState(true),[collapsed,setCollapsed]=useState(false),[theme,setTheme]=useState(localStorage.getItem('cargo-theme-gold')||'dark'),[historySearch,setHistorySearch]=useState(''),[showArchive,setShowArchive]=useState(false),[menuThread,setMenuThread]=useState<string>(),[accountOpen,setAccountOpen]=useState(false)
+  useEffect(()=>{document.documentElement.dataset.theme=theme;localStorage.setItem('cargo-theme-gold',theme)},[theme])
   const onScroll=()=>{const el=scroll.current;if(!el)return;follow.current=el.scrollHeight-el.scrollTop-el.clientHeight<100;setAtBottom(follow.current)}
   const jump=()=>{follow.current=true;setAtBottom(true);bottom.current?.scrollIntoView({behavior:'smooth',block:'end'})}
   async function editHistory(t:Thread,action:string){
