@@ -53,13 +53,23 @@ def test_independent_approval(authenticated_client,repo,tools,monkeypatch):
     monkeypatch.setattr(main,"build_graph",lambda llm,ts,cp:actual_build(TestModel(approval=True),ts,cp))
     c=authenticated_client; requester=login(c,"manager"); reviewer=login(c,"admin"); analyst=login(c,"analyst")
     r=c.post("/api/chat",headers=requester,json={"message":APPROVAL_REQUEST})
-    assert r.status_code==200 and "awaiting_approval" in r.text,r.text
-    mine=[a for a in c.get("/api/approvals",headers=requester).json() if a["status"]=="pending"]
+    assert r.status_code==200 and "awaiting_confirmation" in r.text,r.text
+    mine=[a for a in c.get("/api/approvals",headers=requester).json() if a["status"]=="draft"]
     aid=mine[0]["id"]
+    assert not any(a["id"]==aid for a in c.get("/api/approvals",headers=reviewer).json())
+    assert c.post(f"/api/approvals/{aid}/submit",headers=reviewer).status_code==404
+    assert c.post(f"/api/approvals/{aid}/submit",headers=analyst).status_code==404
+    assert c.post(f"/api/approvals/{aid}/decision",headers=reviewer,json={"decision":"approve"}).status_code==404
+    assert c.post(f"/api/approvals/{aid}/submit",headers=requester).json()["status"]=="pending"
+    assert c.post(f"/api/approvals/{aid}/submit",headers=requester).status_code==409
     assert c.post(f"/api/approvals/{aid}/decision",headers=requester,json={"decision":"approve"}).status_code==403
     assert c.post(f"/api/approvals/{aid}/decision",headers=analyst,json={"decision":"approve"}).status_code==403
     other=[a for a in c.get("/api/approvals",headers=reviewer).json() if a["id"]==aid][0]
     assert "thread_id" not in other and other["can_review"]
+    packet=other["payload"]
+    assert packet["review_version"]==1 and packet["total_cost_inr"] is not None
+    assert packet["candidates"][0]["policies"] and packet["candidates"][0]["evidence"]
+    assert "objective" not in packet and "history" not in packet
     assert c.delete("/api/conversations/"+mine[0]["thread_id"],headers=requester).status_code==409
     review=c.post(f"/api/approvals/{aid}/decision",headers=reviewer,json={"decision":"approve","reason":"Fixture review"})
     assert review.status_code==200 and "Simulated review recorded successfully" in review.text,review.text

@@ -3280,10 +3280,8 @@ Mandatory accuracy rules:
 
                 md += (
                     "\n\n## Planner approval required"
-                    "\n\nThe simulated mitigation proposal "
-                    "is ready for human review."
-                    "\n\nYou can approve or reject "
-                    "the recommendation."
+                    "\n\nThe validated simulated mitigation proposal "
+                    "is a private draft. Confirm submission before an independent manager or administrator can review it."
                     "\n\nNo real operational action "
                     "has been executed."
                 )

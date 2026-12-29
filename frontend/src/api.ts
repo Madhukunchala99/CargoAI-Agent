@@ -246,3 +246,37 @@ export async function signOutWorkspace() {
   const {signOut}=await import('firebase/auth');
   try { await endAccess(); } finally { await signOut(auth); }
 }
+
+/** Wait only for backend readiness; never repeat a chat or approval POST. */
+export async function waitForBackend(onAttempt: (attempt: number) => void, signal?: AbortSignal) {
+  const start = Date.now();
+  let attempt = 0;
+  while (Date.now() - start < 60000) {
+    if (signal?.aborted) throw Error("Connection check cancelled.");
+    onAttempt(++attempt);
+    const controller = new AbortController();
+    const timeout = window.setTimeout(() => controller.abort(), Math.min(12000, 60000 - (Date.now() - start)));
+    const abort = () => controller.abort();
+    signal?.addEventListener("abort", abort, { once: true });
+    try {
+      const response = await fetch("/api/health", { cache: "no-store", signal: controller.signal });
+      if (response.ok) {
+        const result = await response.json().catch(() => null);
+        if (result?.database === true) return;
+        if (!result || typeof result.database !== "boolean") {
+          throw Error("Backend route is not configured correctly.");
+        }
+      } else if (![408, 429, 500, 502, 503, 504].includes(response.status)) {
+        throw Error("Backend health check failed (HTTP " + response.status + ").");
+      }
+    } catch (e) {
+      if (signal?.aborted) throw Error("Connection check cancelled.");
+      if (!(e instanceof TypeError) && !(e instanceof DOMException && e.name === "AbortError")) throw e;
+    } finally {
+      clearTimeout(timeout);
+      signal?.removeEventListener("abort", abort);
+    }
+    await new Promise(resolve => setTimeout(resolve, 2500));
+  }
+  throw Error("Cargo AI is still starting or the database is unavailable. Please check access again in a moment.");
+}

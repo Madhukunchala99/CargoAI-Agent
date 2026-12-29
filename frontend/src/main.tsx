@@ -1,7 +1,10 @@
 import React,{useState,useEffect,useRef} from 'react'
 import Auth from './Auth'
+import QuickAssistant from './QuickAssistant'
+import ReviewPacket from './ReviewPacket'
+import {useApprovalAlerts,type ApprovalAlerts} from './approval-alerts'
 import UserManagement from './UserManagement'
-import {Users, MoreHorizontal, Pin, Archive, Trash2, Pencil, Moon, Sun, LogOut, ArrowDown, Globe2, SlidersHorizontal, Printer} from 'lucide-react'
+import {Users, MoreHorizontal, Pin, Archive, Trash2, Pencil, Moon, Sun, LogOut, ArrowDown, Globe2, SlidersHorizontal, Printer, Bell} from 'lucide-react'
 import {Intelligence,Scenario,AccessManagement} from './Workspace'
 import {signOutWorkspace,downloadFile} from './api'
 import {createRoot} from 'react-dom/client'
@@ -14,6 +17,8 @@ import './style.css'
 import './operations.css'
 import './floating-agent.css'
 import './cargo-gold-theme.css'
+import './submission-polish.css'
+import './alerts-robot.css'
 type Profile = {
   uid: string
   email: string
@@ -59,7 +64,9 @@ function App(){
   const canApprove=!!profile &&
     ['admin','manager'].includes(profile.role)
 
-  const [page,setPage]=useState<Page>('assistant'),[mobile,setMobile]=useState(false),[threads,setThreads]=useState<Thread[]>([]),[thread,setThread]=useState<string>(),[messages,setMessages]=useState<Msg[]>([]),[input,setInput]=useState(''),[events,setEvents]=useState<Event[]>([]),[busy,setBusy]=useState(false),[error,setError]=useState(''),[health,setHealth]=useState<any>(),[pending,setPending]=useState(false),[reload,setReload]=useState(0)
+  const [page,setPage]=useState<Page>('assistant'),[mobile,setMobile]=useState(false),[threads,setThreads]=useState<Thread[]>([]),[thread,setThread]=useState<string>(),[messages,setMessages]=useState<Msg[]>([]),[input,setInput]=useState(''),[events,setEvents]=useState<Event[]>([]),[busy,setBusy]=useState(false),[error,setError]=useState(''),[health,setHealth]=useState<any>(),[pending,setPending]=useState(false),[draft,setDraft]=useState(false),[reload,setReload]=useState(0)
+  const approvalAlerts=useApprovalAlerts<Approval>(profile?.uid,reload)
+  const approvalCount=approvalAlerts.unreadCount
   useEffect(()=>{
     setProfileError('')
     api<Profile>('/me')
@@ -97,22 +104,24 @@ function App(){
     setMobile(false)
     setError('')
   }
-  const fresh=()=>{if(busy||!canInvestigate)return;follow.current=true;setAtBottom(true);setThread(undefined);setMessages([]);setEvents([]);setPending(false);setInput('');navigate('assistant')}
-  async function selectThread(id:string){if(busy)return;follow.current=true;setAtBottom(true);try{const m=await api<Msg[]>('/conversations/'+id+'/messages');setThread(id);setMessages(m);setEvents([]);setInput('');setPending(false);navigate('assistant')}catch(e:any){setError(e.message)}}
+  const fresh=()=>{if(busy||!canInvestigate)return;follow.current=true;setAtBottom(true);setThread(undefined);setMessages([]);setEvents([]);setPending(false);setDraft(false);setInput('');navigate('assistant')}
+  async function selectThread(id:string){if(busy)return;follow.current=true;setAtBottom(true);try{const m=await api<Msg[]>('/conversations/'+id+'/messages');setThread(id);setMessages(m);setEvents([]);setInput('');setPending(false);setDraft(false);navigate('assistant')}catch(e:any){setError(e.message)}}
   async function send(text:string,forceNew=false){
     if(!text.trim()||busy||!canInvestigate)return
-    follow.current=true;setAtBottom(true);const tid=forceNew?undefined:thread;setPage('assistant');setError('');setPending(false);setBusy(true);setEvents([]);setInput('');setMessages(m=>[...(forceNew?[]:m),{role:'user',content:text.trim()}])
+    follow.current=true;setAtBottom(true);const tid=forceNew?undefined:thread;setPage('assistant');setError('');setPending(false);setDraft(false);setBusy(true);setEvents([]);setInput('');setMessages(m=>[...(forceNew?[]:m),{role:'user',content:text.trim()}])
     try{await stream('/chat',{message:text.trim(),thread_id:tid??null},(kind,data)=>{
       if(kind==='progress')setEvents(e=>[...e,data])
-      if(kind==='result'){setThread(data.thread_id);setMessages(m=>[...m,{role:'assistant',content:data.text}]);setPending(data.status==='awaiting_approval')}
+      if(kind==='result'){setThread(data.thread_id);setMessages(m=>[...m,{role:'assistant',content:data.text}]);setPending(data.status==='awaiting_approval');setDraft(data.status==='awaiting_confirmation')}
       if(kind==='error')setError(data.message)
     })}catch(e:any){setError(e.message)}finally{setBusy(false);refreshThreads();setReload(r=>r+1)}
   }
-  async function resume(inv:Investigation){if(busy||!canInvestigate)return;setBusy(true);setPage('assistant');setThread(inv.thread_id);setError('');setEvents([]);setMessages([{role:'user',content:inv.objective}]);try{await stream('/resume',{investigation_id:inv.id},(kind,data)=>{if(kind==='progress')setEvents(e=>[...e,data]);if(kind==='result'){setMessages(m=>[...m,{role:'assistant',content:data.text}]);setPending(data.status==='awaiting_approval')}if(kind==='error')setError(data.message)})}catch(e:any){setError(e.message)}finally{setBusy(false);setReload(r=>r+1)}}
+  async function resume(inv:Investigation){if(busy||!canInvestigate)return;setBusy(true);setPage('assistant');setThread(inv.thread_id);setError('');setEvents([]);setMessages([{role:'user',content:inv.objective}]);try{await stream('/resume',{investigation_id:inv.id},(kind,data)=>{if(kind==='progress')setEvents(e=>[...e,data]);if(kind==='result'){setMessages(m=>[...m,{role:'assistant',content:data.text}]);setPending(data.status==='awaiting_approval');setDraft(data.status==='awaiting_confirmation')}if(kind==='error')setError(data.message)})}catch(e:any){setError(e.message)}finally{setBusy(false);setReload(r=>r+1)}}
+  const CurrentPageIcon=pages.find(p=>p.id===page)?.icon||Activity
   return <div className={'shell '+(collapsed?'collapsed ':'')+(theme==='dark'?'dark':'light')}>
     {mobile&&<button className="overlay" aria-label="Close menu" onClick={()=>setMobile(false)}/>}
-    <aside className={'sidebar '+(mobile?'open':'')}><div className="brand"><div className="brand-icon"><Anchor size={24}/></div><div className="brand-text"><strong>Cargo AI</strong><small>Supply Chain Intelligence</small></div><button className="icon-button collapse-toggle" title="Toggle sidebar" onClick={()=>setCollapsed(!collapsed)}><PanelLeft size={19}/></button></div><button className="new-chat" title="New investigation" onClick={fresh} disabled={busy||!canInvestigate}><Plus size={19}/><span>New investigation</span></button><nav>{pages.filter(p=>p.id!=='users'||isAdmin).map(({id,label,icon:Icon})=><button title={label} key={id} className={page===id?'active':''} onClick={()=>navigate(id)}><Icon size={19}/><span>{label}</span>{id==='approvals'&&pending?<span className="nav-dot"/>:null}</button>)}</nav><div className="history"><div className="history-heading"><span>Conversations</span><button title="Show archive" className={'icon-button '+(showArchive?'active':'')} onClick={()=>setShowArchive(!showArchive)}><Archive size={15}/></button></div><label className="history-search"><Search size={15}/><input value={historySearch} onChange={e=>setHistorySearch(e.target.value)} placeholder="Search chats"/></label><small className="archive-label">{showArchive?'Archived chats':''}</small>{threads.filter(t=>!!t.archived===showArchive&&t.title.toLowerCase().includes(historySearch.toLowerCase())).map(t=><div className={'thread-row '+(thread===t.id?'selected':'')} key={t.id}><button className="thread-title" title={t.title} onClick={()=>selectThread(t.id)} disabled={busy}>{t.pinned?<Pin size={14}/>:<MessageSquare size={14}/>}<span>{t.title}</span></button><button title="Conversation actions" className="thread-more" disabled={busy} onClick={()=>setMenuThread(menuThread===t.id?undefined:t.id)}><MoreHorizontal size={16}/></button>{menuThread===t.id&&<div className="thread-menu">{[['rename','Rename',Pencil],['pin',t.pinned?'Unpin':'Pin',Pin],['archive',t.archived?'Restore':'Archive',Archive],['delete','Delete',Trash2]].map(([act,label,I]:any)=><button key={act} onClick={()=>editHistory(t,act)}><I size={14}/>{label}</button>)}</div>}</div>)}</div><div className="sidebar-foot"><span className="connection-dot" style={{background:health?.database?'#36bfa2':'#e7ab50'}}/><span>{health?.database?'Database connected':'Database unavailable'}</span><button title="Refresh connection" className="icon-button" onClick={()=>setReload(r=>r+1)}><RefreshCw size={14}/></button></div><div className="account-area">{accountOpen&&<div className="account-menu"><small>{profile?.email}</small><button onClick={()=>setTheme(theme==='dark'?'light':'dark')}>{theme==='dark'?<Sun size={16}/>:<Moon size={16}/>} {theme==='dark'?'Light appearance':'Dark appearance'}</button><button disabled={busy} onClick={()=>void signOutWorkspace()}><LogOut size={16}/> Sign out</button></div>}<button className="account-button" title="Account settings" onClick={()=>setAccountOpen(!accountOpen)}><span className="avatar">{(profile?.name||profile?.email||'C').slice(0,1).toUpperCase()}</span><span className="account-text"><b>{profile?.name||profile?.email||'Employee'}</b><small>{profile?.role||'Loading'}</small></span><MoreHorizontal size={17}/></button></div></aside>
-    <main className="main"><header><div className="header-left"><button className="mobile-menu icon-button" onClick={()=>setMobile(true)} aria-label="Open menu"><Menu size={23}/></button><h1>{pages.find(p=>p.id===page)?.label}</h1></div><div className="header-meta">
+    <aside className={'sidebar '+(mobile?'open':'')}><div className="brand"><div className="brand-icon"><Anchor size={24}/></div><div className="brand-text"><strong>Cargo AI</strong><small>Supply Chain Intelligence</small></div><button className="icon-button collapse-toggle" title="Toggle sidebar" onClick={()=>setCollapsed(!collapsed)}><PanelLeft size={19}/></button></div><button className="new-chat" title="New investigation" onClick={fresh} disabled={busy||!canInvestigate}><Plus size={19}/><span>New investigation</span></button><nav>{pages.filter(p=>p.id!=='users'||isAdmin).map(({id,label,icon:Icon})=><button title={id==='approvals'&&approvalCount?label+' · '+approvalCount+' unread':label} key={id} className={page===id?'active':''} onClick={()=>navigate(id)}><Icon size={19}/><span>{label}</span>{id==='approvals'&&approvalCount>0?<b className="cargo-approval-count" aria-label={approvalCount+' unread approval updates'}>{approvalCount>99?'99+':approvalCount}</b>:null}</button>)}</nav><div className="history"><div className="history-heading"><span>Conversations</span><button title="Show archive" className={'icon-button '+(showArchive?'active':'')} onClick={()=>setShowArchive(!showArchive)}><Archive size={15}/></button></div><label className="history-search"><Search size={15}/><input value={historySearch} onChange={e=>setHistorySearch(e.target.value)} placeholder="Search chats"/></label><small className="archive-label">{showArchive?'Archived chats':''}</small>{threads.filter(t=>!!t.archived===showArchive&&t.title.toLowerCase().includes(historySearch.toLowerCase())).map(t=><div className={'thread-row '+(thread===t.id?'selected':'')} key={t.id}><button className="thread-title" title={t.title} onClick={()=>selectThread(t.id)} disabled={busy}>{t.pinned?<Pin size={14}/>:<MessageSquare size={14}/>}<span>{t.title}</span></button><button title="Conversation actions" className="thread-more" disabled={busy} onClick={()=>setMenuThread(menuThread===t.id?undefined:t.id)}><MoreHorizontal size={16}/></button>{menuThread===t.id&&<div className="thread-menu">{[['rename','Rename',Pencil],['pin',t.pinned?'Unpin':'Pin',Pin],['archive',t.archived?'Restore':'Archive',Archive],['delete','Delete',Trash2]].map(([act,label,I]:any)=><button key={act} onClick={()=>editHistory(t,act)}><I size={14}/>{label}</button>)}</div>}</div>)}</div><div className="sidebar-foot"><span className="connection-dot" style={{background:health?.database?'#36bfa2':'#e7ab50'}}/><span>{health?.database?'Database connected':'Database unavailable'}</span><button title="Refresh connection" className="icon-button" onClick={()=>setReload(r=>r+1)}><RefreshCw size={14}/></button></div><div className="account-area">{accountOpen&&<div className="account-menu"><small>{profile?.email}</small><button onClick={()=>setTheme(theme==='dark'?'light':'dark')}>{theme==='dark'?<Sun size={16}/>:<Moon size={16}/>} {theme==='dark'?'Light appearance':'Dark appearance'}</button><button disabled={busy} onClick={()=>void signOutWorkspace()}><LogOut size={16}/> Sign out</button></div>}<button className="account-button" title="Account settings" onClick={()=>setAccountOpen(!accountOpen)}><span className="avatar">{(profile?.name||profile?.email||'C').slice(0,1).toUpperCase()}</span><span className="account-text"><b>{profile?.name||profile?.email||'Employee'}</b><small>{profile?.role||'Loading'}</small></span><MoreHorizontal size={17}/></button></div></aside>
+    <main className="main"><header><div className="header-left"><button className="mobile-menu icon-button" onClick={()=>setMobile(true)} aria-label="Open menu"><Menu size={23}/></button><h1 className="cargo-page-title"><span className="cargo-page-icon" aria-hidden="true"><CurrentPageIcon size={19}/></span>{pages.find(p=>p.id===page)?.label}</h1></div><div className="header-meta">
+      {profile&&<button type="button" className={'cargo-alert-bell '+(approvalCount?'has-alert':'')} title={approvalCount?approvalCount+' unread approval updates':'Approvals'} aria-label={approvalCount?'Approvals: '+approvalCount+' unread updates':'Approval notifications'} onClick={()=>navigate('approvals')}><Bell size={20}/>{approvalCount>0&&<b className="cargo-approval-count">{approvalCount>99?'99+':approvalCount}</b>}</button>}
       <span className="status neutral">
         <ShieldCheck size={14}/>
         {' '}{profile?.role.toUpperCase() || 'ROLE UNAVAILABLE'}
@@ -121,40 +130,16 @@ function App(){
       onRetry={()=>setReload(r=>r+1)}/>}
     {page==='assistant'?<section className="chat"><div className="chat-scroll" ref={scroll} onScroll={onScroll}><div className="chat-content">
       {!messages.length&&!busy?<div className="welcome cargo-hero"><div className="cargo-emblem" aria-hidden="true"><div className="cargo-orbit"/><div className="cargo-medallion"><Anchor size={46} strokeWidth={2.5}/></div><div className="cargo-pedestal"/></div><div className="eyebrow">CARGO AI / INTELLIGENCE WORKSPACE</div><h2>Intelligence in motion.<span>Confidence in every decision.</span></h2><p>Investigate disruptions. Anticipate risks. Make informed decisions.</p><div className="suggestions">{suggestions.map(({icon:Icon,title,prompt},i)=><button key={title} onClick={()=>send(prompt)} disabled={!canInvestigate||busy} aria-label={title+': '+prompt}><span className="suggestion-icon"><Icon size={25} strokeWidth={2.2}/></span><div><b>{['Shipment Intelligence','Risk Intelligence','Inventory Intelligence','Cost Optimization'][i]}</b><small>{['Investigate delays and evidence','Prioritize critical shipments','Explore stock cover and alternatives','Plan mitigation within budget'][i]}</small></div><ChevronRight size={18}/></button>)}</div></div>:<div className="conversation">{messages.map((m,i)=>m.role==='user'?<div className="user-msg" key={m.id||i}>{m.content}</div>:<Report key={m.id||i} text={m.content}/>)}{(events.length>0||busy)&&<Progress events={events} busy={busy}/>}</div>}
-      {pending&&<div className="notice"><ShieldCheck size={20}/><div><b>Planner review requested</b><p>This is a simulated recommendation only.</p></div><button onClick={()=>navigate('approvals')}>Review <ArrowRight size={16}/></button></div>}{error&&<ErrorBox message={error}/>}<div ref={bottom}/>
+      {draft&&<div className="notice cargo-draft-notice"><ShieldCheck size={20}/><div><b>Private recommendation ready</b><p>Not yet sent to management. Review the proposal and confirm submission.</p></div><button onClick={()=>navigate('approvals')}>Review draft <ArrowRight size={16}/></button></div>}{pending&&<div className="notice"><ShieldCheck size={20}/><div><b>Planner review requested</b><p>This is a simulated recommendation only.</p></div><button onClick={()=>navigate('approvals')}>Review <ArrowRight size={16}/></button></div>}{error&&<ErrorBox message={error}/>}<div ref={bottom}/>
     </div></div>{!atBottom&&<button className="jump-bottom" onClick={jump}><ArrowDown size={16}/> Latest</button>}<div className="composer-wrap"><form className="composer" onSubmit={e=>{e.preventDefault();send(input)}}><textarea rows={1} disabled={!canInvestigate||busy}
     placeholder={canInvestigate
       ? "Ask Cargo AI Agent anything…"
-      : "Read-only access. Investigation permission required."} value={input} onChange={e=>setInput(e.target.value)} onKeyDown={e=>{if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();send(input)}}} aria-label="Message"/><button className="send" type="submit" disabled={busy||!input.trim()||!canInvestigate} aria-label="Send"><ArrowUp size={23}/></button></form><small>Classroom data · Recommendations require human verification. No real operational actions.</small></div></section>:page==='dashboard'?<Dashboard canInvestigate={canInvestigate} onInvestigate={id=>send('Investigate shipment '+id,true)}/>:page==='investigations'?<Investigations canInvestigate={canInvestigate} onResume={resume} onOpen={selectThread}/>:page==='intelligence'?<Intelligence/>:page==='scenario'?<Scenario/>:page==='users'?(isAdmin&&profile?<div className="page"><UserManagement currentUid={profile.uid}/><AccessManagement/></div>:<ErrorBox message="Administrator access required."/>):<Approvals canApprove={canApprove} onUpdate={()=>setReload(r=>r+1)}/>}
-    {page==='dashboard' && canInvestigate && <FloatingAgent busy={busy} onAsk={question=>void send(question,true)} onOpen={()=>navigate('assistant')}/>}
+      : "Read-only access. Investigation permission required."} value={input} onChange={e=>setInput(e.target.value)} onKeyDown={e=>{if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();send(input)}}} aria-label="Message"/><button className="send" type="submit" disabled={busy||!input.trim()||!canInvestigate} aria-label="Send"><ArrowUp size={23}/></button></form><small>Classroom data · Recommendations require human verification. No real operational actions.</small></div></section>:page==='dashboard'?<Dashboard canInvestigate={canInvestigate} onInvestigate={id=>send('Investigate shipment '+id,true)}/>:page==='investigations'?<Investigations canInvestigate={canInvestigate} onResume={resume} onOpen={selectThread}/>:page==='intelligence'?<Intelligence/>:page==='scenario'?<Scenario/>:page==='users'?(isAdmin&&profile?<div className="page"><UserManagement currentUid={profile.uid}/><AccessManagement/></div>:<ErrorBox message="Administrator access required."/>):<Approvals canApprove={canApprove} canSubmit={canInvestigate} alerts={approvalAlerts} onUpdate={()=>{setDraft(false);setReload(r=>r+1)}}/>}
+    {canInvestigate && <QuickAssistant key={profile?.uid} onAgentPage={page==='assistant'} mainBusy={busy} onChanged={()=>setReload(r=>r+1)} onApproval={()=>navigate('approvals')}/>}
     </main>
   </div>
 }
-function FloatingAgent({busy,onAsk,onOpen}:{busy:boolean,onAsk:(question:string)=>void,onOpen:()=>void}) {
-  const [open,setOpen]=useState(false)
-  const [question,setQuestion]=useState('')
-  const launcher=useRef<HTMLButtonElement>(null)
-  const actions=[
-    {icon:Activity,title:'Analyze critical shipments',prompt:'Which five shipments require immediate attention and why?'},
-    {icon:Package,title:'Check inventory risks',prompt:'Identify shipments with critical stock-out risks.'},
-    {icon:Wallet,title:'Review logistics budgets',prompt:'Review available logistics budgets and mitigation opportunities.'}
-  ]
-  const ask=(text:string)=>{if(busy||!text.trim())return;setOpen(false);onAsk(text.trim())}
-  return <div className="floating-agent" onKeyDown={e=>{if(e.key==='Escape'){setOpen(false);launcher.current?.focus()}}}>
-    {open&&<section className="floating-agent-panel" aria-label="Cargo AI quick assistant">
-      <div className="floating-agent-header"><div><strong>Cargo AI Agent</strong><small>Supply Chain Intelligence</small></div><button type="button" aria-label="Close assistant" onClick={()=>{setOpen(false);launcher.current?.focus()}}><X size={19}/></button></div>
-      <div className="floating-agent-body"><h3>How can I help you?</h3><p>Explore shipment risks, inventory and operational insights.</p>
-      {actions.map(({icon:Icon,title,prompt})=><button type="button" key={title} className="floating-agent-action" disabled={busy} onClick={()=>ask(prompt)}><Icon size={18}/><span>{title}</span><ChevronRight size={15}/></button>)}
-      <form className="floating-agent-form" onSubmit={e=>{e.preventDefault();ask(question)}}><input aria-label="Ask Cargo AI" placeholder="Ask your own question…" value={question} onChange={e=>setQuestion(e.target.value)} disabled={busy}/><button type="submit" aria-label="Send question" disabled={busy||!question.trim()}><ArrowUp size={19}/></button></form>
-      <button type="button" className="floating-agent-open" onClick={onOpen}>Open Cargo AI Agent <ArrowRight size={16}/></button></div>
-    </section>}
-    <div className="floating-agent-launcher">{!open&&<span className="floating-agent-tooltip">Need insights? Ask Cargo AI</span>}
-      <button ref={launcher} type="button" className="floating-robot" aria-label={open?'Close Cargo AI':'Open Cargo AI'} aria-expanded={open} onClick={()=>setOpen(v=>!v)}>
-        <Anchor size={29} strokeWidth={2.2} aria-hidden="true"/><span className="robot-ready-dot"/>
-      </button>
-    </div>
-  </div>
-}
+
 
 function Dashboard({onInvestigate,canInvestigate}:{
       onInvestigate:(id:string)=>void,
@@ -177,29 +162,22 @@ function Investigations({onResume,onOpen,canInvestigate}:{
   useEffect(()=>{api<Investigation[]>('/investigations').then(setItems).catch(e=>setError(e.message))},[])
   return <div className="page"><div className="page-heading"><div><h2>Investigation history</h2><p>Review reports, execution activity and interrupted workflows.</p></div></div>{error&&<ErrorBox message={error}/>} {!items&&!error?<Loader/>:items?.length?<div className="panel"><div className="table-wrap"><table><thead><tr><th>Investigation</th><th>Status</th><th>Created</th><th>Action</th></tr></thead><tbody>{items.map(i=><tr key={i.id}><td><b>{i.objective}</b><small className="table-id">{i.id.slice(0,10)}</small></td><td><Status value={i.status}/></td><td>{date(i.created_at)}</td><td className="actions"><button className="small-btn" onClick={()=>setSelected(i)}>Open</button>{canInvestigate&&['interrupted','running'].includes(i.status)?<button className="small-btn primary" onClick={()=>onResume(i)}>Resume</button>:null}</td></tr>)}</tbody></table></div></div>:<div className="empty panel"><ClipboardList size={34}/><h3>No investigations yet</h3><p>Start a conversation to build your investigation history.</p></div>}{selected&&<div className="panel selected-report"><div className="section-head"><h3>Investigation detail</h3><button className="icon-button" onClick={()=>setSelected(undefined)} aria-label="Close report"><X size={20}/></button></div><Report text={selected.report||'Report not available yet.'}/><Progress events={JSON.parse(selected.trace||'[]')} busy={false}/><button className="small-btn" onClick={()=>onOpen(selected.thread_id)}>Open conversation</button></div>}</div>
 }
-function Approvals({onUpdate,canApprove}:{
+function Approvals({onUpdate,canApprove,canSubmit,alerts}:{
   onUpdate:()=>void,
-  canApprove:boolean
+  canApprove:boolean,
+  canSubmit:boolean,
+  alerts:ApprovalAlerts<Approval>
 }){
-  const [items,setItems]=useState<Approval[]>()
+  const {items,error:fetchError,unreadIds,markRead}=alerts
   const [err,setErr]=useState('')
   const [working,setWorking]=useState(false)
   const [reason,setReason]=useState('')
   const [selected,setSelected]=useState<string>()
   const [result,setResult]=useState('')
-  const [filter,setFilter]=useState<'mine'|'review'>('mine')
-
-  async function refresh(){
-    setErr('')
-    try{
-      setItems(await api<Approval[]>('/approvals'))
-    }catch(e:any){
-      setErr(e.message)
-    }
-  }
-
-  useEffect(()=>{refresh()},[])
-
+  const [filter,setFilter]=useState<'mine'|'review'>(()=>
+    canApprove&&(items||[]).some(a=>a.can_review&&unreadIds.has(a.id))?'review':'mine')
+  async function refresh(){setErr('');await alerts.refresh()}
+  useEffect(()=>{void alerts.refresh()},[alerts.refresh])
   const myRequests=(items||[]).filter(
     a=>a.own_request===true
   )
@@ -211,6 +189,22 @@ function Approvals({onUpdate,canApprove}:{
   const visible=filter==='mine'
     ?myRequests
     :reviewRequests
+
+  const mineUnread=myRequests.filter(a=>unreadIds.has(a.id)).length
+  const reviewUnread=reviewRequests.filter(a=>unreadIds.has(a.id)).length
+  const visibleUnread=visible.filter(a=>unreadIds.has(a.id))
+
+  async function submitDraft(a:Approval){
+    if(working||!canSubmit||!a.own_request||a.status!=='draft')return
+    if(!window.confirm('Send this exact simulated recommendation and evidence for independent manager review? No real action will be executed.'))return
+    setWorking(true);setErr('');setResult('')
+    try {
+      await api('/approvals/'+a.id+'/submit',{method:'POST'})
+      setResult('Request submitted for independent review. No real action has been executed.')
+      await refresh();onUpdate()
+    } catch(e:any){setErr(e.message||'Unable to submit the draft.')}
+    finally{setWorking(false)}
+  }
 
   async function decide(a:Approval,decision:string){
 
@@ -296,7 +290,7 @@ function Approvals({onUpdate,canApprove}:{
             setReason('')
           }}
         >
-          My Requests ({myRequests.length})
+          My Requests ({myRequests.length}) {mineUnread>0&&<b className="cargo-approval-count" aria-label={mineUnread+' unread'}>{mineUnread}</b>}
         </button>
 
         {canApprove&&<button
@@ -310,7 +304,7 @@ function Approvals({onUpdate,canApprove}:{
             setReason('')
           }}
         >
-          Requests for Review ({reviewRequests.length})
+          Requests for Review ({reviewRequests.length}) {reviewUnread>0&&<b className="cargo-approval-count" aria-label={reviewUnread+' unread'}>{reviewUnread}</b>}
         </button>}
 
         <button
@@ -320,16 +314,18 @@ function Approvals({onUpdate,canApprove}:{
         >
           <RefreshCw size={14}/> Refresh
         </button>
+        {visibleUnread.length>0&&<button type="button" className="small-btn cargo-mark-read" onClick={()=>markRead(visibleUnread)}><Check size={15}/> Mark as read ({visibleUnread.length})</button>}
 
       </div>
     </div>
 
     {err&&<ErrorBox message={err}/>}
+    {fetchError&&<ErrorBox message={fetchError} onRetry={refresh}/>}
 
-    {!items&&!err?<Loader/>:visible.length?
+    {!items&&!err&&!fetchError?<Loader/>:visible.length?
 
       visible.map(a=>
-        <div className="panel approval-card" key={a.id}>
+        <div className={'panel approval-card'+(unreadIds.has(a.id)?' cargo-approval-unread':'')} key={a.id}>
 
           <div className="section-head">
             <div>
@@ -343,7 +339,7 @@ function Approvals({onUpdate,canApprove}:{
               </p>
             </div>
 
-            <Status value={a.status}/>
+            <div className="cargo-approval-status"><Status value={a.status}/>{unreadIds.has(a.id)&&<button type="button" className="cargo-approval-new" title="Mark this update as read" onClick={()=>markRead([a])}><span aria-hidden="true"/>{a.status==='pending'?'New request':a.status==='draft'?'Draft ready':'New decision'}<Check size={12}/></button>}</div>
           </div>
 
           <div className="table-wrap">
@@ -362,7 +358,7 @@ function Approvals({onUpdate,canApprove}:{
                   (r:any,i:number)=>
                     <tr key={i}>
                       <td>{r.shipment_id}</td>
-                      <td>{currency(r.cost_inr)}</td>
+                      <td>{typeof r.cost_inr==='number'&&Number.isFinite(r.cost_inr)?new Intl.NumberFormat('en-IN',{style:'currency',currency:'INR',minimumFractionDigits:2,maximumFractionDigits:2}).format(r.cost_inr):'Not available'}</td>
                       <td>{r.rate_id}</td>
                       <td>{r.status}</td>
                     </tr>
@@ -375,7 +371,10 @@ function Approvals({onUpdate,canApprove}:{
             <p>No candidate details available.</p>
           }
 
-          {a.status==='pending'?
+          <ReviewPacket packet={a.payload}/>
+          {a.status==='draft'&&a.own_request?
+            <div className="cargo-draft-confirm"><div><b>Private draft · not submitted</b><p>Review the proposed action, estimated cost and evidence above. Only confirm when you are ready to send this request to a manager.</p></div><button className="small-btn primary" disabled={working||!canSubmit} onClick={()=>void submitDraft(a)}><ShieldCheck size={16}/> Confirm &amp; submit</button></div>
+          :a.status==='pending'?
 
             a.own_request?
 
@@ -465,12 +464,12 @@ function Approvals({onUpdate,canApprove}:{
         <ShieldCheck size={34}/>
         <h3>
           {filter==='mine'
-            ?'No requests submitted'
+            ?'No drafts or requests'
             :'No requests awaiting your review'}
         </h3>
         <p>
           {filter==='mine'
-            ?'Submit a mitigation recommendation through Cargo AI Agent.'
+            ?'Ask Cargo AI to prepare an eligible mitigation recommendation for simulated review.'
             :'Pending requests from other users will appear here.'}
         </p>
       </div>

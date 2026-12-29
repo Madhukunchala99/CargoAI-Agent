@@ -34,6 +34,7 @@ from .db import (
 )
 from .tools import build_tools, sid
 from .graph import build_graph
+from .review_packet import build_review_packet, manager_payload
 from .firebase_auth import get_current_user
 from .admin import router as admin_router
 from .enterprise import router as enterprise_router
@@ -303,7 +304,7 @@ def create_app(repo=None, llm_factory=model, checkpoint_path=None):
             )
 
             status = (
-                "awaiting_approval"
+                "awaiting_confirmation"
                 if pending
                 else "completed"
             )
@@ -337,13 +338,15 @@ def create_app(repo=None, llm_factory=model, checkpoint_path=None):
                 existing = fetch(
                     select(approvals).where(
                         approvals.c.investigation_id == inv,
-                        approvals.c.status == "pending"
+                        approvals.c.status.in_(["draft", "pending"])
                     )
                 )
 
                 if existing:
 
                     approval_id = existing[0]["id"]
+                    if existing[0]["status"] == "pending":
+                        status = "awaiting_approval"
 
                 else:
 
@@ -354,8 +357,8 @@ def create_app(repo=None, llm_factory=model, checkpoint_path=None):
                             id=approval_id,
                             investigation_id=inv,
                             thread_id=thread,
-                            status="pending",
-                            payload=dumps(state["approval"]),
+                            status="draft",
+                            payload=dumps(build_review_packet(state)),
                             created_at=now()
                         )
                     )
@@ -599,7 +602,7 @@ def create_app(repo=None, llm_factory=model, checkpoint_path=None):
         lock=acquire(thread)
         try:
             if fetch(select(investigations.c.id).where(investigations.c.thread_id==thread,
-                investigations.c.status.in_(["running","interrupted","awaiting_approval"]))):
+                investigations.c.status.in_(["running","interrupted","awaiting_approval","awaiting_confirmation"]))):
                 raise HTTPException(409,"Finish or resolve the investigation before deleting this chat.")
             # Soft delete: approval, report and audit evidence retained.
             write(update(conversations).where(conversations.c.id==thread).values(deleted_at=now()))
@@ -649,6 +652,7 @@ def create_app(repo=None, llm_factory=model, checkpoint_path=None):
                     investigations.c.thread_id == thread,
                     investigations.c.status.in_([
                         "awaiting_approval",
+                        "awaiting_confirmation",
                         "interrupted",
                         "running"
                     ])
@@ -1000,28 +1004,11 @@ def create_app(repo=None, llm_factory=model, checkpoint_path=None):
 
             if not own_request:
 
-                # Share only operational review fields.
-                candidates = []
-
-                for candidate in payload.get("candidates", []):
-
-                    if isinstance(candidate, dict):
-
-                        candidates.append({
-                            key: candidate.get(key)
-                            for key in (
-                                "shipment_id",
-                                "cost_inr",
-                                "rate_id",
-                                "status"
-                            )
-                        })
-
-                payload = {"candidates": candidates}
-
+                payload = manager_payload(payload)
                 row.pop("thread_id", None)
                 row.pop("reviewer_uid", None)
 
+            payload["status"] = row["status"]
             result.append({
                 **row,
                 "payload": payload,
@@ -1034,6 +1021,53 @@ def create_app(repo=None, llm_factory=model, checkpoint_path=None):
             })
 
         return result
+
+    @app.post("/api/approvals/{approval_id}/submit")
+    def submit_approval(
+        approval_id: str,
+        s=Depends(session),
+        user: dict = Depends(require_analyst)
+    ):
+        # Only the authenticated owner may submit a private proposal.
+        rows = fetch(
+            select(approvals)
+            .join(conversations, approvals.c.thread_id == conversations.c.id)
+            .where(approvals.c.id == approval_id,
+                   conversations.c.session_id == s,
+                   conversations.c.deleted_at.is_(None))
+        )
+        if not rows:
+            raise HTTPException(404, "Draft not found.")
+        a = rows[0]
+        if a["status"] != "draft":
+            raise HTTPException(409, "Only an unsubmitted draft can be confirmed.")
+        lock = acquire(a["thread_id"])
+        conn = None
+        try:
+            graph, conn = open_graph()
+            state = graph.get_state({"configurable": {"thread_id": a["thread_id"]}})
+            if (state.values.get("investigation_id") != a["investigation_id"]
+                    or state.values.get("approval", {}).get("status") != "pending"
+                    or not state.next):
+                raise HTTPException(409, "The draft checkpoint is unavailable. Start a new investigation; no request was sent.")
+            # Transition both records atomically. A duplicate submit cannot send twice.
+            with repository().engine.begin() as c:
+                changed = c.execute(update(approvals).where(
+                    approvals.c.id == approval_id, approvals.c.status == "draft"
+                ).values(status="pending")).rowcount
+                if changed != 1:
+                    raise HTTPException(409, "Draft already submitted or unavailable.")
+                changed = c.execute(update(investigations).where(
+                    investigations.c.id == a["investigation_id"],
+                    investigations.c.status == "awaiting_confirmation"
+                ).values(status="awaiting_approval")).rowcount
+                if changed != 1:
+                    raise HTTPException(409, "Investigation is no longer awaiting confirmation.")
+            return {"id": approval_id, "status": "pending"}
+        finally:
+            if conn is not None:
+                conn.close()
+            lock.release()
 
     @app.post("/api/approvals/{approval_id}/decision")
     def decide(
@@ -1091,6 +1125,9 @@ def create_app(repo=None, llm_factory=model, checkpoint_path=None):
                 403,
                 "You cannot review your own approval request."
             )
+
+        if a["status"] == "draft":
+            raise HTTPException(404, "Submitted request not found.")
 
         if a["status"] != "pending":
 
